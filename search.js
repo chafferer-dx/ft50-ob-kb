@@ -165,7 +165,7 @@
         if (extractor) return extractor;
         var status = $("pf-status");
         status.textContent = "正在加载语义模型（约 23MB，首次较慢，浏览器缓存后很快）…";
-        var tf = await import("https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.4.1");
+        var tf = await import("https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.4.1/dist/transformers.web.min.js");
         tf.env.remoteHost = BASE + "/models/";
         tf.env.allowLocalModels = false;
         extractor = await tf.pipeline("feature-extraction", "Xenova/all-MiniLM-L6-v2",
