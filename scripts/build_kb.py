@@ -61,7 +61,7 @@ def yaml_list(items):
     return "[" + ", ".join(yaml_quote(str(x)) for x in items) + "]"
 
 
-def render_paper(rec, ft_map=None):
+def render_paper(rec, ft_map=None, utd24=False):
     """渲染单篇论文的 markdown（YAML frontmatter + 正文）。
     ft_map: doi -> {text, license, source, rel_path}（OA 全文提取文本）。"""
     ft_map = ft_map or {}
@@ -98,12 +98,16 @@ def render_paper(rec, ft_map=None):
         L.append("concepts: %s" % yaml_list(concepts))
     if rec.get("keywords"):
         L.append("keywords: %s" % yaml_list(rec["keywords"]))
+    if utd24:
+        L.append("utd24: true")
     if ft:
         L.append("fulltext: true")
     L.append("---")
     L.append("")
 
     L.append("# %s" % rec["title"])
+    L.append("")
+    L.append("**期刊列表**: %s" % ("FT50 · UTD24" if utd24 else "FT50"))
     L.append("")
     cite = rec["journal"]
     if rec.get("year"):
@@ -187,13 +191,14 @@ def render_papers_index(journals):
     L = ["---", "title: 按期刊浏览", "---", ""]
     L.append("# 按期刊浏览")
     L.append("")
-    L.append("| 期刊 | 论文数 | 有摘要 | OA | 年份范围 |")
-    L.append("|---|---|---|---|---|")
+    L.append("| 期刊 | 论文数 | 有摘要 | OA | 期刊列表 | 年份范围 |")
+    L.append("|---|---|---|---|---|---|")
     for j, st in journals.items():
         years = sorted(st["years"])
         yrange = "%s–%s" % (years[0], years[-1]) if years else ""
-        L.append("| [%s](%s/) | %d | %d | %d | %s |" % (
-            j, slugify(j), st["count"], st["abstract"], st["oa"], yrange))
+        L.append("| [%s](%s/) | %d | %d | %d | %s | %s |" % (
+            j, slugify(j), st["count"], st["abstract"], st["oa"],
+            "FT50 · UTD24" if st.get("utd24") else "FT50", yrange))
     L.append("")
     return "\n".join(L)
 
@@ -283,6 +288,13 @@ def main():
                 m["text"] = txt_path.read_text(encoding="utf-8")
                 ft_ready[doi] = m
 
+    # 期刊列表归属（UTD24 / 仅 FT50）
+    utd_map = {}
+    cfg_path = ROOT / "config" / "journals.json"
+    if cfg_path.exists():
+        cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+        utd_map = {j["name"]: bool(j.get("utd24")) for j in cfg.get("journals", [])}
+
     n = 0
     grouped = OrderedDict()   # journal -> year -> [recs]
     for rec in rows:
@@ -294,7 +306,7 @@ def main():
         ft = ft_ready.get(rec["doi"])
         if ft:
             ft["rel_path"] = os.path.relpath(ROOT / ft["path"], out_dir)
-        out_path.write_text(render_paper(rec, ft_ready), encoding="utf-8")
+        out_path.write_text(render_paper(rec, ft_ready, utd_map.get(rec["journal"], False)), encoding="utf-8")
         grouped.setdefault(rec["journal"], OrderedDict()).setdefault(year, []).append(rec)
         n += 1
     print("已生成 %d 篇论文 markdown（含全文嵌入 %d 篇）" % (n, len(ft_ready)))
@@ -314,20 +326,23 @@ def main():
             "abstract": sum(1 for rs in years.values() for r in rs if r["abstract"]),
             "oa": sum(1 for rs in years.values() for r in rs if r["oa_is_oa"]),
             "years": list(years.keys()),
+            "utd24": utd_map.get(journal, False),
         }
     (PAPERS_DIR / "index.md").write_text(render_papers_index(journals_stats), encoding="utf-8")
 
     # 3) 搜索首页（含期刊统计表）
     lines = []
-    lines.append("| 期刊 | 论文数 | 有摘要 | OA |")
-    lines.append("|---|---|---|---|")
+    lines.append("| 期刊 | 论文数 | 有摘要 | OA | 期刊列表 |")
+    lines.append("|---|---|---|---|---|")
     for j, st in journals_stats.items():
-        lines.append("| [%s](papers/%s/) | %d | %d | %d |" % (
-            j, slugify(j), st["count"], st["abstract"], st["oa"]))
-    lines.append("| **合计** | **%d** | **%d** | **%d** |" % (
+        lines.append("| [%s](papers/%s/) | %d | %d | %d | %s |" % (
+            j, slugify(j), st["count"], st["abstract"], st["oa"],
+            "FT50 · UTD24" if st.get("utd24") else "FT50"))
+    lines.append("| **合计** | **%d** | **%d** | **%d** | 其中 UTD24 **%d** 篇 |" % (
         sum(s["count"] for s in journals_stats.values()),
         sum(s["abstract"] for s in journals_stats.values()),
-        sum(s["oa"] for s in journals_stats.values())))
+        sum(s["oa"] for s in journals_stats.values()),
+        sum(s["count"] for s in journals_stats.values() if s.get("utd24"))))
     home = SEARCH_HOME.replace("{stats_table}", "\n".join(lines))
     home = home.replace("{generated_at}", time.strftime("%Y-%m-%d %H:%M"))
     (ROOT / "index.md").write_text(home, encoding="utf-8")

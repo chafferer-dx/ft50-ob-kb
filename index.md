@@ -48,17 +48,17 @@ window.addEventListener('DOMContentLoaded', function () {
 
 ## 期刊一览
 
-| 期刊 | 论文数 | 有摘要 | OA |
-|---|---|---|---|
-| [Academy of Management Journal](papers/academy-of-management-journal/) | 431 | 412 | 158 |
-| [Academy of Management Review](papers/academy-of-management-review/) | 371 | 246 | 117 |
-| [Administrative Science Quarterly](papers/administrative-science-quarterly/) | 326 | 155 | 111 |
-| [Organization Science](papers/organization-science/) | 674 | 631 | 296 |
-| [Journal of Applied Psychology](papers/journal-of-applied-psychology/) | 677 | 671 | 221 |
-| [Organizational Behavior and Human Decision Processes](papers/organizational-behavior-and-human-decision-processes/) | 316 | 60 | 116 |
-| [Journal of Management](papers/journal-of-management/) | 576 | 566 | 315 |
-| [Personnel Psychology](papers/personnel-psychology/) | 303 | 187 | 137 |
-| **合计** | **3674** | **2928** | **1471** |
+| 期刊 | 论文数 | 有摘要 | OA | 期刊列表 |
+|---|---|---|---|---|
+| [Academy of Management Journal](papers/academy-of-management-journal/) | 431 | 412 | 158 | FT50 · UTD24 |
+| [Academy of Management Review](papers/academy-of-management-review/) | 371 | 246 | 117 | FT50 · UTD24 |
+| [Administrative Science Quarterly](papers/administrative-science-quarterly/) | 326 | 155 | 111 | FT50 · UTD24 |
+| [Organization Science](papers/organization-science/) | 674 | 631 | 296 | FT50 · UTD24 |
+| [Journal of Applied Psychology](papers/journal-of-applied-psychology/) | 677 | 671 | 221 | FT50 · UTD24 |
+| [Organizational Behavior and Human Decision Processes](papers/organizational-behavior-and-human-decision-processes/) | 316 | 60 | 116 | FT50 |
+| [Journal of Management](papers/journal-of-management/) | 576 | 566 | 315 | FT50 |
+| [Personnel Psychology](papers/personnel-psychology/) | 303 | 187 | 137 | FT50 |
+| **合计** | **3674** | **2928** | **1471** | 其中 UTD24 **2479** 篇 |
 
 ## 使用说明
 
