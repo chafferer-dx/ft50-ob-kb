@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>研究主题地图 | FT50 · OB 文献知识库</title>
+<link rel="stylesheet" href="/ft50-ob-kb/style.css">
+</head>
+<body>
+<p class="crumbs"><a href="/ft50-ob-kb/">← FT50 · OB 文献知识库</a></p>
+<h1>研究主题地图</h1>
+<p class="lead">基于全部 3,674 篇论文的标题、摘要、关键词与主题标签，用语义向量聚类（k=16）自动生成。
+主题名可人工调整（编辑 topics.json）；自动聚类结果<b>不代表权威学术分类</b>。
+约 20% 摘要缺失的论文仅以标题与标签参与聚类。</p>
+
+<div class="topic-map-wrap">
+<svg id="topic-map" viewBox="-110 -110 220 220" role="img" aria-label="主题二维分布图"></svg>
+</div>
+<p class="map-note">图为 16 个主题质心经 PCA 降维后的相对位置：距离越近语义越接近；圆点大小代表论文数量。点击圆点查看主题。</p>
+
+<div class="topic-grid" id="topic-grid"></div>
+
+<div class="topic-panel" id="topic-panel" hidden>
+<div class="panel-head">
+<h2 id="tp-name"></h2>
+<button id="tp-close" type="button" aria-label="关闭">×</button>
+</div>
+<p class="tp-meta" id="tp-meta"></p>
+<div class="tp-filters">
+<select id="tp-journal"><option value="">全部期刊</option></select>
+<select id="tp-year"><option value="">全部年份</option></select>
+<select id="tp-oa"><option value="">全部</option><option value="oa">仅 OA</option><option value="closed">非 OA</option></select>
+<a id="tp-search" href="#" target="_blank" rel="noopener">在搜索页继续检索 →</a>
+</div>
+<div id="tp-list"></div>
+</div>
+
+<script>window.KB = { base: "/ft50-ob-kb/" };</script>
+<script src="/ft50-ob-kb/topics.js"></script>
+</body>
+</html>
