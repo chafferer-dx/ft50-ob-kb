@@ -1,0 +1,99 @@
+---
+title: "Journal of Applied Psychology · 2025"
+---
+
+# Journal of Applied Psychology · 2025
+
+共 89 篇
+
+- [Acknowledgment](10.1037-apl0001329.md) — 
+- [Comparing the efficacy of faking warning types in preemployment personality tests: A meta-analysis.](10.1037-apl0001224.md) — Benjamin Moon, Kabir N. Daljeet, Tom O’Neill et al.
+- [Emergence in context: How team-client psychological contract fulfillment is associated with the emergence of team identification or team-member exchange.](10.1037-apl0001225.md) — Lyonel Laulié, Maximiliano Escaffi‐Schwarz
+- [Fulfilling moral duty or prioritizing moral image? The moral self-regulatory consequences of ethical voice.](10.1037-apl0001217.md) — Lei Vincent Huang, Joel B. Carnevale, Jeremy D. Mackey et al.
+- [Navigating inter-team competition: How information broker teams achieve team innovation.](10.1037-apl0001216.md) — Thomas Taiyi Yan, Vijaya Venkataramani, Chaoying Tang et al.
+- [Perceived organizational change strengthens organizational commitment and organizational citizenship behavior via increased organizational nostalgia.](10.1037-apl0001221.md) — Marius van Dijke, Yiran Guo, Tim Wildschut et al.
+- [Revisiting the nature and strength of the personality–job performance relations: New insights from interpretable machine learning.](10.1037-apl0001218.md) — Q. Chelsea Song, In‐Sue Oh, Yesuel Kim et al.
+- [Third-party perceptions of mistreatment: A meta-analysis and integrative model of reactions to perpetrators and victims.](10.1037-apl0001211.md) — Edwyna Theresa Hill, Jason A. Colquitt, Rachel Burgess et al.
+- [Enhancing team crafting through proactive motivation: An intervention study.](10.1037-apl0001220.md) — Jeroen P. de Jong, Inge De Clippeleer, Ans De Vos
+- [How context shapes collective turnover over time: The relative impact of internal versus external factors.](10.1037-apl0001230.md) — Patrick J. Flynn, Matthew L. Call, Paul D. Bliese et al.
+- [Out of sight, out of mind: How high-level construals can decrease the ethical framing of risk-mitigating behavior.](10.1037-apl0001219.md) — Salvatore J. Affinito, David A. Hofmann, Jonathan E. Keeney
+- [The identity conflict process: Appraisal theory as an integrative framework for understanding identity conflict at work.](10.1037-apl0001223.md) — Heather Ciara Vough, M. Teresa Cardador, Brianna Barker Caza et al.
+- [The influence of friends’ person-organization fit during recruitment.](10.1037-apl0001226.md) — David W. Sullivan, Brian W. Swider
+- [They do not deserve your thanks! Witness reactions to leader-directed expressions of gratitude.](10.1037-apl0001228.md) — Ryan Fehr, Yu Tse Heng, Yue Wang et al.
+- [When time theft promotes performance: Measure development and validation of time theft motives.](10.1037-apl0001229.md) — Biyun Hu, Dizhen Lu, Liang Meng et al.
+- [Are automated video interviews smart enough? Behavioral modes, reliability, validity, and bias of machine learning cognitive ability assessments.](10.1037-apl0001236.md) — Louis Hickman, Louis Tay, Sang Eun Woo
+- [Conscientiousness assessments for people with attention-deficit/hyperactivity disorder: Measurement properties and potential issues.](10.1037-apl0001235.md) — Elisabeth R. Silver, Mikki R. Hebl, Frederick Louis Oswald
+- [Does what others can(not) see really matter? The relationship between leadership Arena–Reputation–Identity (LARI) model and leader effectiveness.](10.1037-apl0001238.md) — Andrew C. Loignon, John W. Fleenor, Stephen Jeong et al.
+- [It’s not a cedar tree, therefore it’s not a tree: A commentary on Yao and Ma (2023).](10.1037-apl0001189.md) — Fadel Khalil Matta, Emma Laier Frank
+- [Not every part of a tree is a tree: A reply to Matta and Frank (2025).](10.1037-apl0001270.md) — Yongheng Angus Yao, Zhenzhong Ma
+- [Seeing value in novelty: Manager and employee social networks as keys in managers’ idea evaluation and implementation decisions.](10.1037-apl0001227.md) — Vijaya Venkataramani, Shuye Lu, Kathryn M. Bartol et al.
+- [Silence on injustices speaks volumes: When and how silence impacts perceptions of managers.](10.1037-apl0001240.md) — Hannah J. Birnbaum, Kaylene J. McClanahan, Miguel M. Unzueta
+- [Understanding the impact of witnessed workplace mistreatment: A meta-analysis of observer deontic reactions and employee outcomes.](10.1037-apl0001239.md) — Zhanna Lyubykh, Rui Zhong, The Ton Vuong et al.
+- [What happens after anti-Asian racism at work? A moral exclusion perspective on coworker confrontation and mechanisms.](10.1037-apl0001242.md) — Anjier Chen, Liuxin Yan, Min Young Yoon
+- [A stimulus-based model of the team adaptation process: An integrated conceptual review.](10.1037-apl0001237.md) — Matthew J. Pearsall, Jessica Siegel Christian, Natalie Croitoru
+- [Considering personal needs in misdeeds: The role of compassion in shaping observer reactions to leader leniency.](10.1037-apl0001246.md) — Marie S. Mitchell, Shubha Sharma, Kate P. Zipay et al.
+- [Do human resource systems indeed have “system” effects? The dual internal fit model of a high-performance work system.](10.1037-apl0001241.md) — Saehee Kang, Joo Hun Han, In‐Sue Oh et al.
+- [Experimental examination of the incentive and sorting effects of pay-for-performance on creative performance.](10.1037-apl0001245.md) — Ji Hyun Kim
+- [Personality profiles of 263 occupations.](10.1037-apl0001249.md) — Kätlin Anni, Uku Vainik, René Mõttus
+- [Workplace aggression and employee performance: A meta-analytic investigation of mediating mechanisms and cultural contingencies.](10.1037-apl0001244.md) — Rui Zhong, Jingxian Yao, Yating Wang et al.
+- [A tale of two narratives: The role of event disruption in employee affective and behavioral reactions to authoritarian leadership.](10.1037-apl0001209.md) — Zheng Zhu, Xingwen Chen, Russell Eric Johnson et al.
+- [Beyond the prototype: Unpacking the intersectional identity and image work of female minority founders in a startup context.](10.1037-apl0001234.md) — Pisitta Vongswasdi, Julia Katharina de Groote, Janine Vanessa Heinrich et al.
+- [Correction to “The dynamics of gender and alternatives in negotiation” by Dannals et al. (2021).](10.1037-apl0001275.md) — 
+- [Emboldened in the rap “game”: How severely stigmatized video models navigate disrespect and vulnerability to workplace mistreatment.](10.1037-apl0001231.md) — Payal Nangia Sharma, Kristie May Rogers, Blake E. Ashforth
+- [Equity, openness, rigor, impact, and investing in people: The Journal of Applied Psychology’s values in action.](10.1037-apl0001288.md) — Lillian Turner de Tormes Eby
+- [Euphemism as a powerful framing device that influences moral judgments and punitive responses after wrongdoing.](10.1037-apl0001233.md) — Matthew L. Stanley, Christopher P. Neck
+- [Too much of a good thing? A multilevel examination of listening to music at work.](10.1037-apl0001222.md) — Brent A. Scott, Nikhil Awasty, Shuqi Li et al.
+- [Toward whole-person fit assessment: Integrating interests, values, skills, knowledge, and personality using the Occupational Information Network (O*NET).](10.1037-apl0001232.md) — Zihan Liu, Kevin A. Hoff, Chu Chu et al.
+- [Automated speech recognition bias in personnel selection: The case of automatically scored job interviews.](10.1037-apl0001247.md) — Louis Hickman, Markus Langer, Rachel M. Saef et al.
+- [High performers in the shadow: The adverse effect of star employees on their peers.](10.1037-apl0001254.md) — Jinyi Zhou, Ning Li, Shiyong Xu et al.
+- [History and leadership: How a head monk uses historical narratives to facilitate change in a Buddhist temple.](10.1037-apl0001281.md) — Hee‐Chan Song
+- [Jekyll and Hyde leadership: Examining the direct and vicarious experiences of abusive and ethical leadership through a justice variability lens.](10.1037-apl0001251.md) — Haoying Xu, Sean T. Hannah, Zhen Wang et al.
+- [Liberal versus conservative distrust: A construal-level approach to dissimilarity in the workplace.](10.1037-apl0001252.md) — Brittany C. Solomon
+- [Prospects for reducing group mean differences on cognitive tests via item selection strategies.](10.1037-apl0001253.md) — Isaac M Bazian, Samuel David Lee, Paul R. Sackett et al.
+- [Self-promotion in entrepreneurship: A driver for proactive adaptation.](10.1037-apl0001250.md) — Jean‐François Harvey
+- [Trickle-up effects of children’s financial anxiety on parent retirement intentions.](10.1037-apl0001256.md) — Alexander Eng, Liuxin Yan, Kai Chi Yam
+- [A power dependence model of the impact of leader impostorism on supervisor support and undermining: The moderating role of power distance.](10.1037-apl0001265.md) — Xueqi Wen, Zihan Liu, Feng Qiu et al.
+- [Dynamic and reciprocal relations between job insecurity and physical and mental health.](10.1037-apl0001259.md) — Cort W. Rudolph, Mindy Krischer Shoss, Hannes Zacher
+- [Group differences in biographical inventories: A meta-analysis on the adverse impact potential of biodata.](10.1037-apl0001260.md) — Andrew P. Tenbrink, Andrew B. Speer, Lauren J. Wegmeyer et al.
+- [I need a vacation: A meta-analysis of vacation and employee well-being.](10.1037-apl0001262.md) — Ryan S. Grant, Beth E Buchanan, Kristen Michelle Shockley
+- [Shared leadership and team creativity: Examining effects of shared leadership level and concentration and the countervailing mechanisms.](10.1037-apl0001258.md) — Junfeng Wu, Zhen Zhang, Lynda Jiwen Song et al.
+- [The enemy within one’s own ranks: Meta-analysis on the effects of psychopathy on workplace-related behavior.](10.1037-apl0001248.md) — Lenke Roth, Ute‐Christine Klehe
+- [Whither bias goes, I will go: An integrative, systematic review of algorithmic bias mitigation.](10.1037-apl0001255.md) — Louis Hickman, Christopher Huynh, Jessica Gass et al.
+- [A comparison of the response-pattern-based faking detection methods.](10.1037-apl0001261.md) — Weiwen Nie, Ivan Hernandez, Louis Tay et al.
+- [Are unions friends or foes of high-performance work systems?](10.1037-apl0001266.md) — David Jinwoo Chung, Tae‐Youn Park
+- [Contexts, people, and work designs: Developing and testing a multilevel theory for understanding variability in work design consequences.](10.1037-apl0001267.md) — Erich C. Dierdorff, James Kemp Ellington, Frederick P. Morgeson
+- [From moral exemplar to underperformer? The double-edged sword of ethical leadership for leader in-role and extra-role performance.](10.1037-apl0001264.md) — Grace Ching Chi Ho, David T. Welsh, John T. Bush
+- [Perceived general obligation: A meta-analysis.](10.1037-apl0001269.md) — Thomas W. H. Ng
+- [The gendered nature of leader behaviors: Navigating stereotype threat from conservation of resources and gender role perspectives.](10.1037-apl0001263.md) — Szu‐Han Lin, Justin Peyton Woodall, Marie S. Mitchell et al.
+- [A spectrum of bystander actions: Latent profile analysis of sexual harassment intervention behavior at work.](10.1037-apl0001280.md) — Yijue Liang, YoungAh Park
+- [After shocks: The effects of internal sourcing on voluntary turnover.](10.1037-apl0001274.md) — Jay H. Hardy, Chase E. Thiel, Carter Gibson et al.
+- [Breaking ceilings: Debate training promotes leadership emergence by increasing assertiveness.](10.1037-apl0001273.md) — Jackson G. Lu, Michelle X. Zhao, Hui Liao et al.
+- [Combat poison with “poison”: Leader-targeted negative team gossip mitigates the detrimental team consequences of abusive supervision climate.](10.1037-apl0001268.md) — Rui Zhong, Lingtao Yu, Jinlong Zhu et al.
+- [Correction to “Insights from an updated personnel selection meta-analytic matrix: Revisiting general mental ability tests’ role in the validity–diversity trade-off” by Berry et al. (2024).](10.1037-apl0001308.md) — 
+- [In sync or out of tune? The effects of workplace music misfit on employees.](10.1037-apl0001278.md) — Kathleen R. Keeler, Harshad Girish Puranik, Yue Wang et al.
+- [Range restriction corrections in personnel selection: A mixed range restriction correction approach to overcome a key limitation in applying Case V.](10.1037-apl0001276.md) — Huy Le, In‐Sue Oh, Philip L. Roth et al.
+- [The role of permission in the employee proactivity process.](10.1037-apl0001271.md) — Mustafa Akben, Ryan M. Vogel
+- [Addressing the diversity-validity dilemma in personnel selection: Unraveling the impact of multipenalty optimized regression in varied testing scenarios.](10.1037-apl0001282.md) — Andrew B. Speer, Louis Hickman, Q. Chelsea Song et al.
+- [Can allostatic load cross over? Short-term work and nonwork stressor pile-up on parent and adolescent diurnal cortisol, physical symptoms, and sleep.](10.1037-apl0001284.md) — Kimberly A. French, Claire E. Smith, Soomi Lee et al.
+- [Interracial frontline encounters: How White customers’ stereotype threat affects Black frontline employees’ immediate job outcomes.](10.1037-apl0001272.md) — Sven Mikolon, Katharina Dinhof, Janet Kleber et al.
+- [On the efficacy of psychological separation to address common method variance: Experimental evidence and a guiding research design framework.](10.1037-apl0001283.md) — Alex L. Rubenstein, Lauren Simon, John D. Kammeyer‐Mueller et al.
+- [Precommitment can allow decision makers to maintain trust when de-escalating commitment.](10.1037-apl0001243.md) — Ariella S. Kristal, Charles Adam Dorison
+- [The relative effects of design thinking versus after-action review on team performance: An experiential/episodic team learning perspective.](10.1037-apl0001277.md) — Jingqiu Chen, Dana R. Vashdi, Qingyue Fan et al.
+- [When voice takes destructive rather than constructive forms in manager–employee dyads: A power-dependence perspective.](10.1037-apl0001287.md) — Jing Wu, Subrahmaniam Tangirala, Pengcheng Zhang
+- [Buffered by reflected glory? The effects of star connections on career outcomes.](10.1037-apl0001293.md) — Lei Liu, Martin J. Kilduff, Sun Young Lee et al.
+- [Correction to “The mitigation–signaling model: An integrative conceptual review of allyship behaviors’ consequences for marginalized individuals” by Tedder-King et al. (2025).](10.1037-apl0001313.md) — 
+- [Do not put all of your eggs in one basket: Multiverse analysis in applied psychology.](10.1037-apl0001291.md) — Jens Mazei, Cort W. Rudolph, Hannes Zacher et al.
+- [Managing online employer reviews: An impression management perspective for talent recruitment.](10.1037-apl0001285.md) — Kang Yang Trevor Yu, Kim Huat Goh, Clara Wen Lin Soo et al.
+- [The curvilinear effect of newcomer ingratiation on leader–member exchange: A dual-pathway model of supervisor attributions.](10.1037-apl0001292.md) — Siting Wang, Robert C. Liden, Haiyang Liu et al.
+- [The mitigation–signaling model: An integrative conceptual review of allyship behaviors’ consequences for marginalized individuals.](10.1037-apl0001286.md) — Alyssa Tedder-King, Melanie K. Prengler, Elad Netanel Sherf
+- [A neuropsychological examination of the nature of perceived person–environment fit.](10.1037-apl0001294.md) — Aichia Chuang, Yuping Chen, Tsung-Ren Huang et al.
+- [Attributions of diversity, equity, and inclusion signals in organizations: An integrative conceptual review, theoretical extension, and future research agenda.](10.1037-apl0001289.md) — Roxanne L. Ross, Horatio D. Traylor, Enrica Nicole Ruggs
+- [Chief executive officer (CEO) Machiavellianism and executive pay.](10.1037-apl0001290.md) — Tessa Recendes, Aaron Hill, Federico Aime et al.
+- [Correction to “Are unions friends or foes of high-performance work systems?” by Chung and Park (2025).](10.1037-apl0001346.md) — 
+- [How and for whom using generative AI affects creativity: A field experiment.](10.1037-apl0001296.md) — Shuhua Sun, Zhuyi Angelina Li, Maw‐Der Foo et al.
+- [How and when does trust in coworkers make newcomers more innovative? The dual roles of psychological safety and interpersonal conflict.](10.1037-apl0001297.md) — Francesco Montani, Lucas Dufour, Meena Andiappan
+- [Seeing the good in the bad: A self-affirmation model of organizational dehumanization.](10.1037-apl0001298.md) — Constantin Lagios, Simon Lloyd D. Restubog, Pauline Schilpzand et al.
+- [To give a fish or to teach how to fish: Examining leaders’ autonomy and dependency helping behaviors.](10.1037-apl0001299.md) — Jessica Jee Won Paek, Hemant Kakkar
+- [When are item nuances useful for prediction in organizations? Comparing the validity of item-level, scale-level, and ensemble machine learning models.](10.1037-apl0001339.md) — Chen Tang, Louis Hickman, Q. Chelsea Song et al.
+
+[← 返回 Journal of Applied Psychology](..)

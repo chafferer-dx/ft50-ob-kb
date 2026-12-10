@@ -1,0 +1,112 @@
+---
+title: "Journal of Management · 2022"
+---
+
+# Journal of Management · 2022
+
+共 102 篇
+
+- [Authenticity or Self-Enhancement? Effects of Self-Presentation and Authentic Leadership on Trust and Performance](10.1177-01492063211063807.md) — Tae‐Yeol Kim, Emily David, Tingting Chen et al.
+- [Executive Confidence: A Multidisciplinary Review, Synthesis, and Agenda for Future Research](10.1177-01492063211062566.md) — Ciarán Heavey, Zeki Şimşek, Brian Curtis Fox et al.
+- [More Bang for Their Buck: Why (and When) Family Firms Better Leverage Corporate Social Responsibility](10.1177-01492063211066057.md) — James G. Combs, Peter Jaskiewicz, Rahul Ravi et al.
+- [Network Dynamics and Organizations: A Review and Research Agenda](10.1177-01492063211063218.md) — Hongzhi Chen, Ajay Mehra, Stefano Tasselli et al.
+- [When Do Greedy Entrepreneurs Exhibit Unethical Pro-Organizational Behavior? The Role of New Venture Team Trust](10.1177-01492063211067517.md) — Friedrich Tacke, Mirjam Knockaert, Holger Patzelt et al.
+- [When Not One of the Crowd: The Effects of CEO Ideological Divergence on Lobbying Strategy](10.1177-01492063211073690.md) — Michael Seth Nalick, Scott Kuban, Jason W. Ridge et al.
+- [Compelling Questions in Research: Seeing What Everybody Has Seen and Thinking What Nobody Has Thought](10.1177-01492063211073068.md) — Zeki Şimşek, Ciarán Heavey, Brian Curtis Fox et al.
+- [Interacting Elements of Leadership: Key to Integration But Looking for Integrative Theory](10.1177-01492063211073069.md) — Daan van Knippenberg, David J. G. Dwertmann
+- [The Top Management Team: Conceptualization, Operationalization, and a Roadmap for Scholarship](10.1177-01492063211072459.md) — Ryan Adam Krause, Joseph Roh, Kimberly A. Whitler
+- [(Overcoming) Maternity Bias in the Workplace: A Systematic Review](10.1177-01492063221086243.md) — David F. Arena, Sabrina DeeAnn Volpone, Kristen P. Jones
+- [Addressing Endogeneity Without Instrumental Variables: An Evaluation of the Gaussian Copula Approach for Management Research](10.1177-01492063221085913.md) — Christine Eckert, Jan Hohberger
+- [Bringing the Manager Back Into Management Scholarship](10.1177-01492063221082555.md) — Herman Aguinis, David Bruce Audretsch, Caroline Flammer et al.
+- [Chinese Management Studies: A Matched-Samples Meta-Analysis and Focused Review of Indigenous Theories](10.1177-01492063211073067.md) — Wenjie Liu, Pursey P. M. A. R. Heugens, Frank Wijen et al.
+- [Diversity Ideologies, Beliefs, and Climates: A Review, Integration, and Set of Recommendations](10.1177-01492063221086238.md) — Lisa Michelle Leslie, Elinor Flynn
+- [Media Coverage of Earnings Announcements: How Newsworthiness Shapes Media Volume and Tone](10.1177-01492063221080125.md) — Abbie Griffith Oliver, Robert James Campbell, Scott D. Graffin et al.
+- [On the Role of Institutional Logics in Legitimacy Evaluations: The Effects of Pricing and CSR Signals on Organizational Legitimacy](10.1177-01492063211070274.md) — Alex B. Bitektine, Fei Song
+- [Orchestrating Knowledge Networks: Alter-Oriented Brokering](10.1177-01492063221086247.md) — Paavo Ritala, Charlotte De Kort, Benoît Gailly
+- [Perceived Benefits and Costs of Empowerment: Conceptualization, Measure Development, and Its Impact on Empowering Leadership](10.1177-01492063221081443.md) — Soojung Han, Crystal Michele Harold, Joseph K. Kim et al.
+- [Role Theory Perspectives: Past, Present, and Future Applications of Role Theories in Management Research](10.1177-01492063221081442.md) — Aaron H. Anglin, Paula Ann Kincaid, Jeremy Collin Short et al.
+- [Setting the Stage for Success: How Participation Diversity Can Help Teams Leverage Racioethnic Diversity](10.1177-01492063221082522.md) — Derek R. Avery, Lauren A. Rhue, Patrick F. McKay
+- [Shine Bright Like a Diamond: When Signaling Creates Glass Cliffs for Female Executives](10.1177-01492063211067518.md) — Max Reinwald, Johannes Zaia, Florian Kunze
+- [The Coevolution of Emotional Job Demands and Work-Based Social Ties and Their Effect on Performance](10.1177-01492063221087636.md) — Andrew Parker, Christian Waldstrøm, Neha Parikh Shah
+- [The Influence of Task Environmental Uncertainty on the Balance Between Normative and Strategic Corporate Social Responsibility](10.1177-01492063211070270.md) — David Joel Skandera, Aaron Francis McKenny, James G. Combs
+- [The Interplay Between Supplier-Specific Investments and Supplier Dependence: Do Two Pluses Make a Minus?](10.1177-01492063221087643.md) — Niels J. Pulles, Chris Ellegaard, Jasper Veldman
+- [What Constitutes a Methodological Contribution?](10.1177-01492063221088235.md) — Donald D. Bergh, Brian Boyd, Kris Byron et al.
+- [When Is Less More? Boundary Conditions of Effective Entrepreneurial Bricolage](10.1177-01492063221077210.md) — Paul Steffens, Ted Baker, Per Davidsson et al.
+- [Culture Creation and Change: Making Sense of the Past to Inform Future Research Agendas](10.1177-01492063221081031.md) — Yeun Joon Kim, Soo Min Toh, Sooyun Baik
+- [Does an Employee-Experienced Crisis Help or Hinder Creativity? An Integration of Threat-Rigidity and Implicit Theories](10.1177-01492063221082537.md) — Inseong Jeong, Yaping Gong, Bi-Juan Zhong
+- [Faults and Faultlines: The Effects of Board Faultlines on CEO Dismissal](10.1177-01492063221083889.md) — Taekjin Shin, Jihae You
+- [How Can It Be Made Right Again? A Review of Trust Repair Research](10.1177-01492063221089897.md) — Kinshuk Sharma, F. David Schoorman, Gary A. Ballinger
+- [How and When Perceptions of Top Management Bottom-Line Mentality Inhibit Supervisors’ Servant Leadership Behavior](10.1177-01492063221094263.md) — Mayowa Tosin Babalola, Samantha L. Jordan, Shuang Ren et al.
+- [Pay Information Disclosure: Review and Recommendations for Research Spanning the Pay Secrecy–Pay Transparency Continuum](10.1177-01492063221079249.md) — Michelle Brown, Anthony J. Nyberg, Ingo Weller et al.
+- [Social Class and Work: A Review and Organizing Framework](10.1177-01492063221076822.md) — Jennifer J. Kish-Gephart, Kristie Joy Neff Moergen, Jacqueline Tilton et al.
+- [Work Effort: A Conceptual and Meta-Analytic Review](10.1177-01492063221087641.md) — Chad H. Van Iddekinge, John D. Arnold, Herman Aguinis et al.
+- [Bundle Up Before You Go: Toward a Bundle Approach to Product Categorization](10.1177-01492063221094264.md) — Jie Yang, Stan Xiao Li
+- [Elite Pipelines: How Elite School Ties Are Reflected in Interfirm Employee Migration](10.1177-01492063221097896.md) — Matthew A. Josefy, Joseph S. Harrison, Michael Deane Howard
+- [Employees’ Emotional and Behavioral Reactions to Corporate Social Irresponsibility](10.1177-01492063221100178.md) — Corentin Hericher, Flore Bridoux
+- [Executive Board Chairs: Examining the Performance Consequences of a Corporate Governance Hybrid](10.1177-01492063221102394.md) — Robert Langan, Ryan Adam Krause, Markus Menz
+- [Human Capital Resources: Reviewing the First Decade and Establishing a Foundation for Future Research](10.1177-01492063221085912.md) — Caitlin Ray, Spenser M. Essman, Anthony J. Nyberg et al.
+- [Reporting Interaction Effects: Visualization, Effect Size, and Interpretation](10.1177-01492063221088516.md) — Kevin R. Murphy, Herman Aguinis
+- [Terminating Franchisees: Does It Improve Franchisor Performance?](10.1177-01492063221088507.md) — Stephen K. Kim, Sungwook Min
+- [Threats and Responses in Organizational Research](10.1177-01492063221080431.md) — Brian L. Connelly, Wei Shi
+- [Transactive Memory Systems, Temporary Teams, and Conflict: Innovativeness During a Hackathon](10.1177-01492063221102397.md) — Jay O’Toole, Michael P. Ciuchta, François Neville et al.
+- [When Disaster Strikes! An Interdisciplinary Review of Disasters and Their Organizational Consequences](10.1177-01492063221076808.md) — Heath R. Gregg, Simon Lloyd D. Restubog, Marie T. Dasborough et al.
+- [Within-Firm Variation in the Liability of Foreignness: A Demand-Based Perspective](10.1177-01492063221094261.md) — Mirko Hwan Benischke, Joost Rietveld, Arjen Slangen
+- [CEO's Hometown Identity and Corporate Social Responsibility](10.1177-01492063221104988.md) — Shenggang Ren, Helin Sun, H. J. Wang
+- [Cultural Friction in International Joint Ventures: Whose Cultural Distance Affects Market Reactions?](10.1177-01492063221104030.md) — Chengguang Li
+- [Employee Constructive Voice: An Integrative Review and a Dyadic Approach](10.1177-01492063221108654.md) — You Jin Kim, Chak Fu Lam, Jo K. Oh et al.
+- [How Leaders Drive Followers’ Unethical Behavior](10.1177-01492063221104031.md) — Salar Mesdaghinia, Robert Eisenberger, Xueqi Wen et al.
+- [Platform Owner Entry Into Complementor Spaces Under Different Governance Modes](10.1177-01492063221094759.md) — Hye Young Kang, Fernando F. Suárez
+- [To Change or Not to Change? Evidence on the Steadiness of More Hubristic CEOs](10.1177-01492063221104398.md) — Marc Kowalzick, Moritz Appels
+- [Walking the Tightrope: Coopetition Capability Construct and Its Role in Value Creation](10.1177-01492063221107873.md) — Rajnish Rai, Devi R. Gnyawalị, Himanshu Bhatt
+- [When Does It (Not) Pay to Be Good? Interplay Between Stakeholder and Competitive Strategies](10.1177-01492063221106433.md) — Ye He, Raveendra Chittoor
+- [Corrigendum to the Evolution of Resource-Based Inquiry: A Review and Meta-Analytic Integration of the Strategic Resources–Actions–Performance Pathway](10.1177-01492063221106512.md) — 
+- [Getting Outdoors After the Workday: The Affective and Cognitive Effects of Evening Nature Contact](10.1177-01492063221106430.md) — Anthony C. Klotz, Shawn T. McClean, Junhyok Yim et al.
+- [Improving the Lives of Leaders: The Beneficial Effects of Positive Leader Self-Reflection](10.1177-01492063221110205.md) — Klodiana Lanaj, Trevor A. Foulk, Remy E. Jennings
+- [Nothing Ventured, Nothing Gained: A Meta-Analysis of CEO Overconfidence, Strategic Risk Taking, and Performance](10.1177-01492063221110203.md) — Barbara Burkhard, Charlotta Agneta Sirén, Marc van Essen et al.
+- [What We (Do Not) Know About Punishment Across Organizational Boundaries](10.1177-01492063221106420.md) — Erin Frey, Gabrielle S. Adams, Jeffrey Pfeffer et al.
+- [Working Hard or Hardly Working? An Examination of Job Preservation Responses to Job Insecurity](10.1177-01492063221107877.md) — Mindy Krischer Shoss, Shiyang Su, Ann E. Schlotzhauer et al.
+- [Burning up on Reentry: The Effect of Entrepreneurial Exit in the Hiring Context](10.1177-01492063221117119.md) — Jacob A. Waddingham, Miles A. Zachary, H. Jack Walker
+- [CEO Sociopolitical Activism as a Signal of Authentic Leadership to Prospective Employees](10.1177-01492063221110207.md) — Moritz Appels
+- [Contributive Justice: An Invisible Barrier to Workplace Inclusion](10.1177-01492063221116089.md) — Quinetta M. Roberson, William Scott
+- [Crossing the Streams of Plural Governance Research: Simultaneously Considering Franchising, Dual Distribution, and Concurrent Sourcing](10.1177-01492063221115061.md) — Sarah B. Sørensen, Glenn Hoetker, Michael J. Leiblein et al.
+- [Defense in Competition: Multimarket and Structural Effects of Firm-Specific Competition on Risk Transfer](10.1177-01492063221117530.md) — Jifeng Yu, Yijia Lin
+- [Deploying to Develop Unit Human Capital Resources](10.1177-01492063221113541.md) — Peter T. Gallagher, John E. Mathieu, Greg Reilly
+- [Gender Salience and Recategorization of New Directors: The Role of Political Ideology](10.1177-01492063221110204.md) — Dawn Yi Lin Chow, Andreas P. Petrou, Andreas Procopiou
+- [Integration of CSR Criteria Into Executive Compensation Contracts: A Cross-Country Analysis](10.1177-01492063221110200.md) — Simone Aresu, Reggy B. H. Hooghiemstra, Andrea Melis
+- [Known and Unknown Mental Illness: Uncovering the Multiple Routes to Workplace Inequities](10.1177-01492063221111758.md) — Adrienne J. Colella, Alecia Marie Santuzzi
+- [Not-for-Profit Organizations: A Multi-Disciplinary Review and Assessment From a Strategic Management Perspective](10.1177-01492063221116581.md) — Inn Hee Gee, Peter Inho Nahm, Tieying Yu et al.
+- [Quits Versus Discharges Across Job Levels: Revisiting the Positive Side of Turnover](10.1177-01492063221108921.md) — Cristina Simón, Emmanouil Avgerinos, Elena Revilla
+- [Rule Violation and Time-to-Enforcement in Weak Institutional Environments: A Good Faith Perspective](10.1177-01492063221108931.md) — Jun Xia, Yusi Jiang, Heli C. Wang et al.
+- [Back to School: CEOs’ Pre-Career Exposure to Religion, Firm's Risk-Taking, and Innovation](10.1177-01492063221076816.md) — Guoli Chen, Shuqing Luo, H. J. Wang et al.
+- [Employer-Sponsored Career Development Practices and Employee Performance and Turnover: A Meta-Analysis](10.1177-01492063221125143.md) — Thomas W. H. Ng, Frederick Hong‐kit Yim, Haoyang Chen et al.
+- [Envy Influences Interpersonal Dynamics and Team Performance: Roles of Gender Congruence and Collective Team Identification](10.1177-01492063221121597.md) — Kenneth Tai, Sejin Keem, Ki‐Young Lee et al.
+- [Good Soldiers Instead of Good Change Agents: Examining the Dual Effects of Self-Sacrificial Leadership on Pro-Social Behavior and Change-Oriented Behavior in Teams](10.1177-01492063221117529.md) — Shengming Liu, Ning Li, Minya Xu
+- [Interactive Effects of Receiver Power and Generator Status on Endorsement of Creative Ideas](10.1177-01492063221123262.md) — Jing Zhou, Junfeng Wu, Xiaoye May Wang
+- [Leading the Board in a Crisis: Strategy and Performance Implications of Board Chair Directive Leadership](10.1177-01492063221121584.md) — Ryan Adam Krause, Michael C. Withers, Mary J. Waller
+- [On the Edge of Destruction: An Impaired-Regulation Model of Destructive Entrepreneurial Action](10.1177-01492063221126710.md) — Dean A. Shepherd, Stella Seyb, Vangelis Souitaris
+- [Organizational Autonomy: A Review and Agenda for Future Research](10.1177-01492063221123264.md) — Jean-Luc Arrègle, Brice A. Dattee, Michael A. Hitt et al.
+- [Organizational Social Relations and Social Embedding: A Pluralistic Review](10.1177-01492063221117120.md) — Audrey-Anne Cyr, Isabelle Le Breton‐Miller, Danny Miller
+- [Pulling Together While Falling Apart: A Relational View on Integration in Serial Acquirers](10.1177-01492063221121788.md) — Hélène Loe Colman, Randi Lunnan
+- [The Background on Executive Background: An Integrative Review](10.1177-01492063221120392.md) — Joanna Tochman Campbell, Hansin Bilgili, Craig Crossland et al.
+- [Using Sports Data to Advance Management Research: A Review and a Guide for Future Studies](10.1177-01492063221117525.md) — Fabio Fonti, Jan-Michael Roß, Paolo Aversa
+- [Visible but Hidden: An Intersectional Examination of Identity Management Among Sexual Minority Employees](10.1177-01492063221121787.md) — Lindsay Y. Dhanani, Rebecca R. Totton, Taylor K. Hall et al.
+- [A Multidimensional Framework for Examining the Effects of Social Class on Organizational Behavior](10.1177-01492063221126490.md) — Stéphane Côté
+- [How Shareholders Impact Stakeholder Interests: A Review and Map for Future Research](10.1177-01492063221126707.md) — Mark R. DesJardine, Muhan Zhang, Wei Shi
+- [Human Sustainability and Work: A Meta-Synthesis and New Theoretical Framework](10.1177-01492063221131541.md) — Christopher M. Barnes, David T. Wagner, Kira Schabram et al.
+- [Networking Fast and Slow: The Role of Speed in Tie Formation](10.1177-01492063221132483.md) — Julia Brennecke, Gökhan Ertug, Tom Elfring
+- [Private Equity: Antecedents, Outcomes, Mediators, and Moderators](10.1177-01492063221127907.md) — Patia J. McGrath, Atul A. Nerkar
+- [Strategic Rhythms: Insights and Research Directions](10.1177-01492063221127910.md) — Pengxiang Zhang, Richard L. Priem, Donghan Wang et al.
+- [Corporate Political Connections: A Multidisciplinary Review](10.1177-01492063221136839.md) — Yifan Wei, Nan Jia, Jean‐Philippe Bonardi
+- [Coworker Narcissism: Employee Emotional and Behavioral Reactions as Moderated by Bottom-Line Mentality and Trait Competitiveness](10.1177-01492063221132791.md) — Rebecca Lee Greenbaum, Truit W. Gray, Aaron Hill et al.
+- [High Performer Peer Effects: A Review, Synthesis, and Agenda for Future Research](10.1177-01492063221138225.md) — Jonathan Hendricks, Matthew L. Call, Elizabeth M. Campbell
+- [Identity-Consistent Self-Image Maintenance Following Leader Abuse: Integrating Self-Presentation and Self-Concept Orientation Perspectives](10.1177-01492063221132794.md) — Lei Vincent Huang, Ted A. Paterson, Siting Wang
+- [Leaders’ Impulsive Versus Strategic Abuse, Goal Realization, and Subsequent Supportive Behaviors: A Self-Regulation Perspective](10.1177-01492063221132481.md) — Mingyun Huai, Huiwen Lian, Jiing‐Lih Farh et al.
+- [The Perverse Consequence of Firms’ Negative Publicity in Stigmatized Industries: CEOs' Board Appointments](10.1177-01492063221133744.md) — Mohamad Sadri, Caterina Moschieri
+- [Unpacking Virtual Work's Dual Effects on Employee Well-Being: An Integrative Review and Future Research Agenda](10.1177-01492063221131535.md) — N. Sharon Hill, Carolyn M. Axtell, Sumita Raghuram et al.
+- [Antecedents of Organizational Identification: A Review and Agenda for Future Research](10.1177-01492063221140049.md) — Hannah Weisman, Chia‐Huei Wu, Katsuhiko Yoshikawa et al.
+- [Corporate Political Activity, Reimagined: Revisiting the Political Marketplace](10.1177-01492063221137069.md) — Ivana V. Katic, Amy J. Hillman
+- [Improving Our Field Through Code and Data Sharing](10.1177-01492063221141861.md) — Timothy J. Quigley, Aaron Hill, Andrew B. Blake et al.
+- [The Collective Candidate Experience: Theory and Business Unit Consequences](10.1177-01492063221139422.md) — Lynn A. McFarland, Robert E. Ployhart, William James Shepherd et al.
+- [Work-Life Flexibility Policies From a Boundary Control and Implementation Perspective: A Review and Research Framework](10.1177-01492063221140354.md) — Ellen Ernst Kossek, Matthew B. Perrigino, Brenda A. Lautsch
+
+[← 返回 Journal of Management](..)
