@@ -30,4 +30,6 @@ if __name__ == "__main__":
     run("enrich_abstracts.py", "--all", "--recent")
     run("fetch_fulltext.py", "--all")
     run("build_kb.py")
+    run("build_site.py")
+    run("build_search.py")
     print("\n更新完成。提交并推送以部署：git add -A && git commit -m update && git push")

@@ -220,7 +220,7 @@ window.addEventListener('DOMContentLoaded', function () {
     new PagefindUI({
         element: "#search",
         showSubResults: true,
-        baseUrl: "{{ '/pagefind/' | relative_url }}"
+        bundlePath: "{{ '/pagefind/' | relative_url }}"
     });
 });
 </script>
