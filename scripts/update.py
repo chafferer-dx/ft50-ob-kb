@@ -29,6 +29,7 @@ if __name__ == "__main__":
     run("collect_metadata.py", "--all")
     run("enrich_abstracts.py", "--all", "--recent")
     run("fetch_fulltext.py", "--all")
+    run("build_vectors.py", "--all")
     run("build_kb.py")
     run("build_site.py")
     run("build_search.py")
