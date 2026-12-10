@@ -1,0 +1,2632 @@
+Linguistic Inclusiveness in Organizations: A Russophone Bank in Post-Soviet Kazakhstan
+https://doi.org/10.5465/amj.2020.1226
+DOI: 10.5465/amj.2020.1226
+OA: green | License: cc-by-nc-nd
+
+ 
+ 
+Linguistic Inclusiveness in Organizations:  
+A Russophone Bank in Post-Soviet Kazakhstan 
+ 
+ 
+ 
+ 
+EunJoo Koo 
+Dhillon School of Business 
+University of Lethbridge 
+eunjoo.koo@uleth.ca 
+ 
+ 
+ 
+ 
+Anna Kim 
+Desautels Faculty of Management 
+McGill University 
+anna.kim@mcgill.ca 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+We would like to thank the following people, who contributed substantially to the 
+development of this manuscript: Heather Vough (the associate editor handling our 
+manuscript), Alex Bitektine, Yuliya Darmenova, Robbin Derry, Vincent Hardy, Ann 
+Langley, Robert Nason, Geneviève Renaud, Coline Ruwet, Siddarth Saxena, Christopher 
+Yenkey, Hami Yousefdehi, Damir Zhandossov, and three exceptional anonymous reviewers. 
+We are deeply grateful to our informants in Kazakhstan for their hospitality, insights, and 
+generosity.  
+
+
+Linguistic Inclusiveness in Organizations:  
+A Russophone Bank in Post-Soviet Kazakhstan 
+ABSTRACT 
+Organizations increasingly operate in diverse languages to serve external stakeholders, yet 
+often adopt monolingual practices for internal work processes. As language is both a skill and 
+a source of identity, low-status language speakers may experience identity-based exclusion in 
+such organizations, regardless of their common corporate language skills. We thus explore 
+how linguistic inclusiveness can emerge among tensions between the demands for 
+multilingual services and the need for a lingua franca in organizations. Grounded in a 
+qualitative study of a Russophone bank in Kazakhstan, we theorize how actors with different 
+linguistic and sociocultural backgrounds engage in sociolinguistic work, i.e., everyday 
+actions that shape practices surrounding the use of a particular tongue within an organization, 
+in the context of changing linguistic dynamics in society. Through sociolinguistic work, 
+members of marginalized, in-between, and dominant groups respond to societal changes and 
+influence others’ perceptions of languages and behaviors, ultimately reshaping internal 
+linguistic dynamics over time. By conceptualizing language as an important dimension of 
+diversity, theorizing the emergence of linguistic inclusiveness through sociolinguistic work, 
+and highlighting the critical role of an in-between group in this process, we advance research 
+at the intersection of languages and inclusiveness in organizations.  
+Employees often face exclusion in workplaces due to multiple characteristics (e.g., 
+race, gender) that collectively make them marginalized (Melaku, 2019; Thatcher, Hymer, & 
+Arwine, 2023). For example, Black women may be excluded because of their gender or race 
+or both (Crenshaw, 1989; Ponce de Leon & Rosette, 2022). Language is an important 
+element of the speaker’s identity1 (Bourdieu, 1991; Bucholtz & Hall, 2004) and therefore 
+constitutes another key dimension of diversity which intersects with other characteristics such 
+as culture, ethnicity, and nationality (Irvine, 1989; Rosa, 2019). In this regard, low-status 
+language speakers2 may experience exclusion not only due to their first language but also 
+1 In the field of sociolinguistics, it has long been established that language is an important source of individual 
+and group identities (Hudson, 1996; Wardhaugh & Fuller, 2021). Individuals have emotional attachment to their 
+first language (Al Mallees, 2022; Fishman, 1999) and the same language speakers tend to share common 
+sociocultural experiences, knowledge, and values (Gumperz & Cook-Gumperz, 1982; Labov, 1972). 
+2 In relation to languages, a marginalized group is formed of individuals who primarily speak a language 
+associated with lower, and even subordinated and undervalued, positions in society (Ferguson, 1959; 
+Gunnarsson, 2014). The use of such languages is often limited to informal settings and treated as a marker of 
+low education or backwardness. Marginalized language groups exist alongside dominant groups of individuals 
+who primarily speak languages that are highly regarded and serve an official role at a certain time and place 
+(Bourdieu, 1991; Heller, 2006). Acknowledging that languages have different statuses in organizations and 
+society, and following the convention in sociolinguistics, we refer to the former languages as low-status 
+languages and the latter as high-status languages. 
+This is the author accepted manuscript version of: EunJoo Koo & Anna Kim (2024) ‘Linguistic inclusiveness in organizations: A Russophone 
+bank in post-Soviet Kazakhstan.’ Academy of Management Journal, 67 (6): 1577–1611. https://journals.aom.org/doi/abs/10.5465/amj.2020.1226
+
+
+because of multiple marginalized identities (e.g., ethnic, cultural identities) intertwined with 
+their first language.  
+Nevertheless, unlike other dimensions of diversity such as gender and race, language 
+is often considered only as a skill in the organizational context. While one cannot easily be 
+“trained” to become a man (or woman) or White (or Black), one can acquire multiple 
+language skills with deliberate efforts. Given that languages can be learned and a lingua 
+franca is necessary for internal communications, low-status language speakers are commonly 
+expected to acquire a new language skill and discouraged (or even prohibited) to speak 
+languages that constitute their unique identities (Boussebaa & Brown, 2017; Neeley & 
+Dumas, 2016). In this context, existing theories of diversity and inclusion, which suggest that 
+assimilation can be prevented by ensuring that employees do not compromise their unique 
+identities (Ferdman, 2010, 2017; Shore et al., 2011), may not be sufficient to address distinct 
+challenges experienced by low-status language speakers – as there is a practical and 
+legitimate need for a common corporate language. It is therefore crucial to understand the 
+unique dynamics created by the two aspects of language (as a skill and a source of identity), 
+notably tensions between the need for a lingua franca and the importance of recognizing low-
+status language speakers’ unique identities that are rooted in their first language. 
+Considering that marginalized groups can acquire skills in high-status languages yet 
+may still experience identity-based exclusion, we conceptualize the notion of linguistic 
+inclusiveness in organizations as a degree to which different language speakers feel 
+connected with other members of the organization and feel respected for unique identities 
+regardless of their language’s status. Linguistic inclusiveness becomes a particularly 
+important organizational issue when demands for multilingual services increase in society, 
+for example with a growing number of immigrants or in post-colonial societies where low-
+status languages become more important after independence. In such contexts, marginalized 
+
+
+groups make important contributions to organizations with their unique language skills yet 
+are often pushed to exclusively use a high-status language for internal communications, 
+facing a risk of identity-based exclusion (Gibson, 2004; Outten & Golden, 2017). We are, 
+therefore, motivated to understand: How can linguistic inclusiveness emerge among tensions 
+between the demands for multilingual services and the need for a lingua franca in 
+organizations? 
+We explore this question through a qualitative study of a Russophone bank in post-
+Soviet Kazakhstan, where Kazakh was incorporated into business operations in response to 
+growing societal demands for multilingual services. Our analysis focuses on three groups 
+with different linguistic and sociocultural backgrounds, as well as distinct roles and 
+occupations within the bank: Russophone monolingual bankers, Russophone receptive 
+bilingual3 bankers, and Kazakhophone bilingual language workers. Our data show that 
+language workers experienced a sense of frustration and disrespect when bankers maintained 
+an exclusive use of Russian internally by delimiting their own and language workers’ use of 
+Kazakh. In the context of the growing importance of Kazakh in society, language workers 
+nudged receptive bilingual bankers who shared some elements of cultural and ethnic 
+identities to speak Kazakh occasionally. The language workers’ nudging as well as societal 
+changes, in turn, led the receptive bilinguals to recognize Kazakh as a useful resource for 
+interpersonal relations. When the receptive bilinguals engaged in bounded code-switching, 
+language workers felt a greater sense of belonging. The changing linguistic dynamics further 
+ 
+3A receptive bilingual is generally understood as a person who can speak one language fluently, while being 
+able to understand, and perhaps speak a bit, another language (Rehbein, ten Thije, & Verschik, 2012; Romaine, 
+1995). While receptive bilinguals refer to a wide range of groups across the world, the phenomenon is 
+particularly common for individuals who learned two languages from the childhood yet had few opportunities to 
+practice one of them (Basham & Fathman, 2008; Sherkina-Lieber, 2020). For example, Indigenous populations 
+that are fluent in colonial languages (e.g., English) yet have some or limited competence in their native 
+languages (e.g., Maori in New Zealand, Inuktitut in Canada) are considered as receptive bilinguals (Ka’ai-
+Mahuta, 2011; Sherkina-Lieber, Pérez-Leroux, & Johns, 2011). This is also the case for the second or third 
+generation of immigrants (e.g., Hispanics and Korean descendants in North America) who speak the language of 
+a hosting country (e.g., English in the US) as a first language and have some or limited competence in their 
+heritage languages (Beaudries, 2009; Choi, 2015). 
+
+
+allowed monolingual bankers to recognize the added value of Kazakh in managing 
+interpersonal relations. When monolingual bankers enacted code-switching, even though it 
+was largely symbolic, language workers felt that their unique identities were respected.   
+We make three key contributions to research on languages and inclusiveness in 
+organizations. First, by deeply engaging with the two aspects of languages (i.e., a skill and a 
+source of identity), we provide a novel understanding of linguistic inclusiveness as well as a 
+process through which linguistic inclusiveness can emerge in organizations. In doing so, we 
+conceptualize language as an important yet underexplored dimension of diversity that 
+underpins the experiences of inclusive or exclusionary practices, thereby advancing the 
+understanding of intersectionality and inclusiveness in organizations. Second, by theorizing 
+the cognitive underpinnings and behavioral manifestations of sociolinguistic work, we 
+provide important concepts and frameworks for understanding how different actors influence 
+linguistic inclusiveness in organizations in the context of changing linguistic dynamics in 
+society. Lastly, by investigating the interactions of marginalized, in-between, and dominant 
+groups, we highlight the critical role of in-between groups in the emergence of inclusiveness. 
+As in-between groups are relatable to both marginalized and dominant groups, they hold the 
+potential to accommodate new practices promoted by marginalized groups as well as to elicit 
+changes in the practices of dominant groups. Our study thus provides novel insights on how 
+different groups with overlapping characteristics can influence one another and move towards 
+greater inclusiveness in organizations while responding to societal changes. 
+THEORETICAL BACKGROUND 
+Inclusiveness in Organizations 
+In the organizational context, inclusiveness is understood as a degree to which 
+employees feel connected with other members of the organization and feel respected for their 
+unique characteristics regardless of their gender, ethnic, racial, and other identities (Mor 
+
+
+Barak, 2000; Pelled, Ledford, & Mohrman, 1999). Diversity and inclusion researchers 
+generally agree that ‘belongingness’ and ‘uniqueness’ are two important dimensions that 
+make organizations more inclusive (Ferdman, 2017; Mor Barak, 2015; Roberson, 2019; 
+Shore et al., 2011). Employees, including those from traditionally marginalized backgrounds 
+(e.g., Black, women), need to build relations and feel connected with others to fulfill their 
+desire for belongingness (Bryer, 2020; Shore et al., 2011). At the same time, individuals also 
+have a need to maintain distinctive and differentiated identities – referred to as ‘uniqueness’ – 
+without being pushed to assimilate into the dominant culture (Ferdman, 2013; Randel et al., 
+2018; Shore et al., 2011). In this sense, building inclusive organizations requires an 
+environment in which diverse employees feel a sense of belonging without feeling the need 
+to give up or compromise their unique identities (Ferdman, 2017).   
+As diversity grows in different parts of the world, inclusiveness has become an 
+important issue for organizations, especially for the members of traditionally marginalized 
+groups. Marginalized groups, in terms of race, ethnicity, or gender, often play a critical role 
+in connecting organizations with heterogenous stakeholders (Thomas & Ely, 1996) by 
+working in “boundary positions” (Ely & Thomas, 2001: 245). However, they may experience 
+exclusion with negative feelings (e.g., a sense of frustration and disrespect) when their needs 
+for a sense of belonging and respect for their unique identities are unfulfilled. In a study of a 
+financial institution in the US, Ely and Thomas (2001) explain that Black employees made 
+distinct contributions in boundary positions (e.g., by dealing with Black clients) yet faced 
+pressures to fit into the dominant White culture. In such contexts, a sense of frustration 
+emerges as employees feel disconnected from others in the organization due to differences in 
+characteristics related to their identity (Kulkarni, 2015; Olafsen, Halvari, & Frølund, 2021; 
+Wu et al., 2019). Employees also feel disrespected when their unique features and qualities 
+are dismissed (Lilly, 2020; Rogers & Ashforth, 2017). The negative experiences lead 
+
+
+employees to perceive that they have low value or are invisible within the organization 
+(Dutton, Debebe, & Wrzesniewski, 2016), reflecting an exclusionary environment. 
+Given that identity-based discriminations are salient in many organizations (Mor Barak, 
+2015), earlier research on diversity and inclusion often focused on a particular identity such 
+as gender (Ely, 1995; Rigg & Sparrow, 1994) or race (Avery, 2003; Kluegel, 1978). Yet, 
+recognizing the importance of understanding the experiences of historically marginalized 
+groups with multiple stigmatized social categories, management scholars began to attend to 
+intersectionality, most notably the exacerbated challenges faced by Black women (Melaku, 
+2019; Ponce de Leon & Rosette, 2022; Smith et al., 2019). Indeed, as Crenshaw (1989) 
+suggests, individuals have multiple characteristics that collectively make one marginalized or 
+dominant. A Black woman may face exclusion because of gender discrimination or race 
+discrimination or both – just as an accident at an intersection can be caused by cars in any or 
+all directions (Crenshaw, 1989: 149; King, 1988). Therefore, intersectionality studies have 
+discussed the ongoing struggles of Black women in workplaces such as less support, low 
+status, and pay gap relative to White women and/or Black men (Cheeks, 2018; Smith, 2021; 
+Washington & Roberts, 2019). While gender and race have been dominantly studied as two 
+key dimensions of diversity in intersectionality research, recent studies began to consider 
+other dimensions such as class, religion, and disability (e.g., Brown, 2014; Dickens & 
+Chavez, 2018; Ghumman & Ryan, 2013; Kallschmidt & Eaton, 2019).  
+Nevertheless, language remains underexplored despite its relevance to the understanding 
+of intersectionality and inclusiveness in organizations. For example, Thatcher and colleagues 
+(2023) identified and tabulated various intersecting dimensions of diversity (e.g., race, 
+gender, ethnicity, age, disability, sexual orientation, nationality, occupation, socioeconomic 
+status, religion) based on a review of 153 articles on intersectionality in workplaces. Yet, 
+language was not recognized as one of the meaningful dimensions and discussed in reference 
+
+
+to only one article that mainly focused on gender, ethnicity, and migrant status (Hwang & 
+Beauregard, 2022). This shows an important blind spot in prior research given that languages 
+intersect with the speakers’ other characteristics (e.g., cultural and social identities, ethnicity, 
+nationality) and create distinctions and hierarchies between different language speakers in 
+society (Bourdieu, 1991; Bucholtz & Hall, 2004). Just as Black women experience 
+marginalization at the intersection of gender and racial discrimination, low-status language 
+speakers often face exclusion in organizations not only because of features related to their 
+language practices (e.g., accents) but also because of their multiple marginalized identities 
+(e.g., ethnicity, nationality) that intersect with their first language (Kim, Roberson, Russo, & 
+Briganti, 2019; Kulkarni & Sommer, 2015). In this regard, our focus on linguistic 
+inclusiveness provides opportunities to advance the existing knowledge of intersectionality 
+and inclusiveness in organizations by examining the experiences of marginalized groups 
+through the lens of language and related intersecting dimensions of diversity.  
+Furthermore, unlike gender and race, language is also a skill that can be acquired over 
+time – i.e., individuals can learn multiple languages. As a result, low-status language 
+speakers are often expected to fit into a dominant linguistic environment by learning and 
+using a high-status language (Boussebaa & Brown, 2017; Neeley & Dumas, 2016). Although 
+this phenomenon may appear to resemble the situation of assimilation, in which individuals 
+(e.g., Black) feel pressured to fit into a dominant (e.g., White) culture, existing theories of 
+diversity and inclusion – e.g., preventing assimilation by ensuring that employees do not 
+compromise or give up their unique identities (Ferdman, 2010, 2017; Shore et al., 2011) – are 
+insufficient to address distinct challenges faced by low-status language speakers. In the 
+context of language, fostering the uniqueness of low-status language speakers becomes 
+particularly challenging because of a practical and legitimate need for a lingua franca, which 
+enables organizations to openly impose a common corporate language (e.g., through an 
+
+
+English-only policy). When individuals are not allowed to use their first language, their 
+identities attached to the first language can be neglected internally, and it is unclear how to 
+ensure that employees do not compromise or give up their unique identities under such 
+conditions. The two aspects of language (as a skill and a source of identity), thus, point to the 
+possibility that language creates unique dynamics compared to other dimensions of diversity 
+(e.g., gender, race) in organizations. In the following section, we discuss the two aspects of 
+language in society and organizations, and how languages are deeply connected to 
+inclusiveness in workplaces.  
+Languages and Inclusiveness  
+Languages in society. In many multilingual societies, high-status language skills are 
+valued because a high-status language can provide various opportunities (e.g., job, social 
+status, cultural capital) to the speakers (Bourdieu, 1986, 1991; Irvine & Gal, 1997; Woolard, 
+1985). Therefore, members of marginalized groups, whose first language is a low-status 
+language, are willing to acquire high-status language skills and achieve upward social 
+mobility. In contrast, low-status language skills are often devalued in societies and associated 
+with limited access to political, economic, and cultural resources (Bamgbose, 2000; 
+Bourdieu, 1991). Due to limited usage and socioeconomic returns of low-status languages, 
+high-status language speakers often do not have a strong motivation or pressure to learn a 
+low-status language. In this sense, there are systematic reasons why native speakers of low-
+status language are more likely to learn a high-status language than vice versa.  
+Yet, language is not only a skill but also a fundamental source of identity. Using the 
+same language allows individuals to perceive themselves as a group that shares a common 
+culture and heritage (Gumperz, 1982). Through linguistic interactions, members of a 
+language group develop cultural commonalities such as a shared way of understanding the 
+world, social values, and norms over time (Anderson, 1983; Labov, 1972). At the same time, 
+
+
+different language speakers tend to distinguish ‘us’ from ‘them’ and feel social distance from 
+each other (Bucholtz & Hall, 2004; Gal & Irvine, 1995). Differentiation based on languages 
+can be further reinforced through various social interactions as languages are associated with 
+hierarchies in multilingual environments (Fishman, 1967; Irvine & Gal, 1997).  
+While obtaining a high-status language skill is critical for accessing various 
+opportunities in society, it is possible that low-status languages also gain importance in the 
+context of societal changes (Heller, 2010, 2011). In many post-colonial societies, previously 
+marginalized local languages (e.g., Hindi in India, Zulu in South Africa, Quechua in Bolivia) 
+were promoted throughout the processes of state formation after gaining independence 
+(Kamwangamalu, 2000; Rassool, 2007; Wight, 2014). Although colonial languages (e.g., 
+English, Spanish) are still widely used and perceived as high-status languages in such 
+countries, local/regional languages have become another important language in society. The 
+phenomenon is also visible in contexts where a large number of immigrants speak languages 
+that are distinct from those in the host country or region (Deniston, Holmes, Roer, & Sekerka, 
+2010; Gibson, 2004). For instance, many businesses and local governments in the US provide 
+bilingual services (i.e., English, Spanish) in response to the growing number of Spanish-
+speaking immigrants (e.g., Texas Health and Human Services, 2023; Thompson, 2021).  
+When the demands for low-status languages increase in society, competence in 
+previously marginalized languages can be recognized as an added value for the speakers 
+(Heller, 2003). For example, the ability to speak both high- and low-status languages can 
+provide the speakers with job opportunities as corporations increasingly provide multilingual 
+services. Such multilingual skills can be useful in workplaces as low-status language 
+speaking customers tend to feel a higher level of loyalty and satisfaction when receiving 
+services in their own languages (Holmqvist, 2011; Hyken, 2019). Thus, low-status languages 
+constitute an important source of identity for the native speakers and can also become a 
+
+
+useful skill with societal changes (Heller, 2011), even though high-status languages still 
+retain a dominant position in various multilingual societies (Mohanty, 2018; Rassool, 2007).  
+Languages in Organizations. In organizations, a high-status language is often 
+adopted as a common corporate language. As language is a skill that can be obtained over 
+time and one can have multiple language skills, acquiring a common corporate language skill 
+is often viewed as a solution to employees who face difficulties with their lack of competence 
+(Marschan, Welch, & Welch, 1997). By acquiring the skill, one can participate in dialogues, 
+obtain shared information, and build networks with others (Fredriksson, Barner-Rasmussen, 
+& Piekkari, 2006; Harzing & Feely, 2008). Adopting a high-status language (e.g., English) as 
+a common corporate language can also help organizations enter a global market, connect with 
+diverse international stakeholders, and attract new global talent (Neeley, 2013). While a 
+lingua franca is seen as an effective way to manage linguistic diversity, some scholars also 
+view a common corporate language as an “inclusive language”4 (Lauring & Klitmøller, 2017; 
+Lauring & Selmer, 2010). Klitmøller and Lauring (2016: 278) conceptualized an inclusive 
+language as “a form of communication that allows others to take part in the dialogue in spite 
+of inherent language differences”. From this perspective, inclusive language practices involve 
+choosing one language (as a skill) which enables everyone to participate in conversations. 
+Several studies in management and international business, however, implicitly 
+suggest tensions between using a common linguistic skill and recognizing the marginalized 
+groups’ unique identities that are attached to their first language (Hinds, Neeley, & Cramton, 
+2014; Neeley & Dumas, 2016; Vaara, Tienari, Piekkari, & Säntti, 2005). When a high-status 
+language is imposed, non-native speakers of the language may face identity-based exclusion 
+such as ethnic and cultural stereotyping (Kulkarni & Sommer, 2015; Teboul & Speicher, 
+ 
+4 In his work on the Australian government’ language discourses when addressing immigration issues, Clyne 
+(2005) originally used the concept of inclusive language in contrast to exclusionary terms and discourses 
+provided by the government. Later, some management scholars used the concept in the context of a tongue, 
+rather than a discourse (e.g., Lauring & Klitmøller, 2017).  
+
+
+2007). Non-native speakers may also be perceived as professionally incompetent due to a 
+lack of fluency (Vaara et al., 2005) or different accents (Kim et al., 2014; Matsuda, 1991). 
+Moreover, non-native speakers may feel that their unique identities are regulated through 
+language mandate as a “managerially-defined process of identity change” (Boussebaa & 
+Brown, 2017: 3). Given that languages are deeply intertwined with the speakers’ identities, a 
+common corporate language may not be an “inclusive language” for everyone.  
+In this context, we need a new theoretical lens to understand the unique dynamics of 
+inclusiveness created by the two aspects of language (as a skill and a source of identity). The 
+existing notion of “inclusive language” considers language only as a skill or “a unifying 
+code” for linguistically diverse employees (Lauring & Klitmøller, 2017: 308). In this view, 
+employees experience inclusiveness if everyone learns and speaks the same language. 
+However, even if one has full competence in a lingua franca, they may still be excluded due 
+to their language practices associated with national origins (e.g., Indian call center workers) 
+(Boussebaa, Sinha, & Gabriel, 2014), race (e.g., African-American slang) (King & Kinzler, 
+2020), or socioeconomic identities (e.g., British working-class accents) (Asare, 2022).   
+We, therefore, conceptualize the notion of linguistic inclusiveness as a degree to 
+which different language speakers feel connected with other members of the organization and 
+feel respected for unique identities regardless of their language’s status. Linguistic 
+inclusiveness is particularly important in a changing society, where the unique language skills 
+of low-status language speakers become valuable for responding to the demands for 
+multilingual services (Boutet, 2011; Selmier II, Newenham-Kahindi, & Oh, 2015) yet their 
+identities rooted in the first language can be neglected with the imposition of a lingua franca 
+within organizations (Kulkarni & Sommer, 2015; Vaara et al., 2005). The tensions between 
+the provision of multilingual services and the need for a lingua franca are reflected in an 
+example of Latina employees who filed a lawsuit against debt collection companies in the US 
+
+
+for discrimination towards Spanish-speaking employees (Outten & Golden, 2017). While 
+their first language (i.e., Spanish) was a useful skill for managing relationships with a large 
+number of Spanish-speaking customers, the employees argued that an English-only policy led 
+them to face racist comments and mocking internally. As the example suggests, low-status 
+language speakers may face exclusion not only due to their first language but also with other 
+marginalized characteristics (e.g., race, ethnicity, cultural identities) that intersect with their 
+first language. With this background, our study investigates the following question: How can 
+linguistic inclusiveness emerge among tensions between the demands for multilingual 
+services and the need for a lingua franca in organizations? 
+METHODS 
+Research Context 
+Our research context is the headquarters of KC Bank (a pseudonym of a bank in Almaty, 
+Kazakhstan), a Russophone organization which faced growing societal demands for services 
+in Kazakh in addition to Russian5. As a former Soviet Republic, Kazakhstan experienced 
+Russian occupation and control from the late 18th century until the country’s independence in 
+1991. While Russian was introduced in the region during the early years of the Russian 
+occupation, it became the primary language for higher education, professional occupations, 
+and social mobility in the 20th century, mainly through the Soviet ‘enlightenment project’ in 
+the 1920s and 1930s. Following the independence, the government introduced various laws 
+and policies – including the ‘Law of the Republic of Kazakhstan on Languages’ in 1997 
+(hereafter the 1997 language law) – as part of an effort to revive the Kazakh language and 
+culture. The history of linguistic Russification and post-Soviet policies to re-establish the 
+Kazakh language allowed us to observe changing dynamics of language use in society as well 
+ 
+5 KC Bank is a multinational corporation that offers investment, corporate, and retail banking services across 
+Kazakhstan as well as in Russia and other post-Soviet countries. As we investigated linguistic dynamics at the 
+head office, our study unfolds within the domestic context of a multilingual country (i.e., Kazakhstan).  
+
+
+as within organizations facing external demands for multilingual services. 
+Our study focuses on linguistic dynamics within the head office of KC Bank in Almaty, 
+the center of commerce and business in Kazakhstan. In response to increasing demands for 
+multilingual services, the bank began to provide services in three languages for their 
+operations in Kazakhstan: Russian, Kazakh, and English. Russian remained the main 
+language in KC Bank because of its importance for communicating with a large number of 
+Russophone clients in Kazakhstan as well as for operating in neighboring post-Soviet 
+countries. Kazakh became incorporated into business operations from the late 1990s onwards, 
+with an increase in societal demands. The use of English was expanded gradually throughout 
+the 2000s alongside the growing relationships with global partners (e.g., VISA, Western 
+Union). In this paper, we focused on the dynamics of Kazakh and Russian as they were the 
+two most spoken languages in Kazakhstan, including among the employees of KC Bank, with 
+direct relevance to inclusiveness in the organization.  
+Based on their languages and other characteristics (e.g., occupations, ranks), we 
+categorized our informants at KC Bank into three main groups: Russophone monolingual 
+bankers, Russophone receptive bilingual bankers, and Kazakhophone bilingual language 
+workers6 (see Table 1). While everyone in the head office spoke Russian fluently (otherwise 
+they would not have been employed7), their ability and willingness to communicate in 
+Kazakh varied. In order to understand the informants’ linguistic practices, the field researcher 
+asked their level of fluency in Kazakh at the beginning of the interview, complemented by 
+other relevant indicators such as their origin8, schools they attended (e.g., Russian, Kazakh, 
+or immersion school), and their preferred language for interviews. The informants’ own 
+ 
+6 We refer to Kazakh-Russian translators and Kazakhophone secretaries as language workers – an approximate 
+translation of the term ‘тіл мамандары’ used by KC Bank employees. 
+7 Our data show that job interviews were conducted only in Russian and job candidates who were perceived not 
+to be fluent in Russian were not hired by the bank.  
+8 In Kazakhstan, the southern part remained largely Kazakhophone while the northern part was Russophone. 
+
+
+evaluation of language proficiency was particularly helpful for us to understand their 
+attitudes towards Kazakh such as the potential willingness to speak in the language.   
+---------------------------------------------------------- 
+Insert Table 1 about here 
+---------------------------------------------------------- 
+ 
+Our research site offers a rich empirical context in which an intense process of political, 
+economic, and social transformation took place. This helped us observe how changes in 
+society led to pressures on monolingual organizations to provide multilingual services 
+through the work of a marginalized group. While our data are rooted in a unique empirical 
+context, we embraced a contextualization reasoning strategy (Ketokivi & Mantere, 2010) to 
+consider the unique context as an opportunity, rather than a limitation, for generating novel 
+insights (Welch, Piekkari, Plakoyiannaki, & Paavilainen-Mäntymäki, 2011). Most notably, as 
+the Kazakhophone language workers played a crucial role in connecting a monolingual 
+workplace to a multilingual society, the research setting allowed us to examine the 
+emergence of linguistic inclusiveness among tensions between the demands for multilingual 
+services and the need for a lingua franca in organizations. 
+Data Sources 
+The data were collected primarily through the first author’s four rounds of ethnographic 
+fieldwork in Kazakhstan: December 2013 to January 2014, March to May 2014, October to 
+November 2014, and February to Apr 2015 (eight months in total). Qualitative methods, 
+particularly observations and in-depth interviews, were useful for understanding changes in 
+linguistic practices and the perceptions of study participants regarding this process.  
+ In addition to data from KC Bank, we collected macro-level data which provided not 
+only historical and sociocultural backgrounds but also “contextualized explanations” (Welch 
+et al., 2011: 747) of KC Bank’s external operations, e.g., why bankers were sensitive to the 
+provision of multilingual services. Furthermore, the macro-level data helped us better 
+
+
+understand the internal dynamics of KC Bank, mainly changes in the perceptions and 
+behaviors of different actors over time, e.g., why bankers began to perceive Kazakh as a 
+useful skill for external operations, why language workers felt a sense of frustration, and why 
+bankers changed their language practices. By drawing upon the data collected from both 
+society and organization, we were able to build deeply contextualized explanations of how 
+linguistic inclusiveness emerged in KC Bank over time. 
+During the fieldwork, the field researcher used Kazakh, Russian, and English to 
+communicate with informants from different linguistic backgrounds. Her knowledge of local 
+languages and culture enabled direct interactions with informants and provided opportunities 
+to capture subtle nuances that can easily be lost in translations, such as humor and idiomatic 
+expressions. As speaking in the informants’ languages increases familiarity with them 
+(Outila, Piekkari, & Mihailova, 2019; Temple & Young, 2004), the field researcher’s 
+linguistic ability as a foreigner helped her build relationships with, and gain the trust of, local 
+participants. Her linguistic and sociocultural understanding was also useful in translating9 our 
+data as it allowed her to fully engage in “a process of intercultural interactions” beyond 
+simply finding equivalent words across languages (Chidlow, Plakoyiannaki, & Welch, 2014: 
+573). While the second author was not involved in fieldwork, she actively participated in the 
+collection of documents (e.g., annual reports, press releases) and provided a complementary 
+perspective to the first author’s deep engagement in the field. We describe three main data 
+sources (interviews, observations, and documents) in more detail below.  
+Interviews. The field researcher conducted 128 semi-structured interviews, including 43 
+interviews with KC Bank employees: 18 interviews with 15 bankers and 25 interviews with 
+21 language workers (including two group interviews with translators). She also interviewed 
+ 
+9 The field researcher translated the data into English. This approach enabled us to fully understand the data 
+beyond words and texts as she knew deep cultural meanings embedded in the conversations. She then checked 
+her work with native speakers of Kazakh and Russian to validate the accuracy of translation.  
+
+
+individuals from different linguistic, cultural, and occupational backgrounds, including 39 
+employees in other public and private sector organizations, 33 job seekers, 6 local scholars, 
+and 7 other informants (e.g., small business owners). Interviews with these diverse 
+informants across generations (from university students to retirees) were particularly helpful 
+for us to understand the changing linguistic dynamics in society over time. The interviews 
+ranged from 30 minutes to two hours, with the majority lasting about an hour.  
+Like many explorative qualitative studies, we began our research with a relatively broad 
+question, aiming to understand changing linguistic dynamics in organizations in the context 
+of societal changes. During the first round of fieldwork, the field researcher interviewed 
+policymakers, linguists, schoolteachers, and university professors, to understand broader 
+changes in language use in Kazakhstan. With this background, the second round of fieldwork 
+aimed to study linguistic dynamics in the labor market and workplaces, by interviewing job 
+seekers and employees in public and private organizations. The third and fourth rounds of 
+data collection focused on KC Bank. The field researcher conducted interviews with bankers 
+and language workers, including professional translators and other bilingual support workers 
+such as secretaries. To understand how informants perceived changes in linguistic practices 
+over two decades, the field researcher asked retrospective questions. For example, in addition 
+to discussing current linguistic practices, she asked informants to describe the use of different 
+languages at the workplace in the past and how they felt about and dealt with the changes. 
+Observations. Between December 2013 and April 2015, the field researcher observed 
+linguistic practices at private and public organizations in Almaty. Most importantly, she spent 
+one month at the head office of KC Bank between October and November 2014. She divided 
+her time between different departments and a tearoom (where employees took breaks) and 
+observed various activities from Monday to Friday. She then returned to the bank in February 
+and March 2015 for follow-up interviews and observations. At KC Bank, the field researcher 
+
+
+observed everyday conversations of employees in different situations (e.g., answering phone 
+calls, work-related discussions, and casual chats) as well as formal work meetings. In 
+addition, she observed the common conversation patterns of Almaty residents, for example, 
+in buses, supermarkets, bazaars, and shops, thereby experiencing the changes in people’s 
+language use and the increasing demands for multilingual services in society.  
+Documents. We also collected various documents (in Kazakh, Russian, and English) to 
+obtain information about KC Bank and the societal changes occurring in Kazakhstan since 
+the 1990s. The documents include KC Bank’s annual reports and marketing materials (e.g., 
+flyers, catalogues), written and visual materials from Almaty (e.g., photographs of street 
+signs and advertisements), legal and policy documents (e.g., 1997 language law, Kazakhstan 
+2030, Kazakhstan 2050), presidential annual speeches on languages, articles published in 
+local newspapers and on media websites (e.g., Kazinform, Khabar), and statistical reports 
+(e.g., Census, Kazakhstan government statistics). The documents provided a broader picture 
+of linguistic dynamics in Kazakhstan, public perceptions towards different languages, and 
+linguistic practices among Almaty residents over a period of two to three decades. 
+Furthermore, the documentary evidence allowed us to draw a clearer portrait of the bank’s 
+policies on the provision of services in different languages and its public relations strategy.  
+Data Analysis 
+As is the case for most qualitative studies, our data analysis involved a continuous and 
+iterative process of moving between the data and the literature (Miles & Huberman, 1994). 
+Our understanding of the emergence of linguistic inclusiveness among tensions between the 
+demands for multilingual services and the need for a lingua franca in organizations evolved 
+through four main stages of data analysis (see Table 2).  
+---------------------------------------------------------- 
+Insert Table 2 about here 
+---------------------------------------------------------- 
+ 
+
+
+In the first stage, we created a timeline of key events that took place in Kazakhstan and 
+KC Bank (Appendix) to understand changing linguistic dynamics in society and at KC Bank 
+over time. From the timeline, we obtained a clearer picture of societal changes, as well as KC 
+bank’s move towards operating in multiple languages by hiring Kazakhophone bilingual 
+language workers. We then analyzed linguistic dynamics within KC Bank by developing 
+‘thick descriptions’ (Geertz, 1973; Langley, 1999) of the changing relations between 
+language workers and bankers over time. Thick description involves detailed explanations of 
+illustrative vignettes as well as overall processes, allowing researchers to develop novel 
+insights on complex empirical phenomena (Cornelissen, 2017). Through this process, we 
+recognized that language workers not only helped bankers respond to external demands but 
+also affected bankers’ linguistic practices towards greater inclusiveness. The theme of 
+inclusiveness emerged as part of our analysis of this important change within KC Bank.  
+In the second stage, we initially coded data independently and then compared emerging 
+themes during numerous meetings. With an awareness that applying replication logic to 
+qualitative research may undermine the key strengths of qualitative methodologies (Pratt, 
+Kaplan, & Whittington, 2020), we approached our data with an interpretivist perspective to 
+generate novel insights from unique contexts (Welch et al., 2011) rather than, for example, 
+quantifying intercoder reliability. We also adopted a visual mapping strategy (Langley, 1999) 
+to analyze interactions between language workers and bankers over time, illustrating 
+language workers’ sociolinguistic work (e.g., buffering, nudging) and its impact on their 
+experience of inclusiveness. While this analysis helped us understand how language workers 
+contributed to changes in the linguistic practices of Russophone bankers, we realized that 
+language workers had different interactions with two distinct groups of bankers: receptive 
+bilinguals and monolingual bankers. Taking this surprise as an opportunity to search for new 
+explanations (Bryant & Charmaz, 2019; Charmaz, 2006), we decided to delve deeper into the 
+
+
+relations among the three groups.  
+In the third stage, we focused on the interactions of language workers, receptive 
+bilingual bankers, and monolingual bankers. Building on the literature on social-symbolic 
+work (Lawrence & Phillips, 2019), we analyzed the three groups’ sociolinguistic work in 
+greater detail to “theorize the arrows” for explaining how their interactions produced changes 
+(Feldman & Orlikowski, 2011: 1249; Welch & Paavilainen-Mäntymäki, 2013). We also 
+visualized the interactions of three groups (i.e., dominant, in-between, and marginalized 
+groups) to highlight the critical role of an in-between group in the emergence of linguistic 
+inclusiveness. While the analysis of three groups’ interactions enabled us to see the internal 
+dynamics shaped by actors’ ongoing sociolinguistic work, we also recognized the relevance 
+of macro-level changes in this process and the needs for deepening our understanding of the 
+relations between societal changes and internal linguistic dynamics at KC Bank. 
+In the fourth stage of data analysis, we, therefore, re-analyzed our data with a focus on 
+the interplay between actors’ internal sociolinguistic work and changing linguistic dynamics 
+in society. In this process, we identified four main trends of linguistic dynamics in society 
+that were relevant to understanding how different actors in KC Bank modified their 
+perceptions of languages and linguistic behaviors over time. We also elaborated on the 
+cognitive underpinnings and behavioral manifestations of sociolinguistic work to explain 
+how different meanings of language drive actors’ behaviors, which in turn create new 
+meanings. From these insights, we theorized how linguistic inclusiveness can emerge among 
+tensions between the demands for multilingual services and the need for a lingua franca in 
+organizations through sociolinguistic work, as well as the critical role of an in-between group 
+in this process, encapsulated in the revised thematic summary (Table 3). 
+FINDINGS 
+Our findings are presented in five subsections. We first explain the different status of 
+
+
+Russian and Kazakh in society and how monolingual practices dominated by Russian 
+prevailed at KC Bank in the 1990s. Second, we show how Russophone bankers began to 
+perceive Kazakh as a useful skill for external operations and hired Kazakhophone language 
+workers to provide multilingual services for external stakeholders in a changing society. 
+Third, we describe how the bankers’ perception of Russian as a sign of professionalism led 
+them to delimit the use of Kazakh internally, which in turn gave rise to the language workers’ 
+sense of frustration and disrespect. In the fourth subsection, we show how the language 
+workers’ perception of Kazakh as a source of identity, combined with societal changes, drove 
+them to nudge receptive bilingual bankers to modify their linguistic practices. When these 
+bankers perceived Kazakh as an important resource for interpersonal relations and 
+accommodated nudging, language workers felt a greater sense of belonging. Finally, we 
+discuss how monolingual bankers began to engage in symbolic code-switching and how the 
+new practice enhanced language workers’ sense of respect for uniqueness. A thematic 
+summary of how linguistic inclusiveness emerged at KC Bank and its implications is 
+presented in Table 3. The names of all informants in this section are pseudonyms. 
+---------------------------------------------------------- 
+Insert Table 3 about here 
+---------------------------------------------------------- 
+ 
+KC Bank: An Internally and Externally Monolingual Organization 
+During the Soviet period, knowledge of Russian was perceived to be a key asset for 
+social mobility and a requirement for a professional career in Kazakhstan. With limited 
+competence in Russian, it was difficult to succeed in political and professional fields, receive 
+high-quality social services (e.g., education, medical care), or participate in cultural domains 
+(e.g., theatres, literature), all of which were dominated by Russian speakers. The broad use of 
+Russian created a biased image of the language as superior, modern, and progressive. In 
+contrast, Kazakh came to be perceived as inferior, old-fashioned, and spoken mainly in the 
+
+
+rural areas. “People called Kazakh speakers ‘мамбет’, which means we were rural and 
+uneducated”, recalled Aigerim, a Kazakhophone lecturer at a university in Almaty. The 
+higher status of Russian in society was also reflected in an interview with Yuliya, a 
+Russophone Kazakh researcher who was born in the Soviet time:  
+“My father used to say I should learn Russian to earn bread, because he believed that 
+learning Russian was extremely important for making a living under the Soviet regime.” 
+ 
+In this atmosphere, many ethnic Kazakhs, particularly urban dwellers, adopted Russian not 
+merely as a second language but as their first language to the exclusion of learning Kazakh at 
+all. As a result, Kazakhstan inherited a linguistically and culturally Russified, and ethnically 
+diverse, population when gaining independence in 1991.  
+To reduce the negative connotations of Kazakh and to increase its use in society, the new 
+Kazakhstan government took steps to establish a legal and institutional infrastructure. In July 
+1997, the Parliament passed the 1997 language law with specific legal guidelines on the use 
+of Kazakh. At the organizational level, the law required both government institutions and 
+private firms to submit all official documents in both Russian and Kazakh. Nevertheless, the 
+changes in the people’s language practices at KC Bank as well as in society were rather slow 
+in the early times. Zhumabek, a Russophone Kazakh small business owner, explained: 
+“In nomad times, power was equal to money, and money was equal to power. For 
+example, leaders could not keep their people without resources like a flock of sheep or a 
+herd of horses. Many people kept this mentality after independence. So, when the new 
+language law was announced, the question immediately brought up was ‘can the Kazakh 
+language feed us? I don’t think so’.”  
+  
+At KC Bank, regardless of their ethnicity, all bankers spoke exclusively in Russian in the 
+office and many of them were raised and educated in Russian. Thus, despite the 
+government’s policies to promote the use of Kazakh in professional spaces, employees were 
+skeptical of the need to adopt a language in which they had no interest. Miras, a Russophone 
+banker, recalled:  
+“[In the 1990s,] there was no room for Kazakh in any professional sphere since 
+
+
+everything in the city was designed for Russophones during the Soviet time. It is 
+understandable why the Kazakh language could not be immediately accepted by people 
+in the banking industry. Like myself, I studied finance in Russian at the university, and I 
+have been working only in Russian. I did not know any of the professional terminologies 
+in Kazakh […] and there were no proper terminologies for finance, commerce, and 
+business in Kazakh.”  
+ 
+Moreover, in the 1990s, bankers at the head office did not consider Kazakh to be useful for 
+retail banking operations because most clients were able to communicate in Russian and there 
+seemed to be limited demand for services in Kazakh in society. Tolkyn, a banker, explained:  
+“Back in the days [in the 1990s] when people sent letters to the office for 
+communication, let’s say we received 100 letters from customers. Only 3-4 were written 
+in Kazakh. It means our customers did not use the language either.”  
+ 
+As a result, Russian remained as the main work language at KC Bank, while Kazakh 
+continued to be perceived as a low-status language. 
+A Marginalized Group Contributes to the Provision of Multilingual Services for 
+External Stakeholders 
+Decoupling. While monolingual practices persisted at KC Bank in the 1990s, the 1997 
+language law raised Russophone bankers’ awareness that the Kazakh language could become 
+a useful skill for external operations. In 1998, KC Bank opened a translation department and 
+hired a small number of Kazakhophone bilingual language workers. With their linguistic and 
+sociocultural knowledge, language workers helped Russophone bankers submit documents in 
+Kazakh and decouple internal monolingual practices from external multilingual operations. 
+Still, Kazakh remained marginal in Almaty and at KC Bank, as recalled by Gulmira, a senior 
+translator: 
+“When I first moved to Almaty from Qyzylorda [a Kazakh-speaking region in the 
+southern part of Kazakhstan] back in 1998, I realized that the situation for Kazakh 
+speakers was dreadful. The Kazakh language was hardly spoken by the city people 
+including the bankers, unlike my hometown where everyone knows Kazakh.”  
+ 
+Kymbat, another translator further explained, “even compared to other language translators 
+like English-Russian translators, Kazakh-Russian translators were mostly low-ranked, 
+
+
+contract-based employees, and not very well remunerated. So, we experienced high 
+turnover.” The language workers’ linguistic and sociocultural knowledge of Kazakh thus 
+intersected with a low occupational rank, not only because they entered the organization as 
+support workers, but also because of the language’s low status (e.g., compared to English) in 
+the finance sector. 
+However, with the increasing demands for multilingual services in society from the early 
+2000s, Kazakhophone customers began to put pressures on businesses to adopt Kazakh in 
+their operations. For example, a local newspaper reported complaints of an airline passenger 
+who stated that “to obtain required information in Kazakh was my constitutional right.” His 
+words were further quoted in the article as follows:   
+“When boarding, the flight attendants greeted us in Russian only […] when on board I 
+spotted two spelling mistakes in a Kazakh note requesting to fasten seat belts. I called a 
+flight attendant to show the misspelling. She said she would ask a colleague who spoke 
+Kazakh. But I received no reasonable answer from the second one too. When one of 
+them was passing by to hand out sweets I repeated my question, but again received no 
+answer, except an arrogant statement ‘I don’t speak Kazakh!’. This made me angry, and 
+I got on my feet and walked to her, saying ‘Aren’t you taking us for humans?’”  
+ 
+In the changing linguistic environment in society, the provision of services in Kazakh 
+emerged as a new challenge for businesses. Although Russian remained the main language of 
+business and commerce in Almaty, it became clearer for senior managers in private sector 
+firms that Kazakh had become a useful skill for providing multilingual services. This view 
+was reflected in an interview with Vika, a Russophone marketing manager at KC Bank:  
+“We began to organize most of the events and product promotions in Kazakh when 
+dealing with customers in the southern part of the country in the early 2000s. Then we 
+tried to provide all the services in both languages in Almaty and the rest of the country, 
+because we know that’s what Kazakh people want and it is good for our business. It’s 
+our gesture and we needed a good public image by showing our respect to the 
+customers.”  
+ 
+Given the emerging discourses on the use (and non-use) of languages in society, the 
+provision of multilingual services had become a key element for business success. She added, 
+“Unlike the last two decades, the [Kazakh] language gained value in society. As for the 
+
+
+service industry, we cannot ignore this. It [using Kazakh in service provision] was not 
+necessary in the past, but it became important after the millennium. People began to 
+share their opinions online and the use of Kazakh could possibly affect our reputation.”  
+ 
+With changes in society, using Kazakh was increasingly seen as a good marketing strategy 
+for KC Bank to create a ‘Kazakh-friendly’ image and attract customers.  
+Moreover, Russophone bankers actively integrated Kazakh into business meetings with 
+external stakeholders, as explained by Erzhan, a banker at the head office: 
+ “My boss did not know Kazakh, but he wanted to give the impression to partners that 
+we know Kazakh. It is because our knowledge of Kazakh can be positively interpreted 
+by others. Having informal conversations in Kazakh before or after official meetings 
+could increase the chance of closing a contract, especially with the southern people.”  
+ 
+According to him, when holding meetings with partners from the Kazakh-speaking region, 
+his boss would invite bilingual employees from the local branches to attend the meetings. The 
+bankers generally believed that exchanging a few words in Kazakh could help them build 
+better relationships with Kazakhophone clients and increase business opportunities.  
+While the societal demands for multilingual services led the bank to gradually increase 
+the use of Kazakh when interacting with external stakeholders, Russophone bankers 
+continued to speak exclusively in Russian for internal communications. From the bankers’ 
+perspective, Kazakh vocabulary could not immediately replace the business and financial 
+terms they had learnt throughout their lengthy studies and professional experiences. Daniyar, 
+a banker, emphasized the persisting importance of Russian at KC Bank: 
+“There was no way for a businessperson to have meetings and prepare contracts without 
+knowledge of Russian. Discussions with southern partners were conducted in Kazakh, 
+but final contracts were all prepared in Russian.”  
+ 
+Buffering. While Russian was spoken exclusively in the head office, language workers 
+enabled Russophone bankers to respond to external demands by acting as buffers between the 
+bank and Kazakhophone external stakeholders. When language workers initially entered the 
+bank in 1998, their role was limited to assisting bankers in the production of Kazakh 
+documents for the government, as recalled by Zhibek, a translator:  
+
+
+“When the bank received some documents in Kazakh, my colleagues and I translated 
+them into Russian for internal distribution. The bankers prepared their responses in 
+Russian, handed back the documents to the translation department, and the documents 
+were in turn translated into Kazakh and sent back to the governmental agencies.”  
+ 
+However, in response to the increasing demands for multilingual services, Russophone 
+bankers sought to improve services in Kazakh from the early 2000s through the extended role 
+of language workers. Although Kazakh was included in services (e.g., call center, website, 
+ATMs) after the 1997 language law, the quality of services in Kazakh remained poor in the 
+late 1990s. Thus, translators began to re-translate and edit sentences, and check the grammar 
+of ATM instructions, promotional materials, and event flyers. Drawing on their extensive 
+sociocultural knowledge, language workers often paraphrased texts, instead of directly 
+translating texts from Russian to Kazakh, for better relationships with Kazakhophone clients. 
+In this context, the language workers’ unique linguistic skills became even more important 
+for the bank. Elnara, a translator, described the extended role:  
+“All specialists who worked in the IT team did not know Kazakh. That’s why we had to 
+be involved in checking and fixing all the errors and typos on the website, even ATMs 
+and online banking systems.”  
+ 
+Translators also participated in meetings and press conferences where Kazakhophone 
+external stakeholders were present. While translators rarely provided official interpretation 
+services during these events, their attendance allowed the bank to signal respect towards 
+Kazakhophones and to avoid criticism from the media and Kazakhophone customers for ‘not 
+using the language’, as explained by Aidar, a translator:  
+“I heard that representatives from a rival bank mismanaged the language sensitivities at a 
+press conference in the mid-2000s by announcing that they would answer questions only 
+in Russian. Kazakhophone journalists were offended by their attitude, and this attracted 
+public criticism. This created a situation where the employees of other banks felt 
+pressured to use Kazakh – at least in public.” 
+ 
+Secretaries also began to actively use Kazakh in addition to Russian as part of their 
+support work. Not only did secretaries use Kazakh in the context of translation tasks, but they 
+also did so in verbal communications, as described by Moldir, a Kazakhophone secretary: 
+
+
+“When I work at the office, I answer phone calls in two languages. Some people prefer 
+speaking in Kazakh. For example, if the caller is from the southern part of Kazakhstan, I 
+switch my language to Kazakh. The northern people usually prefer speaking in Russian, 
+so when they call me, I respond in Russian.” 
+ 
+Through such interactions, secretaries went beyond their assigned role and used their social 
+skills and cultural knowledge to enhance the bank’s ability to operate in both languages. 
+In this context, expertise in the Kazakh language constituted an important marketable 
+skill for the language workers, as the knowledge provided them with an opportunity to work 
+at a prestigious workplace like the headquarters of KC Bank. Gulmira, a translator who 
+joined the bank in 1998, recalled:  
+“I was fortunate to get a job here […] a young rural girl like me in the financial sector as 
+a translator in Almaty! Not every Kazakh speaker could write formal documents as good 
+as many of us [translators]. We studied philology at universities.” 
+ 
+Unlike the Soviet period when Russian was perceived as the only language that provides a 
+source of upward mobility, Kazakh became another language that provided an opportunity 
+for Kazakh speakers to work in a largely Russophone organization. By acting as buffers 
+between the bank and Kazakhophone external stakeholders, language workers enabled the 
+KC Bank to provide multilingual services externally while maintaining monolingual practices 
+internally. Two bankers noted that the buffering role of language workers was not only 
+crucial for responding to societal demands but also beneficial for the Russophone bankers: 
+“Hiring language workers was the best solution for the bank to keep up with the societal 
+change and carry on professional tasks with little disturbance like investing time on 
+learning a new language.” (Aidos, Banker) 
+ 
+“It was crucial to have language workers because they made our life easier by taking 
+charge of tasks that were related to the use of Kazakh.” (Yerkhan, Banker) 
+ 
+A Marginalized Group Develops a Sense of Disrespect and Frustration 
+Delimiting. Although the demands for services in Kazakh increased in society from the 
+early 2000s, Russian remained the dominant language especially in urban areas (e.g., 
+Almaty) and various domains such as finance and commerce. Indeed, many Russophone 
+bankers in KC Bank still believed that Kazakh was not suitable for internal communications, 
+
+
+even though Kazakh was perceived as a useful skill when dealing with Kazakhophone clients 
+and partners. For the bankers, Kazakh was merely an informal language while Russian was a 
+sign of professionalism, as reflected in an interview with Miras: 
+“The workplace is not for practicing your language [referring to Kazakh]. It is the place 
+where you should be professional, efficient, and accurate. It is the place where you 
+should focus on business and profit.”  
+ 
+During interviews, the field researcher heard stories of how some bankers took a direct 
+action to maintain monolingualism for internal work processes in the early 2000s. For 
+instance, Kanat, a banker, talked about his former supervisor who was a monolingual 
+Russophone:  
+“The senior manager only knew Russian. One day the director heard two Kazakh girls 
+[language workers] speaking in Kazakh to each other during the work hours. He walked 
+to the girls and said he would fire them if he heard Kazakh once again in this office.”  
+ 
+By telling language workers off not to use Kazakh and threatening them with negative 
+consequences, the director delimited language workers’ linguistic practices, setting what was 
+appropriate and what was not in terms of language use in the office. The story also illustrates 
+how some bankers’ notion of professionalism clashed with Kazakhophones’ use of Kazakh 
+during the work hours – which was perceived by the senior manager as non-professional and 
+a ‘chatter’ that is irrelevant to work.  
+Umit, a secretary, recalled that there was an unspoken agreement between language 
+workers and Russophone bankers, in terms of speaking only in Russian in the office:   
+“Some bankers were more sensitive than others about our use of Kazakh in the office, 
+but we [language workers] knew that the bankers generally believed that Kazakh was 
+not sophisticated enough to proceed work. They wanted us to work strictly in Russian.”  
+ 
+The stories reflect the general perceptions of bankers on the use of Kazakh in the early 2000s. 
+They also show how the bankers tried to ensure the exclusive use of Russian internally, while 
+responding to the increasing demands for multilingual services in society.  
+Covert code-switching. Despite the monolingual bankers’ attempts to maintain 
+
+
+monolingual practices in the office, language workers continuously used Kazakh among 
+themselves without attracting monolingual bankers’ attention, as recalled by Elnara, a 
+translator:  
+“My colleagues and I still spoke in Kazakh if we were by ourselves in the office. 
+However, when a person who could not speak Kazakh entered, we had to immediately 
+switch the language from Kazakh to Russian. That was a norm.”  
+ 
+Samal, another translator, expressed her resentment towards the bankers’ delimiting: 
+“Many Russophone monolinguals, mostly who grew up in the cities, did not think 
+seriously about how much our identity and emotions are intertwined with our language. 
+It is because they were raised differently from us.” 
+ 
+For language workers, the Kazakh language was not merely a skill but an important source of 
+identity. Although language workers were fluent in Russian, they perceived that they were 
+culturally distant from monolingual bankers and the delimiting reflected the cultural division 
+between Russian and Kazakh speakers in society. Lyazzat, a translator, explained, 
+“People say we had, and still have, two countries in Kazakhstan. One is a Kazakh 
+speaking country, and the other is a Russian speaking country. People in these two 
+countries make different decisions in everyday life based on their languages, not based 
+on their ethnicity. Russophone Kazakhs, for example, read Russian newspapers and 
+listened to Russian radios and songs. They watched Russian TV shows and liked 
+different movie stars. They then became different people [from us] who have a different 
+culture and attitudes to religion [referring to Islam].”  
+ 
+As language workers considered the Kazakh language as an important part of their 
+distinct identity, they felt disrespected when monolingual bankers prohibited the use of 
+Kazakh in the office. Language workers developed an acute sense of disrespect especially 
+when they perceived a gap between their contributions to the provision of multilingual 
+services for external stakeholders and low respect internally. Banu, a secretary, lamented,  
+“I felt we have contributed a lot to the bank and received too little respect for what we 
+did. It was not really about money, but it was more about the way the bank dismissed our 
+language [referring to Kazakh] and us. […] I felt like the bank tried to please every 
+Kazakh speaker except its own people [referring to Kazakhophone employees].”  
+ 
+The sense of disrespect was echoed by another translator, Sholpan: 
+“They [Russophone monolingual bankers] had a strong idea that Kazakh was not the 
+
+
+language for serious topics. They said ‘oh, Kazakh is not sophisticated enough to deal 
+with professional tasks’, so they did not learn and use the language here. I disagreed! 
+They could have learned new banking terminology in Kazakh, as I did. I felt that Kazakh 
+could have been more respected by bankers.”  
+ 
+In this regard, language workers continued to feel a strong sense of disrespect by the bankers’ 
+delimiting, even though they engaged in covert code-switching to cope with the situation.  
+Self-delimiting. The receptive bilingual bankers, most of whom were ethnic Kazakhs, 
+had some cultural and linguistic understandings of Kazakh. While they shared many 
+characteristics with the language workers, the receptive bilingual bankers also viewed that 
+Russian was more appropriate for professional work. This was reflected in an interview with 
+Berik, an ethnic Kazakh banker who grew up in the southern part of Kazakhstan. He recalled 
+the time when he first joined the bank in the mid-2000s:  
+“To me, Kazakh was a language for family and relatives for a long time. Therefore, 
+since I moved to Almaty for my study at a university, I used Russian all the time except 
+for speaking with my parents and siblings in Shymkent. I felt that Kazakh was 
+inappropriate for workplaces, so I spoke only in Russian at work even with some 
+colleagues who also came from my hometown.”  
+ 
+Throughout the fieldwork, the field researcher heard that many receptive bilingual bankers 
+engaged in similar patterns of self-delimiting in the 2000s. 
+We found that language workers felt a strong sense of frustration towards the self-
+delimiting behavior of receptive bilingual bankers – who had some knowledge of Kazakh yet 
+had no willingness to use the language in the bank. Tazagul, a Kazakhophone secretary, 
+stated in a disappointed tone: “There were some colleagues [receptive bilingual bankers] who 
+graduated from Kazakh schools, but most of them did not use the language at all. They spoke 
+only in Russian.” During an interview with a group of translators, the field researcher also 
+heard them criticizing ethnic Kazakh bankers who had some knowledge of Kazakh but spoke 
+only in Russian in the office, as reflected in Bakyt’s remarks: 
+“Some bankers were able to speak Kazakh but thought that the language was useless for 
+their career […] because nobody asked them to speak Kazakh in the workplace. For 
+them, Kazakh was just an unimportant language. This made me frustrated […] I think 
+
+
+they belittle their own roots by themselves, which is very sad.” 
+ 
+While language workers perceived monolingual bankers to be culturally distant and had no 
+expectation for them to speak in Kazakh, they considered receptive bilingual bankers to be 
+closer and more relatable. Given the shared characteristics (e.g., ethnicity, cultural identity), 
+language workers expected that the receptive bilingual bankers would speak in Kazakh with 
+them. When the receptive bilinguals delimited their own use of Kazakh, language workers 
+became frustrated by the unmet expectation – feeling that the bankers ignored the language 
+and their cultural roots by deliberately choosing not to speak Kazakh in the office.  
+A Marginalized Group Develops a Sense of Belonging through Interactions with an In-
+Between Group 
+Nudging. From the mid-2000s, the prevailing perception of Kazakh as an old-fashioned, 
+rural language gradually changed alongside the growing number of Kazakh speakers in 
+society. Moreover, many ethnic Kazakhs began to view speaking in Kazakh as a strong sign 
+of respect for the country, patriotism, and national pride. As a result, old ideas that a lack of 
+competence in Russian was ‘ұят (shameful) [in Kazakh]’ began to change. Olga, an ethnic 
+Russian schoolteacher, commented on this shift in perception:  
+“In the 1980s, speaking Russian was fashionable to Kazakh people. So, when rural girls 
+came to Almaty, they used to speak loudly in Russian with strong Kazakh accents. 
+Nowadays it looks better if a blond girl [a non-ethnic Kazakh] speaks Kazakh.”  
+ 
+There was also an emerging negative perception of Russophone Kazakhs. The field 
+researcher encountered several situations where Kazakh-speaking ethnic Kazakhs referred to 
+Russian-speaking ethnic Kazakhs as ‘шала Қазақ (half-Kazakh) [in Kazakh]’, implying a 
+lack of respect for their own language and cultural roots. Kairat, a local scholar, explained 
+why some Kazakhophone Kazakhs labelled Russophone Kazakhs as ‘шала’: 
+"In Almaty, some people [referring to Russophone Kazakhs] maintained strong Soviet 
+mentality, so they didn’t value our language. Many of them didn’t know that there are 
+hundreds of words in Kazakh to describe your face, from the forehead to the chin, but 
+they didn’t stop complaining about how poor our language is. So, some frustrated people 
+
+
+called such people ‘шала’.”  
+ 
+With the growing importance of the Kazakh language in society as well as the frustration 
+experienced within KC Bank, language workers began to create a subtle pressure for 
+receptive bilingual bankers to incorporate Kazakh into daily conversations. Compared to the 
+more distant and less relatable group of monolingual bankers, it was easier for language 
+workers to nudge the receptive bilingual bankers who already had some shared characteristics 
+such as knowledge of Kazakh and cultural identity. Furthermore, language workers witnessed 
+a growing criticism towards Russophone Kazakhs and emerging expectations for ethnic 
+Kazakhs to speak the Kazakh language in society. These changes also helped language 
+workers start engaging in nudging, which would have been very difficult in the past when 
+Russian was predominantly used in society.  
+Being sarcastic was one way for language workers to nudge the receptive bilingual 
+bankers. The following is an excerpt from field notes during the third round of fieldwork: 
+I was sitting in a cafeteria with a group of translators. Zhibek [a translator] asked me, 
+“have you heard of this Kyrgyz joke, ‘орыс болғың келсе, әуелі қазақ бол (if you want 
+to become Russian, be Kazakh first) [in Kazakh]’?”. I answered, “I think I understand 
+what that means.” She continued, “because we are so Russified, Kyrgyz people make 
+fun of us”. I then quickly looked at the two ethnic Kazakh Russophone bankers who 
+were sitting right next to us. The translator must have known that they were listening to 
+our conversation. The bankers and I exchanged an awkward smile.  
+ 
+Telling the joke to the field researcher provided a signal to the receptive bilingual bankers 
+who were able to understand and speak some Kazakh, but who were speaking in Russian 
+among themselves at the moment. Instead of directly criticizing the bankers, language 
+workers used such an indirect approach to make a point and create a subtle pressure. 
+Another way of nudging was continuing to speak in Kazakh when receptive bilinguals 
+spoke to language workers in Russian in informal settings. The following conversation in a 
+tearoom shows how a language worker nudged a banker to switch from Russian to Kazakh: 
+[Daniyar, a receptive bilingual banker, entered a tearoom where language workers were 
+sitting, Russian in bold; Kazakh in italics] 
+ 
+
+
+Daniyar [a banker]: Как дела? (How’s it going?) 
+Samal [a translator]: Жақсы жақсы, рақмет. (good good, thanks.) 
+Daniyar: что вы все делаете? (What are you all doing here?) 
+Samal: бұл ___ (name of the field researcher). Ол қазақ тілі туралы зерттеу 
+жұмыстарын жүргізуде. Ол бізбен сөйлескісі келеді (This is ___. She is doing 
+research on the Kazakh language. She wants to speak with us.) 
+Daniyar: Молодец! (…) вечеринка өткізіп жатырсыңдар деп ойладым [laugh] 
+(Very good! I thought you all were having a party here.) 
+ 
+The translator’s use of Kazakh had a social meaning of inviting the banker to engage in code-
+switching. This, in turn, led the banker to switch from Russian to Kazakh and continue the 
+conversation with the language worker.  
+Bounded code-switching. Such subtle pressures created by language workers had an 
+impact on receptive bilingual bankers’ perceptions and behaviors. During the third round of 
+fieldwork, the field researcher asked about the receptive bilingual bankers’ experience of 
+speaking in Kazakh at work. Many responded that they had become aware of how ‘speaking 
+a bit’ could help them build relations with language workers. For receptive bilinguals, 
+showing their knowledge of Kazakh became important as they began to recognize the 
+emerging expectations for ethnic Kazakhs to speak the language in society. They also wanted 
+to avoid being criticized as ‘шала’, which refers to ethnic Kazakhs who do not speak Kazakh 
+at all. Aidos, a receptive bilingual banker, explained,  
+“I did not want to be seen as ‘шала’. It bothered me when one easily judges that we are 
+not patriotic and that we look down on our culture … only because we do not use the 
+language all the time”.  
+ 
+Yerbolat, another ethnic Kazakh receptive bilingual banker, further elaborated why he 
+accommodated language workers’ nudging and began to engage in bounded code-switching:  
+“I thought that the ongoing societal debates about languages could affect my personal 
+relationships with Kazakhophones at work. For example, people might have some 
+prejudices against me especially if they don't know me well. I wanted to avoid that.” 
+ 
+In this regard, Kazakh was perceived by receptive bilingual bankers as a valuable resource 
+for interpersonal relations since the language helped them avoid judgements within the bank.  
+
+
+Furthermore, code-switching was not hugely difficult for the receptive bilinguals who 
+already had some knowledge of Kazakh. At the same time, they were able to continue to 
+work in the language they felt most comfortable with (i.e., Russian) in professional settings. 
+Erzhan, a banker, explained why he started to speak Kazakh in informal settings: 
+“Although we don’t really need to use Kazakh here, like during the work hours, I began 
+to understand that Kazakh matters for Kazakhophones. No need to be fluent, but the 
+knowledge still matters. Kazakh carries the meanings of closeness and friendship in 
+society. So, I began to speak Kazakh with my colleagues [referring to language workers] 
+and make jokes in Kazakh outside the work hours.” 
+ 
+With this perception of the Kazakh language as a resource for interpersonal relations, 
+Miras, another receptive bilingual banker, described how he deliberately uses Kazakh in the 
+bank: 
+“My driver is a sixty-year-old man from Shymkent, and my secretary is a fifty-year-old 
+woman from Taraz [referring to two Kazakh-speaking regions]. I always have to give 
+orders to these elderly people. What I do is I try to speak Kazakh whenever I request 
+something from them, because Kazakh sounds friendlier.”  
+ 
+The banker admitted that speaking Russian was easier for him when communicating with 
+others and that the ability to communicate in Kazakh was not necessary to earn a living. 
+However, based on the language workers’ reactions to the bankers’ use of (and non-use of) 
+Kazakh as well as changes in language dynamics in society, he recognized that Kazakh had 
+become an important aspect of managing relations with his Kazakhophone support workers.  
+For these bankers, using Kazakh became rather a way to relate to language workers 
+beyond simply communicating information, given that all Kazakhophone employees of KC 
+Bank were fluent in Russian. Through linguistic interactions between bankers and language 
+workers (e.g., in the form of jokes in Kazakh), they could share some common sociocultural 
+knowledge built on the language that helped each other feel more connected. In this context, 
+code-switching, which was bounded to certain spaces (e.g., tearoom), times (e.g., lunch 
+breaks, teatime), and contents (e.g., informal conversations), was useful for the receptive 
+bilingual bankers to meet the language workers’ expectations and connect with them, while 
+
+
+maintaining their professionalism with the Russian language in formal work processes.  
+Positive signaling. While language workers felt frustrated when the receptive bilinguals 
+delimited their own linguistic practices, the bankers’ bounded code-switching helped 
+language workers foster a greater sense of belonging. During the third round of fieldwork, 
+several language workers stated that they felt more closely connected with the bankers who 
+occasionally spoke in Kazakh, for example at tea times, in the hallway, and during lunch 
+breaks. Banu, a secretary, explained: 
+“As a Kazakh speaker, it is inevitable to feel closer to the people who speak the same 
+language than those who don’t even try. The language ties people because we are 
+emotionally attached to the language. I guess the language brings the speakers together.”   
+ 
+The receptive bilingual bankers’ new linguistic practices seemed to have made language 
+workers feel that they had allies within the Russophone organization. As language choices 
+convey social meanings, language workers interpreted the bankers’ code-switching as 
+friendly behavior. Receptive bilingual bankers also explained that building good relationships 
+was beneficial for them to work with Kazakhophone employees in the bank. “Russian helps 
+me to do my job, and speaking Kazakh allows me to smoothen the process of work”, said 
+Yerbolat, a banker.  
+Language workers perceived the receptive bilingual bankers’ bounded code-switching as 
+a positive change because their expectation for the more relatable group of receptive 
+bilinguals, who share the cultural and ethnic identities with language workers, to speak the 
+Kazakh language was met. The change also implied that language workers would no longer 
+face a restriction on their use of Kazakh inside the building, because the receptive bilingual 
+bankers also began to speak Kazakh within the bank. Bakyt, a translator, reflected:  
+“It was a good change. We [Kazakh speakers] did not force anyone to speak Kazakh 
+with us. In fact, we cannot force the bankers to speak our language, just like they cannot 
+force us to speak only in Russian in the bank anymore.”  
+ 
+Compared to the previous period when some bankers told Kazakhophone language workers 
+
+
+off not to use Kazakh at work, language workers perceived that the linguistic environment 
+had become more inclusive. With this perception, language workers sent some positive 
+signals to receptive bilingual bankers who engaged in bounded code-switching. Kanat, a 
+receptive bilingual banker, said, “When I greet in Kazakh, they [language workers] smile at 
+me and give me some nice words. Some people are shy to speak in their broken Kazakh, but I 
+am not.” Such signals encouraged the bankers to continue to engage in bounded code-
+switching. The ongoing interactions, facilitated through the language workers’ positive 
+signaling, reinforced the receptive bilingual bankers’ enactment of new practices and the 
+language workers’ sense of belonging.  
+A Marginalized Group Develops a Sense of Respect for Uniqueness through Changes in 
+the Practices of a Dominant Group 
+Noticing change and symbolic code-switching. While the linguistic dynamics were 
+gradually changing in KC Bank with the receptive bilingual bankers’ bounded code-
+switching, there were emerging perceptions of Kazakh in society that the language could 
+bring added value to those who speak Kazakh in addition to Russian. Indeed, there was 
+growing interest of learning Kazakh among non-ethnic Kazakh groups as well. Dmitri, an 
+ethnic Russian job seeker in Almaty, explained: 
+“Just as people spend money and time on learning French or German, I decided to invest 
+in learning Kazakh. In the current job market, speaking both Kazakh and Russian seems 
+to be far more beneficial than just speaking Russian.” 
+  
+With the emerging perceptions of the added value of Kazakh in society, monolingual 
+bankers began to notice the positive signals associated with the use of Kazakh in the bank as 
+they observed the receptive bilingual bankers’ everyday interactions with language workers. 
+This, in turn, led the monolingual bankers to also perceive Kazakh as a resource for 
+interpersonal relations. Indeed, while the field researcher mainly observed the receptive 
+bilingual bankers’ bounded code-switching during the third round of fieldwork, she 
+
+
+increasingly witnessed changes in the monolingual bankers’ practices in the fourth round of 
+fieldwork. For example, during the fourth round of fieldwork, Larisa, a senior banker, said: 
+“My parents are from Russia, so the [Kazakh] language and culture were never part of 
+my life when growing up in Kostanay [a Russian-speaking region]. I don’t need to use 
+Kazakh for my work, but I try to speak the language these days. […] I see that Kazakh is 
+the language that brings Kazakh people together in a very special way. It is an intimate 
+language for some people. That is probably why some bankers voluntarily use Kazakh 
+with other Kazakhophone support workers, even though using Kazakh is not obligated 
+here. It is probably helpful to manage good relations with them.” 
+ 
+Although language workers did not directly nudge monolingual bankers, the bankers were 
+able to recognize that using Kazakh, even symbolically, could be useful for managing 
+relationships with Kazakhophone employees. Receptive bilingual bankers played a key role 
+in the changing dynamics, as monolingual bankers were able to observe how receptive 
+bilingual bankers interacted with language workers in the office. From these observations, 
+monolingual bankers began to understand that Kazakh is not only a useful skill for external 
+operations but also a resource for interpersonal relations.  
+While Russian remained as the sole formal work language in the head office, many 
+monolingual bankers began to use Kazakh in a symbolic way. Sanzhar, a monolingual 
+banker, said: 
+“These days, I greet in Kazakh with my secretary, not because I have to but because I 
+know it is nice. It is seen as a nice and sweet gesture, I guess. I also noticed that using 
+Kazakh is important for some people [referring to language workers] here.” 
+ 
+The banker emphasized that he wanted to deliver a message to the Kazakhophones that he 
+understood what the language meant to them. The monolingual bankers’ use of Kazakh was 
+also described in the interviews with language workers. Gulmira, a translator, stated: 
+“I know that many of them [monolingual bankers] have Russian-speaking parents and 
+went to Russian schools. So, I don’t blame them for not knowing Kazakh. But lately, 
+some of them began to speak some simple sentences in Kazakh, like ‘Шай ішесің бе? 
+[Do you want some tea?]’, ‘Қалыңы қалай? [How are you?]’ or ‘Рақмет [Thanks]’.”  
+ 
+During a group interview, Dariga, another translator, described the recent changes:  
+“One interesting change is that some of the monolingual bankers began to pretend to 
+
+
+speak and understand Kazakh […] because these days, a person with the knowledge of 
+Kazakh looks better than those who only speak in Russian.”  
+ 
+She added that this was an opposite phenomenon to the Soviet period when some ethnic 
+Kazakhs denied having knowledge of Kazakh to maintain their image as “a true Soviet 
+citizen” and “an urban elite”. Such changes were possible because the symbolic use of 
+Kazakh did not require monolingual bankers to put huge efforts. “I just try to use some small 
+words in Kazakh for Kazakhophone workers”, said Yerkhan, a monolingual banker. 
+Compared to receptive bilinguals’ code-switching that was bounded to a certain space, 
+time, and contents yet still involved meaningful conversations, monolingual bankers’ code-
+switching seemed to be even more limited and symbolic – such as speaking a few words or 
+using the language only in simple greetings. Nevertheless, language workers appreciated such 
+a respectful gesture as they could see that monolingual bankers began to understand the 
+significance of the Kazakh language for its speakers, as said by Kymbat, a translator:  
+“I felt that their [monolingual bankers’] use of Kazakh is to be seen as respectful. I think 
+being respectful is important for creating a good atmosphere in the workplace. Mutual 
+respect is the key to live with different language speakers and ethnic groups 
+harmoniously.” 
+ 
+Even when bankers had a limited Kazakh language skill, a basic level of knowledge and 
+showing a willingness to speak in the language were still appreciated as a respectful gesture.  
+Positive signaling. In appreciation of the gestures that were seen as respectful to the 
+Kazakh language, which constitutes an important source of their identity, language workers 
+sent positive signals to monolingual bankers who engaged in symbolic code-switching. 
+During the fourth round of fieldwork, two language workers explained: 
+“Instead of accusing them for not speaking Kazakh fluently, I rather praise those who 
+make efforts. I enjoy having interactions with bankers in Kazakh because the Kazakh 
+language has heart. I do appreciate their gestures, the gesture of respect.” (Akbota, 
+Translator) 
+ 
+“I give compliments to the [monolingual] bankers to encourage them to practice Kazakh 
+with me and to show my appreciation for their gestures.” (Nurgul, Secretary) 
+ 
+Language workers’ positive signals encouraged monolingual bankers to continue speaking 
+
+
+Kazakh, even in a limited, symbolic way. Nikolai, a monolingual banker, said: “I try to speak 
+Kazakh because I know that my Kazakh makes my secretary smile.”  
+Language workers and monolingual bankers were very different in terms of their 
+language practices and cultural backgrounds, as well as their occupations and ranks in the 
+bank. With changes in the practices of such a distant group, language workers perceived that 
+the linguistic environment changed from being exclusionary to more inclusive even to a 
+greater extent, as explained by Sholpan, a translator: “In the past, some people [monolingual 
+bankers] got upset if we spoke in Kazakh among us in this room [tearoom]. But nowadays, 
+no one does that.” She went on to explain how the recent changes in monolingual bankers’ 
+linguistic practices had an important influence on her career plans:  
+“There was a time when I was looking for another job because I felt that Kazakh-
+Russian translation work was valued less than other types of jobs within the bank. 
+Compared to the past, I feel that Kazakh and its speakers are generally more respected in 
+the bank nowadays. Such changes made me feel good about my job. We still have a long 
+way to go, but things are going in the right direction as more and more people use 
+Kazakh in workplaces.”  
+ 
+The positive interactions with monolingual bankers enhanced the translator’s job satisfaction, 
+ultimately leading to her decision to stay in the bank. The new dynamics also made her feel 
+that the unique characteristics of language workers were not only perceived as useful for 
+external operations, but also respected by others internally. 
+To summarize, our findings document how Kazakhophone language workers in a 
+Russophone bank became to feel more connected with, and respected by, others in the 
+organization over time. Through ongoing interactions in the context of societal changes, 
+different groups were able to establish a condition where Kazakh, a low-status language that 
+was a crucial part of the marginalized group’s identity, was bounded yet incorporated into 
+internal linguistic practices. In particular, an in-between group of receptive bilingual bankers, 
+who were able to relate to both dominant and marginalized groups, played a key role in 
+enhancing a marginalized group’s sense of belonging and affecting a dominant group’s 
+
+
+practices, which in turn fostered the marginalized group’s sense of respect for uniqueness. 
+Our findings thus illuminate the emergence of linguistic inclusiveness – which we define as a 
+degree to which different language speakers feel connected with other members of the 
+organization and feel respected for unique identities regardless of their language’s status. 
+DISCUSSION 
+We explored how linguistic inclusiveness can emerge among tensions between the 
+demands for multilingual services and the need for a lingua franca in organizations. The 
+analysis shows that employees from different linguistic and sociocultural backgrounds 
+engage in – what we call – sociolinguistic work that influences the linguistic dynamics of an 
+organization. In this section, we deepen our theorizing of sociolinguistic work and its 
+implications, discuss how the study contributes to the research and practice of linguistic 
+inclusiveness in organizations, and propose pathways for future research. 
+Sociolinguistic Work 
+Our theorizing of the emergence of linguistic inclusiveness (see Table 3) illustrates the 
+cognitive underpinnings and behavioral manifestations of sociolinguistic work performed by 
+three groups of employees, such as a dominant group’s delimiting, a marginalized group’s 
+nudging, and an in-between group’s bounded code-switching. Our concept of sociolinguistic 
+work is not limited to “the language part of work” (e.g., formulating words and texts) which 
+involves actors’ linguistic skills (Boutet, 2011: 208; Urciuoli & LaDousa, 2013). It is also a 
+form of social-symbolic work in a broader sense, i.e., individuals’ engagement in 
+“purposeful, reflexive efforts” (Lawrence & Phillips, 2019: 4) to affect social reality by 
+acting based on their knowledge (Lawrence, Suddaby, & Leca, 2011; Zietsma & Lawrence, 
+2010) and sociocultural identities built up through interactions with others (Bucholtz & Hall, 
+2005; Ochs, 1993). We thus define sociolinguistic work in organizational contexts as 
+everyday actions that shape practices surrounding the use (including non-use) of a particular 
+
+
+tongue within an organization. Just as identity work often involves multiple modes of 
+cognitive, discursive, physical, and behavioral activities (Caza, Vough, & Puranik, 2018), 
+sociolinguistic work can occur in thoughts, talks, symbols, and actions, which can further 
+influence one another. In particular, our study provides an in-depth understanding of the 
+cognitive underpinnings and behavioral manifestations of sociolinguistic work.  
+Cognitive underpinnings. Our analysis shows that sociolinguistic work is underpinned 
+by the actors’ ongoing construction of the meanings of languages. Grounded in our findings, 
+we identify three main conceptions of language that can be critical for understanding the 
+emergence of linguistic inclusiveness among tensions between the demands for multilingual 
+services and the need for a lingua franca in organizations. 
+First, language can be perceived as a useful skill for external operations (Brannen, 
+Piekkari, & Tietze, 2014). When the demands for multilingual services increase in society, 
+offering services in low-status languages helps organizations build a positive corporate image 
+and attract linguistically and culturally diverse clients. In such contexts, members of a 
+dominant group perceive low-status languages as a useful resource for external operations 
+and often ‘buy’ the unique linguistic and sociocultural competences of marginalized groups 
+to respond to the demands for multilingual services in society (Boutet, 2011; Heller, 2010; 
+Shankar & Cavanaugh, 2012). Yet, this often coexists with a perception of a high-status 
+language as a sign of professionalism (Feely & Harzing, 2003), which drives a dominant 
+group to maintain monolingual practices for internal communications – thereby creating a 
+potentially exclusionary work environment for marginalized groups.   
+Second, language can also be conceived as a source of identity by its speakers (Bucholtz 
+& Hall, 2004; Gumperz, 1982; Ochs, 1993). Members of a language group develop cultural 
+commonalities such as a shared way of understanding the world, social values, and norms 
+(Anderson, 1983; Labov, 1972). In this regard, languages shape group identity, trigger 
+
+
+emotional attachment, and foster a sense of belonging among speakers of the same language 
+(Irvine, 1989; Irvine & Gal, 1997; Tajfel, 1978). Notably, members of a marginalized group 
+may collectively perceive their first language as an important source of identity. This 
+perception can provoke negative emotions when other groups delimit or self-delimit the use 
+of their first language internally, especially if the marginalized group recognizes the gap 
+between their unique contributions to external operations through linguistic skills and a low 
+degree of internal respect for their unique identities. When a low-status language becomes 
+more important in society, members of a marginalized group can be further motivated to 
+enact new behaviors (e.g., nudging) that aim to change an exclusionary work environment.  
+Third, language can be perceived as a useful resource for interpersonal relations. 
+Research in sociolinguistics suggests that individuals choose to learn or use a certain 
+language when they see the benefits derived from using the language (Heller & Duchêne, 
+2011). With the growing importance of a low-status language, the added value of learning 
+and using a low-status language in addition to a high-status language can be recognized in 
+society (Heller, 2003, 2011). In this context, members of in-between and dominant groups 
+may perceive a low-status language as a useful resource for managing interpersonal relations 
+in organizations, especially if they are nudged by a marginalized group or indirectly observe 
+benefits of using the language. While this perception takes an instrumental view of language 
+much like the perception of language as a useful skill for external operations, it motivates 
+high-status language speakers to speak a low-status language a bit themselves and thus opens 
+up possibilities for the emergence of linguistically inclusive practices internally.  
+Behavioral manifestations. Our analysis further reveals behavioral manifestations of 
+sociolinguistic work underpinned by, and intertwined with, the different meanings of 
+languages. We identify three major patterns of behavior that are salient for understanding 
+linguistic inclusiveness in organizations.  
+
+
+The first pattern of behavior involves actions that aim to maintain existing linguistic 
+practices. Delimiting the use of a low-status language is an example of behavior that attempts 
+to maintain monolingual practices internally, underpinned by the perception of a low-status 
+language only as a skill for external operations and a high-status language as a sign of 
+professionalism. Senior managers can also engage in systemic delimiting through language 
+mandates, e.g., English-only policy (Neeley, 2013; Neeley & Dumas, 2016; Vaara et al., 
+2005). Such practices provide a regulatory mechanism which undermines the marginalized 
+group’s identities that are attached to their first language (Boussebaa & Brown, 2017).  
+The second pattern of behavior pertains to actions that aim to change existing linguistic 
+practices. Considering language as an important source of identity, members of a 
+marginalized group enact practices to change existing linguistic dynamics, such as nudging 
+others to engage in different practices. The marginalized group can become more confident in 
+nudging when their language gains greater importance in society. The term ‘nudging’ has 
+been popularized in behavioral economics as an indirect way of driving and reinforcing 
+individuals’ behaviors and choices towards desired outcomes (Thaler & Sunstein, 2008). 
+While nudge theory has been criticized for encouraging dominant actors to manipulate public 
+behaviors and opinions (Goodwin, 2012), our notion of nudging indicates subtle pressures 
+placed by marginalized groups for changing the existing linguistic practices at workplaces. 
+The third pattern of behavior involves actions that accommodate new linguistic practices 
+promoted by those who seek change. With a new perception of a low-status language as a 
+useful resource for interpersonal relations, the members of in-between and dominant groups 
+engage in new practices such as bounded and symbolic code-switching. In sociolinguistics, 
+code-switching is understood as a form of social and interpersonal negotiations, which 
+represent speakers’ deliberate choice to emphasize and display linguistic and cultural 
+commonalities (Myers-Scotton, 1989, 2012; Pavlenko & Blackledge, 2001). Through code-
+
+
+switching, even when it is bounded or symbolic, members of in-between and dominant 
+groups signal their willingness to share commonalities with a marginalized group, ultimately 
+enhancing the marginalized group’s sense of belonging and respect.  
+Contributions to Research on Languages and Inclusiveness in Organizations 
+We make three key contributions to research on languages and inclusiveness in 
+organizations. First, our study provides novel insights into the understanding of 
+intersectionality and inclusiveness by examining language as a key dimension of diversity 
+that intersects with the speakers’ various characteristics such as ethnicity and nationality 
+(Irvine, 1989; Rosa, 2019). Considering language only as a skill, previous studies on diversity 
+and inclusion have not recognized language as a meaningful dimension underpinning the 
+experiences of identity-based exclusion in organizations (see Thatcher et al., 2023). Yet, even 
+though low-status language speakers can acquire a high-status language skill and become 
+fully fluent in a lingua franca, they may still experience exclusion due to features related to 
+their language practices (e.g., accents) and multiple intersecting identities (e.g., through 
+ethnic or cultural stereotyping). Moving beyond the existing understanding of a common 
+corporate language as an ‘inclusive language’ (Klitmøller & Lauring, 2016), our notion of 
+linguistic inclusiveness explicitly recognizes the possible exclusion experienced by a 
+marginalized group with multiple identities that intersect with their first language. Building 
+on this conceptualization, we theorized a process through which linguistic inclusiveness can 
+emerge in organizations. By deeply engaging with the two aspects of language (i.e., a skill 
+and a source of identity), our study thus provides an important yet underexplored dimension 
+of diversity (i.e., language) that deepens the understanding of inclusiveness in organizations 
+through the lens of intersectionality.  
+Second, we contribute to the literature on languages and inclusiveness in 
+organizations by theorizing sociolinguistic work. While prior research examined 
+
+
+organizational practices to promote a lingua franca (e.g., an English-only mandate) and their 
+effects on native and non-native speakers of a common corporate language (Neeley & 
+Dumas, 2016; Vaara et al., 2005), the influence of employees’ actions on language dynamics 
+in organizations remained underexplored. Our conceptualization of sociolinguistic work 
+reveals how different individuals and groups engage in actions to maintain existing linguistic 
+practices (e.g., delimiting), to change existing linguistic practices (e.g., nudging), or to 
+accommodate new linguistic practices (e.g., bounded code-switching). We further unpacked 
+how these actions are underpinned by the actors’ ongoing construction of meanings, such as 
+language as a useful skill for external operations, a source of identity, and a resource for 
+interpersonal relations. By theorizing the cognitive underpinnings and behavioral 
+manifestations of sociolinguistic work, we offer key concepts and frameworks for 
+understanding how actors shape the language dynamics of organizations towards greater 
+inclusiveness (e.g., through code-switching) or exclusion (e.g., through delimiting). 
+Moreover, our study highlights the interplay between actors’ sociolinguistic work within an 
+organization (e.g., buffering, nudging) and changing linguistic dynamics in society (e.g., 
+increasing demands for multilingual services), thereby responding to recent calls for 
+incorporating macro-level contexts into diversity and inclusion theorizing (Janssens & 
+Zanoni, 2021; Nkomo et al., 2019).  
+Lastly, we advance the knowledge of inclusiveness in organizations by theorizing the 
+critical role of an in-between group in addition to marginalized and dominant groups. 
+Recognizing the importance of ‘allies’ in making organizations more inclusive, previous 
+studies investigated the largely binary dynamics of dominant groups (e.g., men) supporting 
+marginalized groups (e.g., women) (Casey, 2010; Drury & Kaiser, 2014; Smith, 2023) and 
+called for future research to understand different groups’ allyship through an intersectionality 
+lens (Creary, in press; Dang & Joshi, 2023). While there is an emerging interest in how 
+
+
+middle-status employees support more disadvantaged groups, the focus has been on specific 
+groups such as Asians between Whites and Blacks (Jun, Phillips, Foster-Gilbel, 2023) or 
+White women as allies to Black women (Johnson & Pietri, 2022). In this context, our study 
+makes important contributions by conceptualizing the critical role of an in-between group 
+with multiple intersecting characteristics (e.g., language, ethnicity, cultural identity) in 
+building inclusive organizations across different dimensions of diversity and explaining how 
+the generalizable phenomenon is underpinned by a different degree of relatability. As 
+individuals have “multiple grounds of identity” (Crenshaw, 1991: 1245), individuals with 
+whom a person shares one or more characteristics can be more relatable than those who share 
+little to no common characteristics. In this sense, the role of in-between groups that have 
+commonalities with both marginalized and dominant groups is critical for the emergence of 
+inclusiveness in organizations. While it is difficult for members of a marginalized group to 
+directly nudge the less relatable dominant group, they likely feel more comfortable 
+interacting with and nudging the more relatable in-between group. When an in-between 
+group accommodates new practices based on shared understandings with a marginalized 
+group, the changing environment further opens up possibilities for the adoption of new 
+practices by a dominant group who can also relate to the perceptions and experiences of an 
+in-between group. We, thus, take an important step in unpacking how different groups with 
+overlapping characteristics influence one another and move towards greater inclusiveness at 
+workplaces. 
+Implications for Practice 
+Our study aimed to address an important real-world problem (Chen, Sharma, & Muñoz, 
+2023; Howard-Grenville, 2021) by proposing new avenues to understand linguistic 
+inclusiveness in organizations. We provide insights into how members of marginalized 
+groups can gain a greater sense of belonging and respect within organizations, while 
+
+
+contributing to addressing the demands for multilingual services in society. By highlighting 
+the sociolinguistic work of different groups of employees and the outcomes of their 
+interactions, we suggest that linguistic inclusiveness can emerge through everyday practices 
+that recognize and accommodate the basic needs of others, even in the absence of managerial 
+strategies or financial resources. Through small gestures that signal respect (e.g., symbolic 
+code-switching) and closeness (e.g., bounded code-switching), employees from different 
+linguistic and sociocultural backgrounds can find a way to work together to move towards 
+greater inclusiveness. Organizations can also support such an environment by creating a safe 
+space for informal interactions, much like a tearoom in our study of KC Bank. 
+While we focused on linguistic inclusiveness, our theorization of the role of an in-
+between group also provides broader implications for organizations with diverse employees 
+in terms of gender, race, ethnicity, and many other characteristics. For example, Black 
+women may find it easier to nudge White women (or Black men) to enact inclusive practices, 
+compared to White men, based on a shared gender (or racial) identity. As members of in-
+between groups might be able to understand a marginalized group’s perspectives and 
+experiences, at least to some extent, they have the potential to accommodate nudging and 
+enact more inclusive practices. In addition, the role of in-between groups can be encouraged 
+and supported through policies. For instance, organizations can establish mentoring programs 
+and connect the members of a marginalized group with members of in-between groups, as 
+well as providing support and recognition for the work of in-between groups. Our paper thus 
+provides important concepts and frameworks that can guide the policy and practice of 
+organizations towards greater inclusiveness.  
+Limitations and Future Research  
+We theorized the emergence of linguistic inclusiveness among tensions between the 
+demands for multilingual services and the need for a lingua franca in organizations by 
+
+
+drawing upon an in-depth field study of a Russophone bank in post-Soviet Kazakhstan. In our 
+study, we focused on dynamics involving speakers of different languages in the context of the 
+growing importance of a low-status language in society. This is a common phenomenon in 
+countries that gained independence, since the revival of local languages that were oppressed 
+during the colonial period can play an important role in re-building national identity (Cooper, 
+1989; Spolsky, 2004). However, the patterns of linguistic dynamics may vary across 
+contexts. For example, unlike the case of Kazakhstan where Russian remains dominant in 
+professional settings, there have been variations in the status of English and French in 
+Quebec depending on the sector of activity and profession over time. Given the complex 
+reality, an important avenue for future research will be to investigate linguistic inclusiveness 
+in diverse geographical, historical, and cultural contexts.  
+During the period of field research, we observed how linguistic inclusiveness emerged 
+for Kazakhophone language workers without excluding Russophone bankers at KC Bank. 
+This was possible because the Russian language still held a dominant position in workplaces, 
+particularly in the financial sector, even with societal changes such as increasing demands for 
+multilingual services in society. The higher status reassured the bankers that accommodating 
+new practices in a largely symbolic manner would not affect their professional work life in 
+any negative way. However, in other contexts, researchers may observe different dynamics 
+such as power shifts between low-status and high-status language speakers, which can lead to 
+potentially exclusionary dynamics for those whose first language is a previously high-status 
+one. Future research can, thus, examine a range of possible changes in society and their 
+implications for linguistic inclusiveness in organizations.  
+Another related yet distinct phenomenon is that the native speakers of high-status 
+languages may also experience language-based exclusion in organizations, when their 
+language practices are associated with other intersecting marginalized identities (e.g., race, 
+
+
+class) such as British working-class accents and African American Vernacular English 
+(Asare, 2022; King & Kinzler, 2020). While our case involved a marginalized group of low-
+status language speakers, it will be also important to investigate linguistic inclusiveness for 
+high-status language speakers who face exclusion due to their marginalized identities.      
+It is also noteworthy that we focused on linguistic dynamics within a domestic context 
+(i.e., the head office of KC Bank) although KC Bank is a multinational professional services 
+firm. Given that the critical role of low-status language speakers in the provision of 
+multilingual services has also been observed in the overseas operations of multinational 
+corporations (e.g., Selmier II et al., 2015), we call for future research that investigates 
+linguistic inclusiveness in organizations in the context of international business.  
+Moreover, our study featured the sociolinguistic work of a marginalized group who 
+worked as in-house translators and support workers. Yet, we acknowledge that it is also 
+common for organizations to outsource translation work or to use computer-based translation 
+programs. Outsourcing translation or interpretation is likely to create different linguistic 
+dynamics within a firm, as well as different relationships between language workers and their 
+clients. Future research can explore the dynamics of sociolinguistic work in and outside of 
+organizations in the absence of in-house language workers as well as the growing use of 
+technology in language work (e.g., translators using software combined with their 
+sociocultural knowledge) and their implications for linguistic inclusiveness in organizations.  
+Finally, through an intersectionality lens, we investigated how languages intersect with 
+other characteristics such as speakers’ ethnicity, cultural identity, and occupations. Yet, we 
+believe that other intersecting characteristics such as gender are worthy of investigation. We 
+noticed from our data that language workers were mostly female, and that female 
+monolingual bankers seemed to change their practices more quickly than male bankers. 
+While this observation is consistent with our theorization of relatability based on shared 
+
+
+characteristics, our analytical focus on an in-between group that shared ethnic and cultural 
+identities with a marginalized group meant that we were unable to fully investigate all 
+possible sources of relatability. We, thus, envisage an exciting future research program that 
+explores how gender perspectives can bring new insights on sociolinguistic work and the 
+understanding of linguistic inclusiveness in organizations. 
+CONCLUSION 
+Organizations often adopt a lingua franca for internal communications while responding 
+to increasing demands for multilingual services in society. In this environment, marginalized 
+groups may experience identity-based exclusion due to their first language and other 
+intersecting characteristics (e.g., ethnic, cultural identities), regardless of their common 
+corporate language skills. We thus investigated how linguistic inclusiveness can emerge 
+among tensions between the demand for multilingual services and the need for a lingua 
+franca in organizations. By examining the two aspects of language (i.e., a skill and a source 
+of identity), we identified language as an important dimension of diversity and 
+conceptualized linguistic inclusiveness beyond the existing understanding of a common 
+corporate language as an ‘inclusive language’. We further theorized a process by which 
+linguistic inclusiveness emerges through actors’ sociolinguistic work in the context of 
+changing linguistic dynamics in society. Our conceptualization of sociolinguistic work 
+provided novel insights into how marginalized, in-between, and dominant groups enhance (or 
+weaken) linguistic inclusiveness through ongoing construction of the meanings of language 
+and practice changes. Moreover, our focus on the actors’ intersecting identities associated 
+with their first language revealed the critical role of an in-between group in this process. Our 
+study, therefore, presents one concrete way for different language speakers to move towards 
+greater linguistic inclusiveness in organizations, while addressing various needs for business 
+operations (e.g., responding to societal changes, a lingua franca for internal communications).  
+
+
+REFERENCES 
+Al Mallees, 2022. More Canadians report strong attachment to their language than to Canada: Poll. 
+CTV News, https://www.ctvnews.ca/canada/more-canadians-report-stronger-attachment-to-their-
+language-than-to-canada-poll-1.6022752, access on October 1, 2023. 
+Anderson, B. 1983. Imagined communities: Reflections on the origin and spread of nationalism. 
+London: Verso. 
+Asare, J. G. 2022. Accent discrimination is still a pervasive issue in the workplace, research finds. 
+Forbes. https://www.forbes.com/sites/janicegassam/2022/11/18/accent-discrimination-is-still-a-
+pervasive-issue-in-the-workplace-research-finds/?sh=7a0f31d3697e, access on November 5. 
+2023. 
+Avery, D. R. 2003. Reactions to diversity in recruitment advertising--are differences black and white? 
+Journal of Applied Psychology, 88: 672.  
+Bamgbose, A. 2000. Language and exclusion: The consequences of language policies in Africa. 
+Hamburg: LIT Verlag. 
+Basham, C., & Fathman, A. K. 2008. The latent speaker: Attaining adult fluency in an endangered 
+language. International Journal of Bilingual Education and Bilingualism. 11: 577-597. 
+Beaudries, S. 2009. Spanish receptive bilinguals: Understanding the cultural and linguistic profile of 
+learners from three different generations. Spanish in Context. 6: 85-104. 
+Bourdieu, P. 1986. The form of capital. In J. Richardson (Ed.), Handbook of theory and research for 
+the sociology education: 46-58. New York: Greenwood. 
+Bourdieu, P. 1991. Language and symbolic power. Boston: Harvard University Press. 
+Boussebaa, M., & Brown, A. D. 2017. Englishization, identity regulation and imperialism. 
+Organization Studies, 38: 7-29. 
+Boussebaa, M., Sinha, S., & Gabriel, Y. 2014. Englishization in offshore call centers: A postcolonial 
+perspective. Journal of International Business Studies, 45: 1152-1169. 
+Boutet, J. 2011. Language workers: Emblematic figures of late capitalism. In A. Duchêne & M. 
+Heller (Eds.), Language in late capitalism: Pride and profit: 207-229. London: Routledge. 
+Brannen, M. Y., Piekkari, R., & Tietze, S. 2014. The multifaceted role of language in international 
+business: Unpacking the forms, functions and features of a critical challenge to MNC theory and 
+performance. Journal of International Business, 45: 495-507. 
+Brown, R. L. 2014. Psychological distress and the intersection of gender and physical disability: 
+Considering gender and disability-related risk factors. Sex Roles, 71: 171-181. 
+Bryant, A., & Charmaz, K. 2019. The SAGE handbook of current developments in grounded theory. 
+London: Sage. 
+Bryer, A. 2020. Making organizations more inclusive: The work of belonging. Organization Studies, 
+41: 641-660.  
+Bucholtz, M., & Hall, K. 2004. Language and identity. In A. Duranti (Ed.), A companion to linguistic 
+anthropology: 369-394. Oxford: Blackwell Publishing Ltd. 
+Bucholtz, M., & Hall, K. 2005. Identity and interaction: A sociocultural linguistic approach. 
+Discourse Studies, 7: 585-614. 
+Casey, E. 2010. Strategies for engaging men as anti-violence allies: Implications for ally movements. 
+Advances in Social Work, 11: 267-282. 
+Caza, B. B., Vough, H., & Puranik, H. 2018. Identity work in organizations and occupations: 
+Definitions, theories, and pathways forward. Journal of Organizational Behavior, 39: 889-
+910.Charmaz, K. 2006. Constructing grounded theory: A practical guide through qualitative 
+analysis. London: Sage. 
+Cheeks, M. 2018. How Black women describe navigating race and gender in the workplace, Harvard 
+Business Review, https://hbr.org/2018/03/how-black-women-describe-navigating-race-and-
+gender-in-the-workplace, access on August 25, 2023. 
+Chen, S., Sharma, G., & Muñoz, P. 2023. In pursuit of impact: From research questions to problem 
+formulation in entrepreneurship research. Entrepreneurship Theory and Practice, 47: 232-264. 
+Chidlow, A., Plakoyiannaki, E., & Welch, C. 2014. Translation in cross-language international 
+business research: Beyond equivalence. Journal of International Business Studies, 45: 562-582. 
+Choi, J. K. 2015. Identity and language: Korean speaking Korean, Korean-American speaking Korean 
+and English? Language and Intercultural Communication, 15: 240-266. 
+
+
+Clyne, M. 2005. The use of exclusionary language to manipulate opinion: John Howard, asylum 
+seekers and the reemergence of political incorrectness in Australia. Journal of Language and 
+Politics, 4: 173-196. 
+Cooper, R. L. 1989. Language planning and social change. Cambridge: Cambridge University 
+Press. 
+Cornelissen, J. P. 2017. Preserving theoretical divergence in management research: Why the 
+explanatory potential of qualitative research should be harnessed rather than suppressed. Journal 
+of Management Studies, 54: 368-383.Crenshaw, K. 1989. Demarginalizing the intersection of 
+race and sex: A black feminist critique of antidiscrimination doctrine, feminist theory and 
+antiracist politics. University of Chicago Legal Forum, 1: 139-167. 
+Creary, S. J. in press. Taking a “LEAP”: How workplace allyship initiatives shape leader anxiety, 
+allyship, and power dynamics that contribute to workplace inequality. Academy of Management 
+Review, https://doi.org/10.5465/amr.2021.0402 
+Crenshaw, K. 1991. Race, gender, and sexual harassment. Stanford Law Review, 43: 1241-1299. 
+Dang, C. T., & Joshi, A. 2023. On the plurality and politics of ally work: Liberalism and self, 
+relational, and organizational ally work. Academy of Management Journal, 66: 1554-1585. 
+Deniston, M. K., Holmes, D. M., Roer, R. E., & Sekerka, A. M., 2010. Whether and when “English-
+only” rules in the workplace are discriminatory. Chicago: Wilson Elser. 
+Dickens, D. D., & Chavez, E. L. 2018. Navigating the workplace: The costs and benefits of shifting 
+identities at work among early career US Black women. Sex Roles, 78: 760-774. 
+Drury, B. J., & Kaiser, C. R. 2014. Allies against sexism: The role of men in confronting sexism. 
+Journal of Social Issues, 70: 637–652. 
+Dutton, J. E., Debebe, G., & Wrzesniewski, A. 2016. Being valued and devalued at work: A social 
+valuing perspective. In B. A. Bechky & K. D. Elsbach (Eds.), Qualitative organizational 
+research: Best papers from the Davis Conference on Qualitative Research : 9-51. Charlotte: 
+IAP Information Age Publishing.Ely, R. J. 1995. The power in demography: Women's social 
+constructions of gender identity at work. Academy of Management Journal, 38: 589-634. 
+Ely, R. J., & Thomas, D. A. 2001. Cultural diversity at work: The effects of diversity perspectives on 
+work group processes and outcomes. Administrative Science Quarterly, 46: 229-273. 
+Feely, A. J., & Harzing, A. W. 2003. Language management in multinational companies. Cross 
+Cultural Management: An International Journal, 10: 37-52. 
+Feldman, M. S., & Orlikowski, W. J. 2011. Theorizing practice and practicing theory. Organization 
+Science, 22: 1240-1253. 
+Ferdman, B. M. 2013. The practice of inclusion in diverse organizations. In B. M. Ferdman & B. R. 
+Deane (Eds.), Diversity at work: The practice of inclusion: 3-54. San Francisco: Jossey-Bass. 
+Ferdman, B. M. 2017. Paradoxes of inclusion: Understanding and managing the tensions of diversity 
+and multiculturalism. Journal of Applied Behavioral Science, 53: 235-263. 
+Ferguson, C. A. 1959. Diglossia. Word, 15: 325-340. 
+Fishman, J. A. 1967. Bilingualism with and without diglossia; diglossia with and without 
+bilingualism. Journal of Social Issues, 23: 29-38. 
+Fishman, J. A. 1999. Language and ethnic identity. New York: Oxford University Press. 
+Fredriksson, R., Barner‐Rasmussen, W., & Piekkari, R. 2006. The multinational corporation as a 
+multilingual organization: The notion of a common corporate language. Corporate 
+Communications: An International Journal, 11: 406-423. 
+Gal, S., & Irvine, J. T. 1995. The boundaries of languages and disciplines: How ideologies construct 
+difference. Social Research, 62: 967-1001. 
+Geertz C. 1973. The interpretation of cultures. New York: Basic Books. 
+Ghumman, S., & Ryan, A. M. 2013. Not welcome here: Discrimination towards women who wear the 
+Muslim headscarf. Human Relations, 66: 671-698. 
+Gibson, K. 2004. English only court cases involving the US workplace: The myths of language use 
+and the homogenization of bilingual workers’ identities. Second Language Studies, 22: 1-60. 
+Goodwin, T. 2012. Why we should reject ‘nudge’. Politics, 32: 85-92. 
+Gumperz, J. J. 1982. Discourse strategies (No. 1). Cambridge: Cambridge University Press. 
+Gumperz, J. & Cook-Gumperz. J. 1982. Introduction: Language and the communication of social 
+identity. In J.J. Gumperz (Ed.), Language and social identity: 1-21. London: Cambridge 
+
+
+University Press. 
+Gunnarsson, B. L. 2014. Multilingualism in European workplaces. Multilingua, 33: 11-33. 
+Harzing, A. W., & Feely, A. J. 2008. The language barrier and its implications for HQ‐subsidiary 
+relationships. Cross Cultural Management: An International Journal, 15: 49-61. 
+Heller, M. 2003. Globalization, the new economy, and the commodification of language and identity. 
+Journal of Sociolinguistics, 7: 473-492. 
+Heller, M. 2006. Linguistic minorities and modernity: A sociolinguistic ethnography. London: 
+Continuum. 
+Heller, M. 2010. The commodification of language. Annual Review of Anthropology, 39: 101-114. 
+Heller, M. 2011. Paths to post-nationalism: A critical ethnography of language and identity. 
+Oxford: Oxford University Press. 
+Heller, M & Duchêne, A. 2011. Pride and profit: changing discourses of language, capital and nation-
+state. In A. Duchêne & M. Heller (Eds.), Language in late capitalism: Pride and profit: 1-21. 
+London: Routledge. 
+Hinds, P. J., Neeley, T. B., & Cramton, C. D. 2014. Language as a lightning rod: Power contests, 
+emotion regulation, and subgroup dynamics in global teams. Journal of International Business 
+Studies, 45: 536-561. 
+Holmqvist, J. 2011. Consumer language preferences in service encounters: A cross‐cultural 
+perspective. Managing Service Quality: An International Journal, 21: 178-191. 
+Howard-Grenville, J. 2021. Caring, courage and curiosity: Reflections on our roles as scholars in 
+organizing for a sustainable future. Organization Theory, 2: 1-16. 
+Hudson, R. A. 1996. Sociolinguistics. Cambridge: Cambridge University Press. 
+Hwang, S., & Beauregard, T. A. 2022. Contextualising intersectionality: A qualitative study of East 
+Asian female migrant workers in the UK. Human Relations, 75: 609-634. 
+Hyken, S. 2019. How to turn satisfied customers into loyal customers, Forbes. 
+https://www.forbes.com/sites/shephyken/2019/04/21/how-to-turn-satisfied-customers-into-loyal-
+customers/?sh=635d98332d3f, access on August 25. 2023. 
+Irvine, J. T. 1989. When talk isn't cheap: Language and political economy. American Ethnologist, 16: 
+248-267. 
+Irvine, J. T., & Gal, S. 1997. Language ideology and linguistic differentiation. In A. Duranti (Ed.), 
+Linguistic anthropology: A reader: 402-434. Cambridge: Cambridge University Press. 
+Janssens, M., & Zanoni, P. 2021. Making diversity research matter for social change: New 
+conversations beyond the firm. Organization Theory, 2: 1-21. 
+Johnson, I. R., & Pietri, E. S. 2022. An ally you say? Endorsing White women as allies to encourage 
+perceptions of allyship and organizational identity-safety among Black women. Group Processes 
+& Intergroup Relations, 25: 453-473. 
+Jun, S., Phillips, L. T., & Foster-Gimbel, O. A. 2023. The missing middle: Asian employees’ 
+experience of workplace discrimination and pro-black allyship. Journal of Applied Psychology, 
+108: 225–248. 
+Ka'ai-Mahuta, R. 2011. The impact of colonisation on te reo Māori: A critical review of the State 
+education system. Te Kaharoa, 4: 195-222. 
+Kallschmidt, A. M., & Eaton, A. A. 2019. Are lower social class origins stigmatized at work? A 
+qualitative study of social class concealment and disclosure among white men employees who 
+experienced upward mobility. Journal of Vocational Behavior, 113: 115-128. 
+Kamwangamalu, N. M. 2000. A new language policy, old language practices: Status planning for 
+African languages in a multilingual South Africa. South African Journal of African Languages, 
+20: 50-60. 
+Ketokivi, M., & Mantere, S. 2010. Two strategies for inductive reasoning in organizational research. 
+Academy of Management Review, 35: 315-333. 
+Kim, R., Roberson, L., Russo, M., & Briganti, P. 2019. Language diversity, nonnative accents, and 
+their consequences at the workplace: Recommendations for individuals, teams, and 
+organizations. Journal of Applied Behavioral Science, 55: 73-95. 
+King, D. K. 1988. Multiple jeopardy, multiple consciousness: The context of a Black feminist 
+ideology. Signs: Journal of Women in Culture and Society, 14: 42-72. 
+
+
+King, S., & Kinzler, K. 2020. Op-Ed: Bias against African American English speakers is a pillar of 
+systemic racism. Los Angeles Times, https://www.latimes.com/opinion/story/2020-07-
+14/african-american-english-racism-discrimination-speech, access on August 25. 2023. 
+Klitmøller, A., & Lauring, J. 2016. When distance is good: A construal level perspective on 
+perceptions of inclusive international language use. International Business Review, 25: 276-285. 
+Kulkarni, M. 2015. Language‐based diversity and faultlines in organizations. Journal of 
+Organizational Behavior, 36: 128-146. 
+Kluegel, J. R. 1978. The causes and cost of racial exclusion from job authority. American 
+Sociological Review, 43: 285-301. 
+Kulkarni, M., & Sommer, K. 2015. Language‐based exclusion and prosocial behaviors in 
+organizations. Human Resource Management, 54: 637-652. 
+Labov, W. 1972. Sociolinguistic patterns (No. 4). Philadelphia: University of Pennsylvania press. 
+Langley, A. 1999. Strategies for theorizing from process data. Academy of Management Review, 24: 
+691-710. 
+Lauring, J., & Klitmøller, A. 2017. Inclusive language use in multicultural business organizations: 
+The effect on creativity and performance. International Journal of Business Communication, 
+54: 306-324. 
+Lauring, J., & Selmer, J. 2010. Multicultural organizations: Common language and group 
+cohesiveness. International Journal of Cross Cultural Management, 10: 267-284. 
+Lawrence, T. B., & Phillips, N. 2019. Constructing organizational life: How social-symbolic work 
+shapes selves, organizations, and institutions. Oxford: Oxford University Press. 
+Lawrence, T., Suddaby, R., & Leca, B. 2011. Institutional work: Refocusing institutional studies of 
+organization. Journal of Management Inquiry, 20: 52-58. 
+Lilly, J. 2020. The most dangerous employees in the workplace: Those who feel excluded and 
+disrespected. Development and Learning in Organizations: An International Journal, 34: 9-
+11. 
+Marschan, R., Welch, D., & Welch, L. 1997. Language: The forgotten factor in multinational 
+management. European Management Journal, 15: 591-598. 
+Matsuda, M. J. 1991. Voices of America: Accent, antidiscrimination law, and a jurisprudence for the 
+last reconstruction. Yale Law Journal, 100: 1329-1407. 
+Melaku, T. M. 2019. You don't look like a lawyer: Black women and systemic gendered racism. 
+London: Rowman & Littlefield. 
+Miles, M. B., & Huberman, A. M. 1994. Qualitative data analysis: An expanded sourcebook (2nd 
+ed.). Thousand Oaks, CA: Sage Publications. 
+Mohanty, A. K. 2018. The multilingual reality: Living with languages. Bristol: Multilingual Matters.  
+Mor Barak, M. E. 2000. The inclusive workplace: An ecosystems approach to diversity management. 
+Social Work, 45: 339-353. 
+Mor Barak, M. E. 2015. Inclusion is the key to diversity management, but what is inclusion? Human 
+Service Organization: Management, Leadership & Governance, 39:83-88. 
+Myers‐Scotton, C. 1989. Codeswitching with English: types of switching, types of communities. 
+World Englishes, 8: 333-346. 
+Myers-Scotton, C. 2012. Codeswitching as a mechanism of deep borrowing, language shift, and 
+language death. In M. Brenzinger (Ed.), Language death: Factual and theoretical explorations 
+with special reference to East Africa: 31-58. New York: De Gruyter Mouton. 
+Neeley, T. B. 2013. Language matters: Status loss and achieved status distinctions in global 
+organizations. Organization Science, 24: 476-497. 
+Neeley, T. B., & Dumas, T. L. 2016. Unearned status gain: Evidence from a global language 
+mandate. Academy of Management Journal, 59: 14-43. 
+Nkomo, S. M., Bell, M. P., Roberts, L. M., Joshi, A., & Thatcher, S. M. 2019. Diversity at a critical 
+juncture: New theories for a complex phenomenon. Academy of Management Review, 44: 498-
+517. 
+Ochs, E. 1993. Constructing social identity: A language socialization perspective. Research on 
+Language and Social Interaction, 26: 287-306. 
+Olafsen, A. H., Halvari, H., & Frølund, C. W. 2021. The basic psychological need satisfaction and 
+need frustration at work scale: A validation study. Frontiers in Psychology, 12:1-12 
+
+
+Outila, V., Piekkari, R., & Mihailova, I. 2019. A discursive void in a cross-language study on Russia: 
+Strategies for negotiating shared meaning. Management and Organization Review, 15: 403-427. 
+Outten & Golden, 2017. Workers sue over workplace discrimination, English-only policy. PR 
+Newswire. 
+Pavlenko, A., & Blackledge A. 2001. Negotiation of identities in multilingual contexts. Clevedon: 
+Multilingual Matters. 
+Pelled, L. H., Ledford, G. E., & Mohrman, S. A. 1999. Demographic dissimilarity and workplace 
+inclusion. Journal of Management Studies, 36: 1013-1031. 
+Ponce de Leon, R., & Rosette, A. S. 2022. “Invisible” discrimination: Divergent outcomes for the 
+non-prototypicality of Black women. Academy of Management Journal, 65: 784-812. 
+Pratt, M. G., Kaplan, S., & Whittington, R. 2020. Editorial essay: The tumult over transparency: 
+Decoupling transparency from replication in establishing trustworthy qualitative research. 
+Administrative Science Quarterly, 65: 1-19. 
+Randel, A. E., Galvin, B. M., Shore, L. M., Holcombe Ehrhart, K., Chung, B. G., Dean, M. A., & 
+Kedharnath, U. 2018. Inclusive leadership: Realizing positive outcomes through belongingness 
+and being valued for uniqueness. Human Resource Management Review, 28: 190-203. 
+Rassool, N. 2007. Postcolonial development, language and nationhood. In N. Rassool (Ed.), Global 
+issues in language, education and development: Perspectives from postcolonial countries: 50-
+96. Bristol: Multilingual Matters. 
+Rehbein, J., ten Thije, J. D., & Verschik, A. 2012. Lingua receptiva (LaRa) – remarks on the 
+quintessence of receptive multilingualism. International Journal of Bilingualism, 16: 248-264. 
+Rigg, C., & Sparrow, J. 1994. Gender, diversity and working styles. Women in Management 
+Review, 9: 9-16. 
+Roberson, Q. M. 2019. Diversity in the workplace: A review, synthesis, and future research agenda. 
+Annual Review of Organizational Psychology and Organizational Behavior, 6: 69-88. 
+Rogers, K. M., & Ashforth, B. E. 2017. Respect in organizations: Feeling valued as “we” and “me”. 
+Journal of Management, 43: 1578-1608. 
+Romaine, S. 1995. Bilingualism (2nd ed.). Malden, MA: Blackwell Publishers. 
+Rosa, J. 2019. Looking like a language, sounding like a race: Raciolinguistic ideologies and the 
+learning of Latinidad. Oxford: Oxford University Press.   
+Selmier II, W. T., Newenham-Kahindi, A., & Oh, C. H. 2015. “Understanding the words of 
+relationships”: Language as an essential tool to manage CSR in communities of place. Journal 
+of International Business Studies, 46: 153-179. 
+Shankar, S., & Cavanaugh, J. R. 2012. Language and materiality in global capitalism. Annual Review 
+of Anthropology, 41: 355-369.Sherkina-Lieber, M. 2020. A classification of receptive bilinguals: 
+Why we need to distinguish them, and what they have in common. Linguistic Approaches to 
+Bilingualism, 10: 412-440. 
+Sherkina-Lieber, M., Pérez-Leroux, A. T., & Johns, A. 2011. Grammar without speech production: 
+The case of Labrador Inuttitut heritage receptive bilinguals. Bilingualism: Language and 
+Cognition, 14: 301-317. 
+Shore, L. M., Randel, A. E., Chung, B. G., Dean, M. A., Holcombe Ehrhart, K., & Singh, G. 2011. 
+Inclusion and diversity in work groups: A review and model for future research. Journal of 
+Management, 37: 1262-1289. 
+Smith, A. N., Watkins, M. B., Ladge, J. J., & Carlton, P. 2019. Making the invisible visible: 
+Paradoxical effects of intersectional invisibility on the career experiences of executive Black 
+women. Academy of Management Journal, 62: 1705-1734. 
+Smith, D. G. 2023. Men as the missing ingredient to gender equity: An allyship research agenda. In S. 
+J. Tan & L. DeFrank-Cole (Eds.), A research agenda for gender and leadership: 141-154. 
+Cheltenham, UK: Edward Elgar.  
+Smith, S. B. 2021. How a lack of sponsorship keeps Black women out of the c-Suite. Harvard 
+Business Review, https://hbr.org/2021/03/how-a-lack-of-sponsorship-keeps-black-women-out-
+of-the-c-suite, access on October 4. 2023. 
+Spolsky, B. 2004. Language policy. Cambridge: Cambridge University Press. 
+Tajfel, H. E. 1978. Differentiation between social groups: Studies in the social psychology of 
+intergroup relations. Washington: Academic Press. 
+
+
+Teboul, J. B., & Speicher, B. L. 2007. Regulating ‘foreign’ language in the workplace: From myths to 
+best practices. International Journal of Diversity in Organisations, Communities and Nations, 
+7: 169-180. 
+Temple, B., & Young, A. 2004. Qualitative research and translation dilemmas. Qualitative Research, 
+4: 161-178. 
+Texas Health and Human Services, 2023. Translated Materials. https://www.hhs.texas.gov/hhs-
+brand-guide/grammar/translated-materials, access on November 8, 2023. 
+Thaler, R. H., & Sunstein, C. R. 2008. Nudge: Improving decisions about health, wealth, and 
+happiness. London: Penguin.  
+Thatcher, S. M., Hymer, C. B., & Arwine, R. P. 2023. Pushing back against power: Using a multilevel 
+power lens to understand intersectionality in the workplace. Academy of Management Annals, 
+17: 710-750.  
+Thomas, D. A., & Ely, R. J. 1996. Making differences matter. Harvard Business Review, 74: 79-90. 
+Thompson, S. 2021. The U.S. has the second-largest population of Spanish speakers – How to equip 
+your brand to serve them, Forbes. https://www.forbes.com/sites/soniathompson/2021/05/27/the-
+us-has-the-second-largest-population-of-spanish-speakers-how-to-equip-your-brand-to-serve-
+them/?sh=7367dec6793a, access on October 4. 2023. 
+Urciuoli, B., & LaDousa, C. 2013. Language management/labor. Annual Review of Anthropology, 
+42: 175-190. 
+Vaara, E., Tienari, J., Piekkari, R., & Säntti, R. 2005. Language and the circuits of power in a merging 
+multinational corporation. Journal of Management Studies, 42: 595-623. 
+Wardhaugh, R., & Fuller, J. M. 2021. An introduction to sociolinguistics. Oxford: John Wiley & 
+Sons. 
+Washington, Z., & Roberts L. M. 2019. Women of color get less support at work. Here’s how 
+managers can change that. Harvard Business Review, https://hbr.org/2019/03/women-of-color-
+get-less-support-at-work-heres-how-managers-can-change-that, access on November 5. 2023 
+Welch, C., & Paavilainen‐Mäntymäki, E. 2013. Putting process (back) in: Research on the 
+internationalization process of the firm. International Journal of Management Reviews, 16: 2-
+23. 
+Welch, C., Piekkari, R., Plakoyiannaki, E., & Paavilainen-Mäntymäki, E. 2011. Theorising from case 
+studies: Towards a pluralist future for international business research. Journal of International 
+Business Studies, 42: 740-762. 
+Wight, E. 2014. What can we learn from efforts to save an ancient South American language? The 
+Guardian. https://www.theguardian.com/education/2014/nov/18/endangered-language-quechua-
+columbia-chile, access on November 14, 2023. 
+Woolard, K. A. 1985. Language variation and cultural hegemony: Toward an integration of 
+sociolinguistic and social theory. American Ethnologist, 12: 738-748. 
+Wu, W., Qu, Y., Zhang, Y., Hao, S., Tang, F., Zhao, N., & Si, H. 2019. Needs frustration makes me 
+silent: Workplace ostracism and newcomers’ voice behavior. Journal of Management & 
+Organization, 25: 635-652. 
+Zietsma, C., & Lawrence, T. B. 2010. Institutional work in the transformation of an organizational 
+field: The interplay of boundary work and practice work. Administrative Science Quarterly, 55: 
+189-221. 
+
+
+Table 1. Three Groups of Employees in KC Bank 
+ 
+Kazakhophone bilingual language 
+workers 
+Russophone receptive bilingual 
+bankers 
+Russophone monolingual bankers 
+Languages 
+Spoke Kazakh as their first language 
+and spoke Russian fluently 
+Spoke Russian as their first language 
+and had some knowledge of Kazakh 
+Spoke Russian as their first language 
+and had limited knowledge of Kazakh 
+Ethnicity* 
+Kazakh 
+Mostly Kazakh 
+Varies 
+Cultural 
+identity 
+Rooted in the Kazakh language and 
+culture 
+Rooted in not only Russian but also 
+Kazakh language and culture (e.g., 
+exposed to Kazakh culture when 
+growing up)  
+Rooted in the Russian language and 
+culture 
+Occupation 
+Translators, secretaries 
+Bankers 
+Bankers 
+Rank 
+Lower-ranked support roles 
+While they were in both mid- and high-
+level positions, a higher proportion of 
+receptive bilingual bankers were in mid-
+level positions 
+While they were in both mid- and high-
+level positions, a higher proportion of 
+monolingual bankers were in high-level 
+positions  
+Origin 
+Mostly from Kazakhophone regions 
+(e.g., Southern and Western part of 
+Kazakhstan) with some exception 
+Mixed 
+ 
+Mostly from Russophone regions (e.g., 
+Northern part of Kazakhstan, Almaty 
+city) with some exception 
+Gender 
+Mostly female 
+Mixed 
+Mostly male 
+Main tasks 
+Conducted various administrative tasks, 
+engaged in language-related tasks such 
+as translation; worked in boundary 
+positions between KC Bank and 
+Kazakhophone external stakeholders 
+Dealt with tasks directly related to 
+banking and finance at the head office 
+of KC Bank 
+ 
+Dealt with tasks directly related to 
+banking and finance at the head office 
+of KC Bank 
+ 
+ 
+* In Kazakhstan, first language does not necessarily correspond to ethnicity, as many ethnic Kazakhs speak Russian as their first language.   
+ 
+ 
+
+
+Table 2. Data Analysis Process 
+ 
+Stage 1 
+Stage 2 
+Stage 3 
+Stage 4 
+Focus of 
+analysis 
+Obtaining a holistic view of the 
+changing linguistic dynamics 
+in Kazakhstan and KC Bank 
+between 1988 and 2015  
+Understanding how KC Bank 
+responded to the increasing 
+societal demands for 
+multilingual services  
+Elaborating on how ongoing 
+interactions between 
+Kazakhophone language 
+workers and Russophone 
+bankers made the organization 
+linguistically more inclusive  
+ 
+Re-analyzing data with a focus on 
+three groups’ interactions  
+Receptive bilingual and 
+monolingual bankers’ different 
+patterns of actions 
+Re-analyzing data with a focus on the 
+interplay between actors’ internal 
+sociolinguistic work and changing 
+linguistic dynamics in society  
+Elaborating on the cognitive and behavioral 
+patterns of sociolinguistic work 
+Iteration 
+with the 
+literature 
+Research on languages in 
+organizational behavior and 
+international business  
+Sociolinguistics 
+Language-based exclusion  
+Diversity and inclusion (e.g., 
+belongingness & uniqueness) 
+Social-symbolic work (e.g., 
+institutional work, identity work) 
+Intersectionality 
+Critical theories of diversity and inclusion  
+Cognitive and behavioral dimensions in 
+social-symbolic work 
+Focus on 
+actors 
+Russophones in and outside KC 
+Bank  
+Kazakhophones in and outside 
+KC Bank 
+Russophone bankers 
+Kazakhophone language workers 
+Monolingual bankers 
+Receptive bilingual bankers 
+Bilingual language workers 
+Monolingual bankers 
+Receptive bilingual bankers 
+Bilingual language workers 
+Key 
+artifacts 
+produced 
+from the 
+analysis 
+Timeline of key events in 
+Kazakhstan and KC Bank 
+(Appendix) 
+Detailed description of 
+interactions between bankers 
+and language workers over 
+time 
+Initial thematic summaries of 
+how KC Bank became 
+linguistically more inclusive 
+Visual mapping of interactions 
+between two groups (high- and 
+low-status language speakers) 
+over time 
+Differences among the three 
+groups in KC Bank (Table 1)  
+A visualization of the interactions 
+of three groups that enhanced a 
+marginalized group’s sense of 
+belonging and respect 
+ 
+Revised thematic summaries of how 
+linguistic inclusiveness emerged through 
+the three group’s sociolinguistic work at 
+KC Bank in the context of changing 
+linguistic dynamics in society (Table 3) 
+ 
+Main 
+reflections 
+from the 
+analysis 
+Language workers’ evolving 
+actions that affected bankers’ 
+linguistic practices over time  
+Emergence of inclusiveness as a 
+key theme 
+Sociolinguistic work of language 
+workers (e.g., buffering, 
+nudging)  
+Different patterns of interactions 
+between language workers, 
+bankers with some competence 
+in Kazakh, and monolingual 
+bankers  
+The critical role of an in-between 
+group in making organizations 
+more inclusive  
+A marginalized group may face 
+exclusion internally while 
+contributing to the provision of 
+multilingual services for external 
+stakeholders 
+Cognitive underpinnings and behavioral 
+manifestations of sociolinguistic work  
+Through sociolinguistic work, three groups 
+can move towards greater linguistic 
+inclusiveness while responding to societal 
+changes 
+Implications for research and practice on 
+linguistic inclusiveness in organizations  
+
+
+Table 3. A Thematic Summary of the Emergence of Linguistic Inclusiveness at KC Bank 
+ 
+* Normal font: Observations from KC Bank; Italic font: Theoretical themes. Read each row from left to right and then move to the next row. 
+ 
+Linguistic Dynamics in 
+Society 
+Actors’ Sociolinguistic Work at KC Bank 
+ 
+Outcomes of Sociolinguistic 
+Work at KC Bank 
+Implications for the Emergence of 
+Linguistic Inclusiveness in 
+Organizations 
+Cognitive underpinnings 
+Behavioral manifestations 
+Increasing demands for 
+multilingual services: As 
+the number of Kazakh 
+speakers increased in the 
+post-Soviet society, 
+there were growing 
+demands for services in 
+Kazakh in addition to 
+Russian 
+Language as a useful skill for external 
+operations: Russophone bankers 
+perceived that Kazakh could be useful 
+for responding to growing demands for 
+multilingual services in society  
+Decoupling: Russophone bankers 
+opened a translation department 
+in 1998 and hired Kazakhophone 
+bilinguals as language workers to 
+provide services in both Russian 
+and Kazakh 
+Increasing demands for 
+multilingual services led to the 
+entry of Kazakhophone 
+language workers into the 
+Russophone bank 
+When demands for multilingual 
+services increase in society, 
+organizations often rely on 
+multilingual employees in boundary 
+positions 
+Language as a marketable skill: 
+Language workers perceived the 
+opportunities to use their linguistic 
+skills to work in the prestigious finance 
+sector where Russian was 
+predominantly spoken 
+Buffering: Language workers 
+gradually expanded their work 
+from helping bankers submit 
+documents to government bodies 
+to dealing with other 
+Kazakhophone external 
+stakeholders such as clients and 
+partners 
+Language workers performed an 
+important role in providing 
+multilingual services and 
+managing relationships with 
+Kazakhophone external 
+stakeholders 
+A marginalized group makes 
+contributions to external operations 
+with their unique language skills 
+through buffering 
+Persisting dominance of 
+a high-status language 
+alongside the increasing 
+use of a low-status 
+language: Russian 
+remained the dominant 
+language in urban 
+centers as well as in the 
+domains of commerce 
+and finance, despite a 
+growing use of Kazakh 
+in society 
+ 
+Language as a sign of professionalism: 
+Russophone monolingual bankers 
+perceived Russian as a more 
+appropriate language for professional 
+work 
+Delimiting: Russophone 
+monolingual bankers told 
+Kazakhophone language workers 
+not to use Kazakh in the office  
+Russophone monolingual 
+bankers ensured the exclusive 
+use of Russian for internal 
+communications 
+When a dominant group considers 
+monolingual practices to be more 
+effective or appropriate for internal 
+communications, they delimit the 
+marginalized group’s internal 
+linguistic practices 
+Language as a source of identity 
+(contribution-respect gap):  
+Language workers perceived the gap 
+between their unique contributions to 
+external operations and a low degree of 
+internal respect for their uniqueness 
+(i.e., Kazakh language as an important 
+part of their identity) 
+Covert code-switching: 
+Kazakhophone language workers 
+continued to use Kazakh 
+language among themselves 
+without attracting monolingual 
+bankers’ attention 
+Language workers felt 
+disrespected when monolingual 
+bankers prohibited the use of 
+Kazakh in the office, because 
+the language was an important 
+part of their ethnic and cultural 
+identities 
+A marginalized group develops a 
+sense of disrespect when their unique 
+linguistic and sociocultural identities 
+are dismissed internally, despite their 
+contributions to external operations 
+through language skills 
+ 
+Language as a sign of professionalism: 
+Receptive bilingual bankers also 
+perceived Russian as a more 
+appropriate language for professional 
+work 
+Self-delimiting: Receptive 
+bilingual bankers refrained from 
+speaking Kazakh within the bank 
+although they had some 
+knowledge of Kazakh and most 
+of them were ethnic Kazakhs 
+Receptive bilingual bankers’ 
+linguistic practices reinforced 
+the exclusive use of Russian for 
+internal communications 
+When an in-between group considers 
+monolingual practices to be more 
+effective or appropriate for internal 
+communications, they delimit their 
+own linguistic practices  
+
+
+Growing importance of 
+a low-status language: 
+The Kazakh language 
+became more broadly 
+used at the national level 
+(e.g., media, education) 
+and associated with 
+national pride and 
+patriotism, creating 
+expectations that all 
+ethnic Kazakhs, 
+including Russophone 
+Kazakhs, should learn 
+and speak the language. 
+Still, Russian remained 
+dominant in the domains 
+of finance and 
+commerce. 
+ 
+ 
+ 
+Language as a source of identity 
+(unmet expectation on relatability):  
+Language workers expected receptive 
+bilinguals to use Kazakh given that 
+they had some knowledge of the 
+language and that most of them were 
+ethnic Kazakhs. Language workers 
+became frustrated when the 
+expectations were not fulfilled.  
+Nudging: In the context of 
+growing importance of Kazakh in 
+society, Language workers began 
+to make some sarcastic 
+comments/jokes and continued to 
+speak in Kazakh when receptive 
+bilinguals spoke to them in 
+Russian in informal settings 
+When language workers became 
+frustrated by the linguistic 
+practices of receptive bilinguals, 
+they created a subtle pressure 
+for the receptive bilingual 
+bankers to use more Kazakh  
+A marginalized group develops a 
+sense of frustration when their 
+expectation for a more relatable 
+group to speak the low-status 
+language is unmet. This can lead a 
+marginalized group to nudge the in-
+between group to change their 
+linguistic practices  
+Language as a resource for 
+interpersonal relations:  
+With language workers’ nudging as 
+well as increased societal expectations, 
+Receptive bilinguals perceived that 
+using Kazakh in informal settings could 
+help build better relationships with 
+language workers without upsetting 
+monolingual bankers 
+Bounded code-switching: 
+Receptive bilinguals began to use 
+Kazakh in informal settings (e.g., 
+outside office areas, during tea or 
+lunch breaks, and when engaging 
+in casual conversations) 
+When the receptive bilinguals 
+used more Kazakh, even though 
+it was limited to specific times, 
+spaces, and contents, language 
+workers felt stronger 
+connections with the bankers 
+based on shared linguistic and 
+sociocultural practices      
+When an in-between group 
+accommodates a marginalized 
+group’s nudging and changes their 
+linguistic practices, a marginalized 
+group develops a sense of belonging 
+Language as a source of identity 
+(fulfilled expectation on relatability): 
+When receptive bilinguals began to use 
+more Kazakh, language workers felt 
+connected with the relatable group who 
+shares ethnic and cultural identities 
+Positive signaling: Language 
+workers gave compliments or 
+responded warmly to receptive 
+bilingual bankers who 
+increasingly used Kazakh in 
+informal settings 
+Language workers’ positive 
+reactions encouraged receptive 
+bilingual bankers to continue 
+using Kazakh from time to time 
+Ongoing interactions reinforce the in-
+between group’s enactment of 
+bounded code-switching and the 
+marginalized group’s sense of 
+belonging 
+Emerging perceptions of 
+the added value of a 
+low-status language:  
+With an increasingly 
+broad use of Kazakh in 
+society, more people, 
+including non-ethnic 
+Kazakhs, began to 
+recognize the benefits of 
+learning and using 
+Kazakh in addition to 
+Russian 
+Language as a resource for 
+interpersonal relations: Monolingual 
+bankers noticed that using Kazakh even 
+in limited ways could help build better 
+relationships with Kazakhophone 
+language workers 
+Symbolic code-switching: When 
+language workers sent positive 
+signals to receptive bilinguals, 
+monolingual bankers noticed the 
+change and began to use Kazakh 
+in very limited settings such as 
+greetings and simple sentences 
+When monolingual bankers 
+began to use Kazakh, even 
+though it was symbolic, 
+language workers felt more 
+respected 
+When a dominant group changes 
+their linguistic practices based on the 
+understanding of new linguistic 
+dynamics, a marginalized group 
+develops a sense of respect for 
+uniqueness 
+Language as a source of identity 
+(appreciating a symbolic gesture):  
+When monolingual bankers began to 
+use Kazakh, even in symbolic ways, 
+language workers appreciated the 
+respectful gesture of the less relatable 
+group 
+Positive signaling: Language 
+workers gave compliments or 
+responded warmly to 
+monolingual bankers who began 
+to use Kazakh in symbolic ways 
+Language workers’ positive 
+reactions encouraged 
+monolingual bankers to continue 
+using simple Kazakh words and 
+phrases 
+Ongoing interactions reinforce the 
+dominant group’s enactment of 
+symbolic code-switching and the 
+marginalized group’s sense of respect 
+for uniqueness 
+ 
+ 
+
+
+Appendix. Timeline of Key Events in Kazakhstan and KC Bank 
+* Normal font: Key events and processes in Kazakhstan and KC Bank; Italic font: Implications for linguistic dynamics  
+Year 
+Kazakhstan 
+KC Bank 
+1993 
+With independence from the Soviet Union in 1991, Kazakhstan inherited 
+linguistically and culturally Russified population  
+The 1993 Constitution designated Kazakh as the state language alongside 
+the official use of Russian in various state institutions and local self-
+administrative bodies, and emphasized the preservation and development 
+of other languages [Government’s emphasis on multilingualism] 
+Having started as a Russophone organization, KC Bank opened branches in 
+several cities in Kazakhstan [Expansion of domestic operations: 
+Emerging needs for bilingual (Russian, Kazakh) workers in several 
+branches] 
+Joined an international money transfer system [Connection to the global 
+market: Emerging needs for English-speaking employees] 
+1994 
+According to the ‘Decree on the expansion of the usage of the state 
+language in state bodies’, the government required all official documents 
+to be submitted in Kazakh and Russian in the public sector 
+Began to work with an international financial institution to support small 
+and medium enterprises (SMEs) [Focus on SMEs required providing 
+services in both Kazakh and Russian] 
+1995 
+Establishment of the Assembly of the People of Kazakhstan (an advisory 
+body which consists of 384 representatives of over 130 ethnic groups) 
+[Government’s initiative to promote linguistic and cultural diversity] 
+Opened a correspondent account in a foreign currency with a bank in North 
+America [Connection to the global market, which required operating in 
+English] 
+1996 
+The names of major organizations, institutions, railway stations, airports, 
+and roads were changed from Russian to Kazakh [Increased use of 
+Kazakh in the public sphere] 
+ 
+Joined another international money transfer system with an emphasis on 
+rural-urban remittances [Operating rural (mostly Kazakhophone)-urban 
+(mostly Russophone) remittance services required using both Kazakh and 
+Russian; the global partnership required operating in English as well] 
+1997 
+Implementation of the language law which provided guidelines on the use 
+of Kazakh in both public and private sector organizations 
+Major media companies (e.g., Kazakhstan TV, Khabar, Almaty TV, Astana 
+TV) began to show traditional Kazakh movies and musical concerts, as 
+well as foreign dramas dubbed in the Kazakh language  
+Became required to submit documents to governmental bodies in Kazakh in 
+addition to Russian [Bilingual employees (Russian, Kazakh) were needed 
+at the head office] 
+1998 
+Adoption of the ‘state program for the use and development of languages’ 
+which outlined the goals of increasing the usage of Kazakh in society and 
+developing language education programs 
+Opened a translation department within the human resources division at the 
+head office [Kazakhophone language workers entered the head office of 
+KC Bank] 
+1999 
+Kazakh became more widely used in society, particularly in mass media: 
+e.g., broadcasting companies began to broadcast 50 percent of their 
+programs in Kazakh and 50 percent in Russian  
+Acquired multiple banks in Kazakhstan [The importance of Russian and 
+Kazakh in the process of expanding domestic operations] 
+2000 
+Order of the Prime Minister on ‘financial incentives for government 
+officials preparing documentation in Kazakh’ [Efforts to increase the use 
+of Kazakh in the public sector] 
+Became a member of an international payment card services network 
+[Connection to the global market: Importance of operating in English] 
+2001 
+Implementation of the ‘state program on the functioning and development 
+Special attention to improving the quality of translation (Russian, Kazakh, 
+
+
+of languages for the years 2001-2010’ [Government’s investments for the 
+promotion of Kazakh] 
+English) through internal rules [Growing importance of multilingual 
+operations for external stakeholders] 
+2002 
+Some businesses in the northern part of the country (owned by ethnic 
+Russians) supported regional autonomy, with a key demand for Russian 
+to be adopted as the official regional language [The linguistic/ethnic 
+division between the northern and the southern parts of the country] 
+Increased the number of language workers  
+Worked on financial transparency of businesses as a key to SMEs lending 
+[Ongoing focus on SMEs: Importance of providing services in both 
+Russian and Kazakh for domestic operations] 
+2003 
+The government hosted a United Nations conference on investment with 
+the aim of increasing foreign capital to diversify the economy [Growing 
+importance of English as a global business language] 
+Became a member of another international payment card services network 
+[Connection to the global market: Importance of operating in English] 
+2004 
+President announced a development strategy to achieve European standards 
+in economic and social areas in the context of an economic boom driven 
+by the oil and natural resources sector. The strategy included industrial 
+innovation and development and improving infrastructure in rural regions. 
+[Emphasis on the development of rural areas which are mostly 
+Kazakhophone] 
+ A branch in southern Kazakhstan was recognized for the quality of its 
+remittance services [As southern Kazakhstan is predominantly 
+Kazakhophone, having Kazakhophone branch workers was crucial] 
+Collaborated with other banks on developing the Kazakh language in the 
+financial sector [Importance of developing banking terminologies in 
+Kazakh for external operations] 
+2005 
+Kazakh TV programs frequently showed foreigners speaking Kazakh 
+fluently. The field researcher appeared on television news on a few 
+occasions and talked about her experiences in Kazakhstan as a Kazakh-
+speaking foreigner [Societal interest in the Kazakh language] 
+Opened an office in one of the major cities in Russia [Connection to 
+Russia: Importance of maintaining Russian not only as an internal lingua 
+franca but also for external business operations] 
+2006 
+Announcement of ‘the principles of expanding the use of the state 
+language’ [Government’s efforts to increase the use of Kazakh in public 
+and private spheres] 
+Experienced a significant increase in total assets, mortgage lending, and the 
+number of customer deposit accounts [Ongoing importance of Russian 
+and Kazakh for domestic operations] 
+2007 
+Year of the Kazakh language 
+The government also provided resources to develop Russian and other 
+languages spoken within the territory of Kazakhstan to reassure non-
+Kazakh speakers to feel safe to learn their own languages and to avoid 
+conflicts 
+Increased the number of branches and ATM service points throughout 
+Kazakhstan [Language workers’ role expanded from translating 
+documents to translating and checking grammar on websites, ATMs, etc.] 
+Opened Internet banking [Language workers supported the provision of 
+multilingual information on the website] 
+2008 
+President emphasized the importance of maintaining peace among different 
+linguistic and ethnic groups in Kazakhstan [Reflected increasing tensions 
+between language groups] 
+Increased funds for Kazakh language education [Contributed to a growth in 
+the number of Kazakh speakers, especially among the youth] 
+Moved the payment system to a new code page using the Kazakh characters 
+[Expanding and updating services in Kazakh] 
+Updated online services to meet the standard on the use of the Kazakh 
+language in Kazakhstan information systems [Expanding and updating 
+services in Kazakh] 
+2009 
+Russophone journalists expressed dissatisfaction as Prime Minister held a 
+meeting exclusively in Kazakh [Increasing sensitivity surrounding the use 
+of Kazakh and Russian] 
+Took up loans from two international financial institutions to support 
+financing programs for SMEs [Importance of Kazakh for supporting rural 
+SMEs as well as English for maintaining international connections] 
+
+
+A politician issued a public call for shop owners to greet customers in 
+Kazakh and use both Kazakh and Russian in advertisements. [Emphasis 
+on the increased use of Kazakh in the business sector] 
+94 percent of the population claimed to be fluent in Russian, while 64 
+percent believed that they had a command of Kazakh (2009 Census) 
+[Russian was still a dominant language in Kazakhstan] 
+Received a government funding to finance microfinance organizations 
+[Operating in both Russian and Kazakh] 
+Opened an office in a post-Soviet country in Central Asia [Ongoing 
+importance of Russian for external operations] 
+Started to offer telephone banking services in Kazakh, Russian, and English 
+[Emphasis on trilingual services for local clients] 
+2010 
+Kazakhstan was the first former Soviet state to chair the Organisation of 
+Security and Co-operation in Europe (OSCE) security and rights group, of 
+which several former Soviet states are members [Importance of English 
+and Russian for international relations] 
+The bank’s annual report emphasized that all information on products and 
+services were offered to clients in both Kazakh and Russian [Showing 
+commitment to provide multilingual services for external stakeholders] 
+2011 
+While the share of Internet users was about 4 percent of the population in 
+2007, the share exceeded 50 percent in 2011: Various discussions on 
+languages began to take place on Internet forums [Business organizations 
+became more sensitive to public opinion regarding their services, including 
+the provision of services in different languages] 
+Received an international loan for financing SMEs [Required Kazakh and 
+Russian to work with SMEs] 
+The work of the translation department was emphasized in the annual report 
+to highlight that the bank provides translations of written documents in 
+multiple languages [Ongoing importance of multilingual operations] 
+2012 
+Announcement of ‘Strategy Kazakhstan-2050’ which aimed to achieve 
+economic and social development and to support private business, 
+including SMEs [Importance of Kazakh and Russian for working with 
+SMEs] 
+Carried out complete translation of information on all remote banking 
+software into Kazakh [Expansion of Kazakh in external operations] 
+Office in Russia signed a partnership agreement with an international 
+financial institution [Ongoing importance of Russian and English] 
+2013 
+Free online Kazakh classes were launched by the government [Expansion 
+of Kazakh online; Government’s efforts to support Kazakh language 
+education] 
+Mention of the translation department in the annual report, highlighting the 
+translation of written documents into multiple languages (e.g., Kazakh, 
+English) [Emphasis on multilingual operations for external stakeholders] 
+2014 
+Introduction of Kazakh on Google Translate [Expansion of Kazakh online, 
+reflecting the growing number of Kazakh speakers] 
+Russian, Kazakhstan, and Belarus created the Eurasian Economic Union to 
+establish a shared market [Strong economic ties with former Soviet 
+republics (Russian-speaking countries), reflecting the ongoing 
+importance of the Russian language in Kazakhstan] 
+Signed an agreement with a government funding agency for financing 
+SMEs in the processing industry [Ongoing focus on SMEs in rural 
+Kazakhstan: Kazakh continued to be important in domestic operations] 
+Signed a credit agreement with an international financial institution for 10 
+billion tenge for SMEs [Ongoing focus on SMEs in rural Kazakhstan: 
+Kazakh continued to be important in domestic operations] 
+2015 
+The Mayor of Astana instructed taxi drivers at the airport to speak three 
+languages (Kazakh, Russian, English). He also stated that it may be 
+necessary to consider the possibility of teaching English to bus conductors 
+who work on airport routes. [Growing emphasis on trilingualism] 
+Activists in Almaty demanded better translation in advertisements and 
+marketing due to the lack of sophistication in Russian-Kazakh translation. 
+[Problems of linguistically and culturally inaccurate translation] 
+Joined an international payment system [Connection to the global market, 
+which required operations in English] 
+All documents including contracts, agreements, communications, 
+advertising materials and visual aids were provided in both Russian and 
+Kazakh [Broader use of Kazakh (in addition to Russian) in business 
+operations] 
+
+
+EunJoo Koo (eunjoo.koo@uleth.ca) is an assistant professor in sustainable business at the 
+Dhillon School of Business, University of Lethbridge. Her research interests include languages 
+in corporate-community relations, diversity and inclusion in organizations, and social 
+entrepreneurship. EunJoo received her PhD in development studies from the University of 
+Cambridge. 
+ 
+Anna Kim (anna.kim@mcgill.ca) is an associate professor in management for sustainability and 
+Peter Brojde Faculty Scholar in Entrepreneurship at the Desautels Faculty of Management, 
+McGill University. Her research explores organizing for sustainability through the lens of time–
+space. Anna received her PhD in management studies from the University of Cambridge. 
+ 
+ 
+ 

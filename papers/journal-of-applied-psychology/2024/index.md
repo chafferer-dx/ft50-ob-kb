@@ -4,7 +4,7 @@ title: "Journal of Applied Psychology · 2024"
 
 # Journal of Applied Psychology · 2024
 
-共 128 篇
+共 100 篇
 
 - [Acknowledgment of Ad Hoc Reviewers](10.1037-apl0001257.md) — 
 - [Activation and valence in responses to organizational change: Development and validation of the change response circumplex scale.](10.1037-apl0001132.md) — Shaul Oreg, Noga Sverdlik, Jill Waymire Paine et al.
@@ -13,8 +13,6 @@ title: "Journal of Applied Psychology · 2024"
 - [Looking forward or backward: A temporal lens to disentangle adaptive and maladaptive reactions to daily goal-performance discrepancy.](10.1037-apl0001137.md) — Yifan Song, Min‐Hsuan Tu, Yanran Fang et al.
 - [Moving on: Exploring the implications of leader departure and incoming temporary leaders for collective turnover and unit performance.](10.1037-apl0001120.md) — Jonathan Hendricks, Julie Irene Hancock, Miguel Caldas et al.
 - [Politics speak louder than skills: Political similarity effects in hireability judgments in multiparty contexts and the role of political interest.](10.1037-apl0001124.md) — Franz W. Mönke, Filip Lievens, Ursula Heß et al.
-- [Supplemental Material for Leaders Laughing in the Line of Fire: An Emotional Aperture Perspective on Leader Laughter in Response to Critical Questions](10.1037-apl0001178.supp.md) — David Cheng, Lu Wang, Rajiv K. Amarnani et al.
-- [Supplemental Material for Psychometric Properties of Automated Video Interview Competency Assessments](10.1037-apl0001173.supp.md) — Josh Liff, Nathan Mondragon, Cari Gardner et al.
 - [Unpacking on-task effort in performance-based learning: Information–knowledge gaps guide effort allocation decisions.](10.1037-apl0001140.md) — Jay H. Hardy, Eric Anthony Day, Maddison N. North et al.
 - [Who speaks up when harassment is in the air? A within-person investigation of ambient harassment and voice behavior at work.](10.1037-apl0001131.md) — Allison S. Gabriel, Nitya Chawla, Christopher C. Rosen et al.
 - [A breath of toxic air: The relationship between appraised air pollution, abusive supervision, and laissez-faire leadership through the dual-mediating pathways of negative affect and somatic complaints.](10.1037-apl0001113.md) — Ussama Ahmad Khan, Charmi Patel, Christopher M. Barnes
@@ -23,8 +21,6 @@ title: "Journal of Applied Psychology · 2024"
 - [A study of new labor market entrants’ job satisfaction trajectories during a series of consecutive job changes.](10.1037-apl0001121.md) — Ying Zhou, Min Zou, Chia‐Huei Wu et al.
 - [How are newcomer proactive behaviors received by leaders and peers? A relational perspective.](10.1037-apl0001123.md) — Jingfeng Yin, Robert C. Liden, Sandy J. Wayne et al.
 - [Reaping what you sow: A multilevel investigation of allocation from a pool of workers to teams.](10.1037-apl0001134.md) — Mark A. Maltarich
-- [Supplemental Material for Identity Work Support Perceptions (IWSP): Development of a Construct and Measure](10.1037-apl0001177.supp.md) — Esther L. Jean, Nicolina Taylor, Wayne S. Crawford et al.
-- [Supplemental Material for Toxic Work Climates: An Integrative Review and Development of a New Construct and Theoretical Framework](10.1037-apl0001188.supp.md) — Manuela Priesemuth, Marshall Schminke
 - [The ebb and flow of job engagement: Engagement variability and emotional stability as interactive predictors of job performance.](10.1037-apl0001129.md) — Basima A. Tewfik, Daniel Kim, Shefali V. Patil
 - [Virtual work conditions impact negative work behaviors via ambiguity, anonymity, and (un)accountability: An integrative review.](10.1037-apl0001126.md) — David Joseph Keating, Kristin L. Cullen, Jeremy David Meuser
 - [Beating the rival but losing the game: How the source of alternative offers alters behavior and outcomes in negotiation.](10.1037-apl0001154.md) — Sanghoon Hoonie Kang, Julia D. Hur, Gavin J. Kilduff
@@ -42,7 +38,6 @@ title: "Journal of Applied Psychology · 2024"
 - [Do intelligent leaders differentiate exchange relationships intelligently? A functional leadership approach to leader-member exchange differentiation.](10.1037-apl0001164.md) — Fadel Khalil Matta, Emma Laier Frank, Crystal I Chien Farh et al.
 - [Give them a fishing rod, if it is not urgent: The impact of help type on support for helpers’ leadership.](10.1037-apl0001155.md) — Lily Chernyak‐Hai, Daniel Arturo Heller, Ilanit SimanTov‐Nachlieli et al.
 - [Nonlinear effect of employee ownership on organizational financial misdeeds: The moderating role of organizational size.](10.1037-apl0001148.md) — Kyoung Yong Kim, Pankaj C. Patel
-- [Supplemental Material for Personality and Leadership: Meta-Analytic Review of Cross-Cultural Moderation, Behavioral Mediation, and Honesty-Humility](10.1037-apl0001182.supp.md) — Anoop A. Javalagi, Daniel A. Newman, Mengtong Li
 - [The chemistry between us: Illuminating complementarity patterns in interpersonal role-play assessment via moment-to-moment analyses.](10.1037-apl0001160.md) — Christoph Nils Herde, Filip Lievens
 - [A contemporary look at the relationship between general cognitive ability and job performance.](10.1037-apl0001159.md) — Paul R. Sackett, Saron Demeke, Isaac M Bazian et al.
 - [Doxing, political affiliation, and type of information: Effects on suspicion, perceived similarity, and hiring-related judgments.](10.1037-apl0001153.md) — Philip L. Roth, Philip Bobko, Guohou Shan et al.
@@ -51,9 +46,6 @@ title: "Journal of Applied Psychology · 2024"
 - [More than just a number: Different conceptualizations of multiple team membership and their relationships with emotional exhaustion and turnover.](10.1037-apl0001168.md) — Hendrik Johan Van De Brake, Gerben S. van der Vegt, Peter J. M. D. Essens
 - [Reciprocal relationships between narcissism and agentic versus communal work activities across the first 6 years of the career.](10.1037-apl0001157.md) — Fien Heyde, Bart Wille, Jasmine Vergauwe et al.
 - [Supervisor integrity empowers employees to advocate for diversity in problematic climates.](10.1037-apl0001127.md) — Timothy Kundro, Brett H. Neely, Cindy P. Muir
-- [Supplemental Material for How Perceived Lack of Benevolence Harms Trust of Artificial Intelligence Management](10.1037-apl0001200.supp.md) — Mingyu Li, T. Bradford Bitterly
-- [Supplemental Material for Insights From an Updated Personnel Selection Meta-Analytic Matrix: Revisiting General Mental Ability Tests’ Role in the Validity–Diversity Trade-Off](10.1037-apl0001203.supp.md) — Christopher M. Berry, Filip Lievens, Charlene Zhang et al.
-- [Supplemental Material for The Cognitive Cost of Going the Extra Mile: How Striving for Improvement Relates to Cognitive Performance](10.1037-apl0001199.supp.md) — Mouna El Mansouri, Karoline Strauss, Doris Fay et al.
 - [Taking a heavier toll? Racial differences in the effects of workplace mistreatment on depression.](10.1037-apl0001170.md) — Ji Woon Ryu, Erik N Gonzalez-Mule, Ernest H. O’Boyle
 - [What should I wear to work? An integrative review of the impact of clothing in the workplace.](10.1037-apl0001158.md) — Yingyi Chang, José M. Cortina
 - [A dynamic systems theory of intrateam conflict contagion.](10.1037-apl0001172.md) — Ajay V. Somaraju, Daniel Jacob Griffin, Jeffrey S. Olenick et al.
@@ -63,15 +55,10 @@ title: "Journal of Applied Psychology · 2024"
 - [Hidden consequences of political discourse at work: How and why ambient political conversations impact employee outcomes.](10.1037-apl0001171.md) — Christopher C. Rosen, Joel Koopman, Allison S. Gabriel et al.
 - [Psychometric properties of automated video interview competency assessments.](10.1037-apl0001173.md) — Joshua Liff, Nathan J. Mondragon, Cari L. Gardner et al.
 - [Self-inconsistency or self-expansion from wearing multiple hats? The daily effects of enacting multiple professional identities on work meaningfulness.](10.1037-apl0001176.md) — Hudson Sessions, Sophie Pychlau
-- [Supplemental Material for Rumor Has It: CEO Gender and Response to Organizational Denials](10.1037-apl0001206.supp.md) — Nicole Votolato Montgomery, Amanda P. Cowen
 - [Winter is coming: An investigation of vigilant leadership, antecedents, and outcomes.](10.1037-apl0001175.md) — Zhonghua Gao, Yonghong Liu, Chen Zhao et al.
 - [Am I next? Men and women’s divergent justice perceptions following vicarious mistreatment.](10.1037-apl0001109.md) — Emily David, Sabrina DeeAnn Volpone, Derek R. Avery et al.
 - [Asking for less (but receiving more): Women avoid impasses and outperform men when negotiators have weak alternatives.](10.1037-apl0001138.md) — Anyi Ma, Rebecca Ponce de Leon, Ashleigh Shelby Rosette
 - [Leaders and the punishment of misconduct: Examining the roles of leader moral identity and cognitive load.](10.1037-apl0001108.md) — Jack Ting‐Ju Chiang, Haiyang Liu, Ryan Fehr et al.
-- [Supplemental Material for A Longitudinal Meta-Analysis of Range Restriction Estimates and General Mental Ability Validity Coefficients: Better Addressing Overcorrection Amid Decline Effects](10.1037-apl0001214.supp.md) — Piers Steel, Hadi Fariborzi
-- [Supplemental Material for Disentangling the Relational Approach to Organizational Justice: Meta-Analytic and Field Tests of Distinct Roles of Social Exchange and Social Identity](10.1037-apl0001193.supp.md) — Zhenyu Liao, Nan Wang, Jinlong Zhu et al.
-- [Supplemental Material for Employee Benefit Availability, Use, and Subjective Evaluation: A Meta-Analysis of Relationships With Perceived Organizational Support, Affective Organizational Commitment, Withdrawal, Job Satisfaction, and Well-Being](10.1037-apl0001202.supp.md) — Yeong-Hyun Hong, Michael T. Ford, Jaehee Jong
-- [Supplemental Material for Rudeness and Team Performance: Adverse Effects via Member Social Value Orientation and Coordinative Team Processes](10.1037-apl0001213.supp.md) — Jake Gale, Amir Erez, Peter Bamberger et al.
 - [The PCMT model of organizational support: Scale development and theoretical application.](10.1037-apl0001110.md) — James Garrett Matusik, Emily C. Poulton, D. Lance Ferris et al.
 - [The contingent nature of the political skill-employee performance relationship.](10.1037-apl0001107.md) — Rachel Elizabeth Frieder, B. Parker Ellen, Ilias Kapoutsis
 - [The effectiveness of work–nonwork interventions: A theoretical synthesis and meta-analysis.](10.1037-apl0001105.md) — Nicola von Allmen, Andreas Hirschi, Anne Burmeister et al.
@@ -88,11 +75,6 @@ title: "Journal of Applied Psychology · 2024"
 - [Leaders laughing in the line of fire: An emotional aperture perspective on leader laughter in response to critical questions.](10.1037-apl0001178.md) — David Chee-mun Cheng, Lu Wang, Rajiv K. Amarnani et al.
 - [Modeling gender differences in the job promotion process: Replication and extension of Martell et al. (1996).](10.1037-apl0001179.md) — David R. Meldgin, Gregory Mitchell, Frederick Louis Oswald
 - [My manager endorsed my coworkers’ voice: Understanding observers’ positive and negative reactions to managerial endorsement of coworker voice.](10.1037-apl0001180.md) — Emily C. Poulton, Szu‐Han Lin, Shereen Fatimah et al.
-- [Supplemental Material for A Tale of Two Narratives: The Role of Event Disruption in Employee Affective and Behavioral Reactions to Authoritarian Leadership](10.1037-apl0001209.supp.md) — Zheng Zhu, Xingwen Chen, Russell E. Johnson et al.
-- [Supplemental Material for Beyond the Prototype: Unpacking the Intersectional Identity and Image Work of Female Minority Founders in a Startup Context](10.1037-apl0001234.supp.md) — Pisitta Vongswasdi, Julia de Groote, Janine Heinrich et al.
-- [Supplemental Material for Comparing the Efficacy of Faking Warning Types in Preemployment Personality Tests: A Meta-Analysis](10.1037-apl0001224.supp.md) — Benjamin Moon, Kabir N. Daljeet, Thomas A. O’Neill et al.
-- [Supplemental Material for Perceived Organizational Change Strengthens Organizational Commitment and Organizational Citizenship Behavior via Increased Organizational Nostalgia](10.1037-apl0001221.supp.md) — Marius van Dijke, Yiran Guo, Tim Wildschut et al.
-- [Supplemental Material for Too Much of a Good Thing? A Multilevel Examination of Listening to Music at Work](10.1037-apl0001222.supp.md) — Brent A. Scott, Nikhil Awasty, Shuqi Li et al.
 - [The other side of the coin: An integrative review connecting pay and health.](10.1037-apl0001151.md) — Gordon Matthew Sayre, Samantha A. Conroy
 - [A regulatory focus theory perspective on the dynamics between action and power.](10.1037-apl0001198.md) — Shereen Fatimah, Hun Whee Lee, D. Lance Ferris et al.
 - [Does voice endorsement by supervisors enhance or constrain voicer’s personal initiative? Countervailing effects via feeling pride and feeling envied.](10.1037-apl0001191.md) — Mingyun Huai, Xueqi Wen, Zihan Liu et al.
@@ -100,9 +82,6 @@ title: "Journal of Applied Psychology · 2024"
 - [Personality and leadership: Meta-analytic review of cross-cultural moderation, behavioral mediation, and honesty-humility.](10.1037-apl0001182.md) — Anoop A. Javalagi, Daniel A. Newman, Mengtong Li
 - [Stereotype lift and stereotype threat effects on subgroup mean differences for cognitive tests: A meta-analysis of adult samples.](10.1037-apl0001185.md) — Reed Priest, Annie Griebie, You Zhou et al.
 - [Subordinate-to-supervisor relational identification: A meta-analytic review.](10.1037-apl0001169.md) — Yufei Zhong, David M. Sluss, Katie Badura
-- [Supplemental Material for Are Automated Video Interviews Smart Enough? Behavioral Modes, Reliability, Validity, and Bias of Machine Learning Cognitive Ability Assessments](10.1037-apl0001236.supp.md) — Louis Hickman, Louis Tay, Sang Eun Woo
-- [Supplemental Material for Conscientiousness Assessments for People With Attention-Deficit/Hyperactivity Disorder: Measurement Properties and Potential Issues](10.1037-apl0001235.supp.md) — Elisabeth R. Silver, Mikki Hebl, Frederick L. Oswald
-- [Supplemental Material for Silence on Injustices Speaks Volumes: When and How Silence Impacts Perceptions of Managers](10.1037-apl0001240.supp.md) — Hannah J. Birnbaum, Kaylene J. McClanahan, Miguel Unzueta
 - [The benefits of reflecting on gratitude received at home for leaders at work: Insights from three field experiments.](10.1037-apl0001194.md) — Jia Jasmine Hu, Daniel Kim, Klodiana Lanaj
 - [Toxic work climates: An integrative review and development of a new construct and theoretical framework.](10.1037-apl0001188.md) — Manuela Priesemuth, Marshall J. Schminke
 - [All is well that replicates well: The replicability of reported moderation and interaction effects in leading organizational sciences journals.](10.1037-apl0001197.md) — Marcus Credé, Lukas Karel Sotola
@@ -110,8 +89,6 @@ title: "Journal of Applied Psychology · 2024"
 - [Insights from an updated personnel selection meta-analytic matrix: Revisiting general mental ability tests’ role in the validity–diversity trade-off.](10.1037-apl0001203.md) — Christopher M. Berry, Filip Lievens, Charlene Zhang et al.
 - [Multiple salary comparisons, distributive justice, and employee withdrawal.](10.1037-apl0001184.md) — Xiaomin Xu, Russell Cropanzano, Ishbel McWha‐Hermann et al.
 - [Newcomers building social capital by proactive networking: A signaling perspective.](10.1037-apl0001187.md) — Artemis Boulamatsi, Songqi Liu, Le Zhou et al.
-- [Supplemental Material for Automated Speech Recognition Bias in Personnel Selection: The Case of Automatically Scored Job Interviews](10.1037-apl0001247.supp.md) — Louis Hickman, Markus Langer, Rachel M. Saef et al.
-- [Supplemental Material for Jekyll and Hyde Leadership: Examining the Direct and Vicarious Experiences of Abusive and Ethical Leadership Through a Justice Variability Lens](10.1037-apl0001251.supp.md) — Haoying (Howie) Xu, Sean T. Hannah, Zhen Wang et al.
 - [Supportive, resistant, or both? A person-centric view on employee responses to diversity initiatives.](10.1037-apl0001190.md) — Rouven Kanitz, Max Reinwald, Katerina Gonzalez et al.
 - [The cognitive cost of going the extra mile: How striving for improvement relates to cognitive performance.](10.1037-apl0001199.md) — Mouna El Mansouri, Karoline Strauss, Doris Fay et al.
 - [Unnoticed problems and overlooked opportunities: How and when employees fail to speak up under ambiguous threats.](10.1037-apl0001210.md) — Hyunsun Park, Subrahmaniam Tangirala, Srinivas Ekkirala et al.
@@ -122,17 +99,12 @@ title: "Journal of Applied Psychology · 2024"
 - [How perceived lack of benevolence harms trust of artificial intelligence management.](10.1037-apl0001200.md) — Mingyu Li, Thomas Bradford Bitterly
 - [Personal narratives build trust across ideological divides.](10.1037-apl0001201.md) — David Hagmann, Julia Alexandra Minson, Catherine H. Tinsley
 - [Rumor has it: CEO gender and response to organizational denials.](10.1037-apl0001206.md) — Nicole Votolato Montgomery, Amanda P. Cowen
-- [Supplemental Material for Self-Promotion in Entrepreneurship: A Driver for Proactive Adaptation](10.1037-apl0001250.supp.md) — Jean-François Harvey
 - [A longitudinal meta-analysis of range restriction estimates and general mental ability validity coefficients: Better addressing overcorrection amid decline effects.](10.1037-apl0001214.md) — Piers Steel, Hadi Fariborzi
 - [Employee benefit availability, use, and subjective evaluation: A meta-analysis of relationships with perceived organizational support, affective organizational commitment, withdrawal, job satisfaction, and well-being.](10.1037-apl0001202.md) — Yeong-hyun Hong, Michael T. Ford, Jaehee Jong
 - [High-performance work system and organizational resilience process: The case of firms during a global crisis.](10.1037-apl0001208.md) — Mijeong Kim, Inseong Jeong, Johngseok Bae et al.
 - [Looking inside the black box of gender differences in creativity: A dual-process model and meta-analysis.](10.1037-apl0001205.md) — Joohyung Kim, Manuel J. Vaulont, Zhen Zhang et al.
 - [Making the grade? A meta-analysis of academic performance as a predictor of work performance and turnover.](10.1037-apl0001212.md) — Chad H. Van Iddekinge, John D. Arnold, Sara Joy Krivacek et al.
 - [Rudeness and team performance: Adverse effects via member social value orientation and coordinative team processes.](10.1037-apl0001213.md) — Jake Gale, Amir Erez, Peter A Bamberger et al.
-- [Supplemental Material for Precommitment Can Allow Decision Makers to Maintain Trust When De-escalating Commitment](10.1037-apl0001243.supp.md) — Ariella S. Kristal, Charles A. Dorison
-- [Supplemental Material for Shared Leadership and Team Creativity: Examining Effects of Shared Leadership Level and Concentration and the Countervailing Mechanisms](10.1037-apl0001258.supp.md) — Junfeng Wu, Zhen Zhang, Lynda Jiwen Song et al.
-- [Supplemental Material for The Enemy Within One’s Own Ranks: Meta-Analysis on the Effects of Psychopathy on Workplace-Related Behavior](10.1037-apl0001248.supp.md) — Lenke Roth, Ute-Christine Klehe
-- [Supplemental Material for Trickle-Up Effects of Children’s Financial Anxiety on Parent Retirement Intentions](10.1037-apl0001256.supp.md) — Alexander Eng, Liuxin Yan, Kai Chi Yam
 - [Work–family conflict and strain: Revisiting theory, direction of causality, and longitudinal dynamism.](10.1037-apl0001204.md) — Anna Zofia Brzykcy, Mikko Rönkkö, Stephan Alexander Boehm et al.
 
 [← 返回 Journal of Applied Psychology](..)

@@ -4,7 +4,7 @@ title: "Journal of Applied Psychology · 2025"
 
 # Journal of Applied Psychology · 2025
 
-共 105 篇
+共 89 篇
 
 - [Acknowledgment](10.1037-apl0001329.md) — 
 - [Comparing the efficacy of faking warning types in preemployment personality tests: A meta-analysis.](10.1037-apl0001224.md) — Benjamin Moon, Kabir N. Daljeet, Tom O’Neill et al.
@@ -28,7 +28,6 @@ title: "Journal of Applied Psychology · 2025"
 - [Not every part of a tree is a tree: A reply to Matta and Frank (2025).](10.1037-apl0001270.md) — Yongheng Angus Yao, Zhenzhong Ma
 - [Seeing value in novelty: Manager and employee social networks as keys in managers’ idea evaluation and implementation decisions.](10.1037-apl0001227.md) — Vijaya Venkataramani, Shuye Lu, Kathryn M. Bartol et al.
 - [Silence on injustices speaks volumes: When and how silence impacts perceptions of managers.](10.1037-apl0001240.md) — Hannah J. Birnbaum, Kaylene J. McClanahan, Miguel M. Unzueta
-- [Supplemental Material for Breaking Ceilings: Debate Training Promotes Leadership Emergence by Increasing Assertiveness](10.1037-apl0001273.supp.md) — Jackson G. Lu, Michelle X. Zhao, Hui Liao et al.
 - [Understanding the impact of witnessed workplace mistreatment: A meta-analysis of observer deontic reactions and employee outcomes.](10.1037-apl0001239.md) — Zhanna Lyubykh, Rui Zhong, The Ton Vuong et al.
 - [What happens after anti-Asian racism at work? A moral exclusion perspective on coworker confrontation and mechanisms.](10.1037-apl0001242.md) — Anjier Chen, Liuxin Yan, Min Young Yoon
 - [A stimulus-based model of the team adaptation process: An integrated conceptual review.](10.1037-apl0001237.md) — Matthew J. Pearsall, Jessica Siegel Christian, Natalie Croitoru
@@ -43,9 +42,6 @@ title: "Journal of Applied Psychology · 2025"
 - [Emboldened in the rap “game”: How severely stigmatized video models navigate disrespect and vulnerability to workplace mistreatment.](10.1037-apl0001231.md) — Payal Nangia Sharma, Kristie May Rogers, Blake E. Ashforth
 - [Equity, openness, rigor, impact, and investing in people: The Journal of Applied Psychology’s values in action.](10.1037-apl0001288.md) — Lillian Turner de Tormes Eby
 - [Euphemism as a powerful framing device that influences moral judgments and punitive responses after wrongdoing.](10.1037-apl0001233.md) — Matthew L. Stanley, Christopher P. Neck
-- [Supplemental Material for Addressing the Diversity-Validity Dilemma in Personnel Selection: Unraveling the Impact of Multipenalty Optimized Regression in Varied Testing Scenarios](10.1037-apl0001282.supp.md) — Andrew B. Speer, Louis Hickman, Q. Chelsea Song et al.
-- [Supplemental Material for Do Not Put All of Your Eggs in One Basket: Multiverse Analysis in Applied Psychology](10.1037-apl0001291.supp.md) — Jens Mazei, Cort W. Rudolph, Hannes Zacher et al.
-- [Supplemental Material for The Mitigation–Signaling Model: An Integrative Conceptual Review of Allyship Behaviors’ Consequences for Marginalized Individuals](10.1037-apl0001286.supp.md) — Alyssa Tedder-King, Melanie K. Prengler, Elad N. Sherf
 - [Too much of a good thing? A multilevel examination of listening to music at work.](10.1037-apl0001222.md) — Brent A. Scott, Nikhil Awasty, Shuqi Li et al.
 - [Toward whole-person fit assessment: Integrating interests, values, skills, knowledge, and personality using the Occupational Information Network (O*NET).](10.1037-apl0001232.md) — Zihan Liu, Kevin A. Hoff, Chu Chu et al.
 - [Automated speech recognition bias in personnel selection: The case of automatically scored job interviews.](10.1037-apl0001247.md) — Louis Hickman, Markus Langer, Rachel M. Saef et al.
@@ -55,17 +51,12 @@ title: "Journal of Applied Psychology · 2025"
 - [Liberal versus conservative distrust: A construal-level approach to dissimilarity in the workplace.](10.1037-apl0001252.md) — Brittany C. Solomon
 - [Prospects for reducing group mean differences on cognitive tests via item selection strategies.](10.1037-apl0001253.md) — Isaac M Bazian, Samuel David Lee, Paul R. Sackett et al.
 - [Self-promotion in entrepreneurship: A driver for proactive adaptation.](10.1037-apl0001250.md) — Jean‐François Harvey
-- [Supplemental Material for How and When Does Trust in Coworkers Make Newcomers More Innovative? The Dual Roles of Psychological Safety and Interpersonal Conflict](10.1037-apl0001297.supp.md) — Francesco Montani, Lucas Dufour, Meena Andiappan
-- [Supplemental Material for How and for Whom Using Generative AI Affects Creativity: A Field Experiment](10.1037-apl0001296.supp.md) — Shuhua Sun, Zhuyi Angelina Li, Maw-Der Foo et al.
-- [Supplemental Material for Seeing the Good in the Bad: A Self-Affirmation Model of Organizational Dehumanization](10.1037-apl0001298.supp.md) — Constantin Lagios, Simon Lloyd D. Restubog, Pauline Schilpzand et al.
-- [Supplemental Material for To Give a Fish or to Teach How to Fish: Examining Leaders’ Autonomy and Dependency Helping Behaviors](10.1037-apl0001299.supp.md) — Jessica J. W. Paek, Hemant Kakkar
 - [Trickle-up effects of children’s financial anxiety on parent retirement intentions.](10.1037-apl0001256.md) — Alexander Eng, Liuxin Yan, Kai Chi Yam
 - [A power dependence model of the impact of leader impostorism on supervisor support and undermining: The moderating role of power distance.](10.1037-apl0001265.md) — Xueqi Wen, Zihan Liu, Feng Qiu et al.
 - [Dynamic and reciprocal relations between job insecurity and physical and mental health.](10.1037-apl0001259.md) — Cort W. Rudolph, Mindy Krischer Shoss, Hannes Zacher
 - [Group differences in biographical inventories: A meta-analysis on the adverse impact potential of biodata.](10.1037-apl0001260.md) — Andrew P. Tenbrink, Andrew B. Speer, Lauren J. Wegmeyer et al.
 - [I need a vacation: A meta-analysis of vacation and employee well-being.](10.1037-apl0001262.md) — Ryan S. Grant, Beth E Buchanan, Kristen Michelle Shockley
 - [Shared leadership and team creativity: Examining effects of shared leadership level and concentration and the countervailing mechanisms.](10.1037-apl0001258.md) — Junfeng Wu, Zhen Zhang, Lynda Jiwen Song et al.
-- [Supplemental Material for How Does Training Contribute to Workplace Safety? A Meta-Analysis Examining the Effects of Safety Training](10.1037-apl0001309.supp.md) — Tiffany Bisbey, Rylee M. Linhardt, Amanda Woods Herron et al.
 - [The enemy within one’s own ranks: Meta-analysis on the effects of psychopathy on workplace-related behavior.](10.1037-apl0001248.md) — Lenke Roth, Ute‐Christine Klehe
 - [Whither bias goes, I will go: An integrative, systematic review of algorithmic bias mitigation.](10.1037-apl0001255.md) — Louis Hickman, Christopher Huynh, Jessica Gass et al.
 - [A comparison of the response-pattern-based faking detection methods.](10.1037-apl0001261.md) — Weiwen Nie, Ivan Hernandez, Louis Tay et al.
@@ -73,7 +64,6 @@ title: "Journal of Applied Psychology · 2025"
 - [Contexts, people, and work designs: Developing and testing a multilevel theory for understanding variability in work design consequences.](10.1037-apl0001267.md) — Erich C. Dierdorff, James Kemp Ellington, Frederick P. Morgeson
 - [From moral exemplar to underperformer? The double-edged sword of ethical leadership for leader in-role and extra-role performance.](10.1037-apl0001264.md) — Grace Ching Chi Ho, David T. Welsh, John T. Bush
 - [Perceived general obligation: A meta-analysis.](10.1037-apl0001269.md) — Thomas W. H. Ng
-- [Supplemental Material for The Paradox of Team Conflict Revisited: An Updated Meta-Analysis of the Team Conflict–Team Performance Relationships](10.1037-apl0001315.supp.md) — Zhenyu Yuan, Jingfeng Yin, Jiaqing Sun
 - [The gendered nature of leader behaviors: Navigating stereotype threat from conservation of resources and gender role perspectives.](10.1037-apl0001263.md) — Szu‐Han Lin, Justin Peyton Woodall, Marie S. Mitchell et al.
 - [A spectrum of bystander actions: Latent profile analysis of sexual harassment intervention behavior at work.](10.1037-apl0001280.md) — Yijue Liang, YoungAh Park
 - [After shocks: The effects of internal sourcing on voluntary turnover.](10.1037-apl0001274.md) — Jay H. Hardy, Chase E. Thiel, Carter Gibson et al.
@@ -88,14 +78,12 @@ title: "Journal of Applied Psychology · 2025"
 - [Interracial frontline encounters: How White customers’ stereotype threat affects Black frontline employees’ immediate job outcomes.](10.1037-apl0001272.md) — Sven Mikolon, Katharina Dinhof, Janet Kleber et al.
 - [On the efficacy of psychological separation to address common method variance: Experimental evidence and a guiding research design framework.](10.1037-apl0001283.md) — Alex L. Rubenstein, Lauren Simon, John D. Kammeyer‐Mueller et al.
 - [Precommitment can allow decision makers to maintain trust when de-escalating commitment.](10.1037-apl0001243.md) — Ariella S. Kristal, Charles Adam Dorison
-- [Supplemental Material for Reducing Adverse Impact by Hiring on Vocational Interests: A Pareto-Optimal Approach](10.1037-apl0001317.supp.md) — Serena Wee, Daniel A. Newman, Q. Chelsea Song et al.
 - [The relative effects of design thinking versus after-action review on team performance: An experiential/episodic team learning perspective.](10.1037-apl0001277.md) — Jingqiu Chen, Dana R. Vashdi, Qingyue Fan et al.
 - [When voice takes destructive rather than constructive forms in manager–employee dyads: A power-dependence perspective.](10.1037-apl0001287.md) — Jing Wu, Subrahmaniam Tangirala, Pengcheng Zhang
 - [Buffered by reflected glory? The effects of star connections on career outcomes.](10.1037-apl0001293.md) — Lei Liu, Martin J. Kilduff, Sun Young Lee et al.
 - [Correction to “The mitigation–signaling model: An integrative conceptual review of allyship behaviors’ consequences for marginalized individuals” by Tedder-King et al. (2025).](10.1037-apl0001313.md) — 
 - [Do not put all of your eggs in one basket: Multiverse analysis in applied psychology.](10.1037-apl0001291.md) — Jens Mazei, Cort W. Rudolph, Hannes Zacher et al.
 - [Managing online employer reviews: An impression management perspective for talent recruitment.](10.1037-apl0001285.md) — Kang Yang Trevor Yu, Kim Huat Goh, Clara Wen Lin Soo et al.
-- [Supplemental Material for Stability Matters: A Dynamic Process View on Self-Efficacy in Training Transfer](10.1037-apl0001330.supp.md) — K. Jakob Weers, Michael M. Gielnik
 - [The curvilinear effect of newcomer ingratiation on leader–member exchange: A dual-pathway model of supervisor attributions.](10.1037-apl0001292.md) — Siting Wang, Robert C. Liden, Haiyang Liu et al.
 - [The mitigation–signaling model: An integrative conceptual review of allyship behaviors’ consequences for marginalized individuals.](10.1037-apl0001286.md) — Alyssa Tedder-King, Melanie K. Prengler, Elad Netanel Sherf
 - [A neuropsychological examination of the nature of perceived person–environment fit.](10.1037-apl0001294.md) — Aichia Chuang, Yuping Chen, Tsung-Ren Huang et al.
@@ -105,10 +93,6 @@ title: "Journal of Applied Psychology · 2025"
 - [How and for whom using generative AI affects creativity: A field experiment.](10.1037-apl0001296.md) — Shuhua Sun, Zhuyi Angelina Li, Maw‐Der Foo et al.
 - [How and when does trust in coworkers make newcomers more innovative? The dual roles of psychological safety and interpersonal conflict.](10.1037-apl0001297.md) — Francesco Montani, Lucas Dufour, Meena Andiappan
 - [Seeing the good in the bad: A self-affirmation model of organizational dehumanization.](10.1037-apl0001298.md) — Constantin Lagios, Simon Lloyd D. Restubog, Pauline Schilpzand et al.
-- [Supplemental Material for Dancing With Inactive Helpers: Effects of Team Members’ Prosocial Motivation Profiles on Team Processes and Performance](10.1037-apl0001341.supp.md) — An-Chih Wang, Tae-Yeol Kim, Yanyu Chen et al.
-- [Supplemental Material for Economic Trajectories of Women: The Relationship Between Abortion and Women’s Salary Growth](10.1037-apl0001348.supp.md) — Nicola Lawrence-Thomas, Eden King, Jeremy Dawson et al.
-- [Supplemental Material for Hair and Its Ramifications (HAIR): A Model Describing How Hair Bias Shapes Black Women’s Work Experiences When Wearing Natural Hair](10.1037-apl0001321.supp.md) — Lonwabo Makapela, María del Carmen Triana, Aneika L. Simmons et al.
-- [Supplemental Material for When Are Item Nuances Useful for Prediction in Organizations? Comparing the Validity of Item-Level, Scale-Level, and Ensemble Machine Learning Models](10.1037-apl0001339.supp.md) — Chen Tang, Louis Hickman, Q. Chelsea Song et al.
 - [To give a fish or to teach how to fish: Examining leaders’ autonomy and dependency helping behaviors.](10.1037-apl0001299.md) — Jessica Jee Won Paek, Hemant Kakkar
 - [When are item nuances useful for prediction in organizations? Comparing the validity of item-level, scale-level, and ensemble machine learning models.](10.1037-apl0001339.md) — Chen Tang, Louis Hickman, Q. Chelsea Song et al.
 

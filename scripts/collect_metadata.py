@@ -271,7 +271,9 @@ def finalize(doi, cr, oa, canonical_name):
 
 
 def keep_record(rec):
-    """过滤：只保留研究论文与综述，剔除编者按/勘误/撤稿等。"""
+    """过滤：只保留研究论文与综述，剔除编者按/勘误/撤稿/补充材料等。"""
+    if rec["doi"].lower().endswith(".supp"):
+        return False
     if rec["type_crossref"]:
         return rec["type_crossref"] in INCLUDE_TYPES_CR
     return rec["type_openalex"] in INCLUDE_TYPES_OA

@@ -245,9 +245,11 @@ def main():
         sys.exit(1)
     rows = [json.loads(l) for l in open(PAPERS_PATH, encoding="utf-8") if l.strip()]
 
-    # 清空旧生成结果
+    # 清空旧生成结果（md 与 html 都清，避免剔除论文留下死页面）
     if PAPERS_DIR.exists():
         for f in PAPERS_DIR.rglob("*.md"):
+            f.unlink()
+        for f in PAPERS_DIR.rglob("*.html"):
             f.unlink()
 
     # 1) 单篇论文
