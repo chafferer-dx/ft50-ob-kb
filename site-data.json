@@ -1,0 +1,304 @@
+{
+  "journals": [
+    {
+      "name": "Academy of Management Journal",
+      "slug": "academy-of-management-journal",
+      "count": 431,
+      "utd24": true
+    },
+    {
+      "name": "Academy of Management Review",
+      "slug": "academy-of-management-review",
+      "count": 371,
+      "utd24": true
+    },
+    {
+      "name": "Administrative Science Quarterly",
+      "slug": "administrative-science-quarterly",
+      "count": 326,
+      "utd24": true
+    },
+    {
+      "name": "Organization Science",
+      "slug": "organization-science",
+      "count": 674,
+      "utd24": true
+    },
+    {
+      "name": "Journal of Applied Psychology",
+      "slug": "journal-of-applied-psychology",
+      "count": 677,
+      "utd24": true
+    },
+    {
+      "name": "Organizational Behavior and Human Decision Processes",
+      "slug": "organizational-behavior-and-human-decision-processes",
+      "count": 316,
+      "utd24": false
+    },
+    {
+      "name": "Journal of Management",
+      "slug": "journal-of-management",
+      "count": 576,
+      "utd24": false
+    },
+    {
+      "name": "Personnel Psychology",
+      "slug": "personnel-psychology",
+      "count": 303,
+      "utd24": false
+    }
+  ],
+  "years": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026",
+    "2027"
+  ],
+  "topics": [
+    {
+      "name": "Social psychology",
+      "count": 1359
+    },
+    {
+      "name": "Public relations",
+      "count": 534
+    },
+    {
+      "name": "Knowledge management",
+      "count": 379
+    },
+    {
+      "name": "PsycINFO",
+      "count": 316
+    },
+    {
+      "name": "Perspective (graphical)",
+      "count": 257
+    },
+    {
+      "name": "Context (archaeology)",
+      "count": 230
+    },
+    {
+      "name": "Marketing",
+      "count": 218
+    },
+    {
+      "name": "Management",
+      "count": 214
+    },
+    {
+      "name": "Industrial organization",
+      "count": 204
+    },
+    {
+      "name": "Organizational behavior",
+      "count": 194
+    },
+    {
+      "name": "Perception",
+      "count": 194
+    },
+    {
+      "name": "Applied psychology",
+      "count": 174
+    },
+    {
+      "name": "Process (computing)",
+      "count": 148
+    },
+    {
+      "name": "Value (mathematics)",
+      "count": 146
+    },
+    {
+      "name": "Entrepreneurship",
+      "count": 143
+    },
+    {
+      "name": "Epistemology",
+      "count": 136
+    },
+    {
+      "name": "Cognitive psychology",
+      "count": 121
+    },
+    {
+      "name": "Diversity (politics)",
+      "count": 117
+    },
+    {
+      "name": "Affect (linguistics)",
+      "count": 115
+    },
+    {
+      "name": "Identity (music)",
+      "count": 115
+    },
+    {
+      "name": "Interpersonal communication",
+      "count": 107
+    },
+    {
+      "name": "Field (mathematics)",
+      "count": 106
+    },
+    {
+      "name": "Politics",
+      "count": 104
+    },
+    {
+      "name": "Resource (disambiguation)",
+      "count": 99
+    },
+    {
+      "name": "Task (project management)",
+      "count": 99
+    },
+    {
+      "name": "Corporate governance",
+      "count": 99
+    },
+    {
+      "name": "Process management",
+      "count": 98
+    },
+    {
+      "name": "Set (abstract data type)",
+      "count": 95
+    },
+    {
+      "name": "Cognition",
+      "count": 94
+    },
+    {
+      "name": "Creativity",
+      "count": 90
+    },
+    {
+      "name": "Construct (python library)",
+      "count": 82
+    },
+    {
+      "name": "Library science",
+      "count": 78
+    },
+    {
+      "name": "Citation",
+      "count": 75
+    },
+    {
+      "name": "Management science",
+      "count": 73
+    },
+    {
+      "name": "Test (biology)",
+      "count": 73
+    },
+    {
+      "name": "Job performance",
+      "count": 72
+    },
+    {
+      "name": "Quality (philosophy)",
+      "count": 68
+    },
+    {
+      "name": "Empirical research",
+      "count": 65
+    },
+    {
+      "name": "Scholarship",
+      "count": 64
+    },
+    {
+      "name": "Accounting",
+      "count": 63
+    },
+    {
+      "name": "Stakeholder",
+      "count": 63
+    },
+    {
+      "name": "Sample (material)",
+      "count": 61
+    },
+    {
+      "name": "Control (management)",
+      "count": 61
+    },
+    {
+      "name": "Incentive",
+      "count": 60
+    },
+    {
+      "name": "Agency (philosophy)",
+      "count": 58
+    },
+    {
+      "name": "Extant taxon",
+      "count": 58
+    },
+    {
+      "name": "Leverage (statistics)",
+      "count": 57
+    },
+    {
+      "name": "Feeling",
+      "count": 56
+    },
+    {
+      "name": "Human resource management",
+      "count": 54
+    },
+    {
+      "name": "Prosocial behavior",
+      "count": 53
+    },
+    {
+      "name": "Corporate social responsibility",
+      "count": 50
+    },
+    {
+      "name": "Negotiation",
+      "count": 50
+    },
+    {
+      "name": "Ideology",
+      "count": 49
+    },
+    {
+      "name": "Selection (genetic algorithm)",
+      "count": 48
+    },
+    {
+      "name": "Legitimacy",
+      "count": 47
+    },
+    {
+      "name": "Product (mathematics)",
+      "count": 47
+    },
+    {
+      "name": "Attribution",
+      "count": 47
+    },
+    {
+      "name": "Economic geography",
+      "count": 47
+    },
+    {
+      "name": "Job satisfaction",
+      "count": 47
+    },
+    {
+      "name": "Competition (biology)",
+      "count": 46
+    }
+  ],
+  "cited_note": "被引次数来源：OpenAlex，采集快照（2026-12），非实时数据。"
+}

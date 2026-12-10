@@ -71,6 +71,10 @@ def render_paper(rec, ft_map=None, utd24=False):
     L.append("title: %s" % yaml_quote(rec["title"]))
     L.append("journal: %s" % yaml_quote(rec["journal"]))
     L.append("year: %s" % (rec["year"] or ""))
+    if rec.get("month"):
+        L.append("month: %s" % rec["month"])
+    if rec.get("day"):
+        L.append("day: %s" % rec["day"])
     if rec.get("volume"):
         L.append("volume: %s" % yaml_quote(rec["volume"]))
     if rec.get("issue"):
@@ -132,6 +136,8 @@ def render_paper(rec, ft_map=None, utd24=False):
         L.append("**被引**: %s 次" % rec["cited_by_count"])
     if concepts:
         L.append("**主题标签**: %s" % " · ".join(concepts))
+    if rec.get("keywords"):
+        L.append("**关键词**: %s" % " · ".join(rec["keywords"]))
     L.append("")
     if rec.get("abstract"):
         L.append("## 摘要")
@@ -207,49 +213,57 @@ SEARCH_HOME = """---
 title: FT50 · OB 文献知识库
 ---
 
-<link href="{{ '/pagefind/pagefind-ui.css' | relative_url }}" rel="stylesheet">
-<script src="{{ '/pagefind/pagefind-ui.js' | relative_url }}"></script>
-
 # FT50 · OB 文献知识库
 
-收录 FT50 期刊中 OB/OBHR 方向的 8 本核心期刊（2021 年至今）：
-Academy of Management Journal、Academy of Management Review、Administrative Science Quarterly、
-Organization Science、Journal of Applied Psychology、Organizational Behavior and Human Decision
-Processes、Journal of Management、Personnel Psychology。
+收录 FT50 期刊中 OB/OBHR 方向的 8 本核心期刊（2021 年至今）：Academy of Management Journal、Academy of Management Review、Administrative Science Quarterly、Organization Science、Journal of Applied Psychology、Organizational Behavior and Human Decision Processes、Journal of Management、Personnel Psychology。
 
 元数据与摘要全收录；OA 论文附全文提取文本；订阅论文通过 DOI 链接在校内图书馆阅读。
 
-<div id="search"></div>
-<script>
-window.addEventListener('DOMContentLoaded', function () {
-    new PagefindUI({
-        element: "#search",
-        showSubResults: true,
-        bundlePath: "{{ '/pagefind/' | relative_url }}",
-        processResult: function (result) {
-            // GitHub Pages 子路径规范化：消灭所有历史索引/缓存产生的错误链接变体
-            var normalize = function (u) {
-                if (u && typeof u === "string" && u.charAt(0) === "/") {
-                    u = u.replace(/\/ft50-ob-kb\/pagefind\//, "/ft50-ob-kb/");
-                    u = u.replace(/\/ft50-ob-kb\/ft50-ob-kb\//, "/ft50-ob-kb/");
-                    if (u.indexOf("/ft50-ob-kb/") !== 0) {
-                        u = "/ft50-ob-kb" + u;
-                    }
-                }
-                return u;
-            };
-            if (result.url) { result.url = normalize(result.url); }
-            if (result.raw_url) { result.raw_url = normalize(result.raw_url); }
-            if (result.sub_results) {
-                result.sub_results.forEach(function (sr) {
-                    if (sr.url) { sr.url = normalize(sr.url); }
-                });
-            }
-            return result;
-        }
-    });
-});
-</script>
+<div id="search-app">
+<div class="search-bar">
+<input id="pf-query" type="search" placeholder="输入关键词或研究问题，回车搜索" autocomplete="off">
+<button id="pf-go" type="button">搜索</button>
+</div>
+<div class="filter-bar">
+<details class="fgroup" id="fg-journal">
+<summary>期刊 <span class="fcount" id="fc-journal"></span></summary>
+<div class="fopts" id="fo-journal"></div>
+</details>
+<details class="fgroup" id="fg-year">
+<summary>年份 <span class="fcount" id="fc-year"></span></summary>
+<div class="fopts" id="fo-year"></div>
+</details>
+<details class="fgroup" id="fg-oa">
+<summary>开放获取 <span class="fcount" id="fc-oa"></span></summary>
+<div class="fopts" id="fo-oa"></div>
+</details>
+<details class="fgroup" id="fg-topic">
+<summary>研究主题 <span class="fcount" id="fc-topic"></span></summary>
+<div class="fopts" id="fo-topic"></div>
+</details>
+<div class="fgroup">
+<label for="pf-extra">作者 / 关键词（附加检索词）</label>
+<input id="pf-extra" type="search" placeholder="如 Sherf 或 employee voice" autocomplete="off">
+</div>
+<div class="fgroup">
+<label for="pf-sort">排序</label>
+<select id="pf-sort">
+<option value="">相关性（默认）</option>
+<option value="date:desc">发表时间：最新优先</option>
+<option value="date:asc">发表时间：最早优先</option>
+<option value="cited_by:desc">被引次数：从高到低</option>
+</select>
+</div>
+<button id="pf-clear" type="button">清空筛选</button>
+</div>
+<div class="status" id="pf-status"></div>
+<div class="results" id="pf-results"></div>
+<button id="pf-more" type="button" hidden>加载更多</button>
+<p class="cite-note" id="pf-note"></p>
+</div>
+
+<script>window.KB = { base: "{{ '/' | relative_url }}", pagefindJs: "{{ '/pagefind/pagefind.js' | relative_url }}", dataUrl: "{{ '/site-data.json' | relative_url }}" };</script>
+<script src="{{ '/search.js' | relative_url }}"></script>
 
 ## 期刊一览
 
@@ -258,6 +272,8 @@ window.addEventListener('DOMContentLoaded', function () {
 ## 使用说明
 
 - **关键词搜索**：上方搜索框，覆盖标题、摘要、主题标签、作者、关键词（OA 论文另含全文）。
+- **高级筛选**：期刊、年份区间、开放获取状态、研究主题可组合筛选；作者/关键词作为附加检索词一起检索。
+- **排序**：相关性 / 发表时间 / 被引次数（被引数为 OpenAlex 采集快照，非实时数据）。
 - **分类浏览**：[按期刊浏览](papers/)，再按年份、论文逐层进入。
 - **全文获取**：OA 论文直接打开全文链接；订阅论文点击 DOI，在中大图书馆（校内 IP/VPN）内在线阅读或下载。
 
@@ -346,6 +362,47 @@ def main():
     home = SEARCH_HOME.replace("{stats_table}", "\n".join(lines))
     home = home.replace("{generated_at}", time.strftime("%Y-%m-%d %H:%M"))
     (ROOT / "index.md").write_text(home, encoding="utf-8")
+
+    # 4) 站点数据（供搜索界面加载筛选选项）
+    from collections import Counter
+    topic_counts = Counter()
+    for r in rows:
+        for t in clean_concepts(r):
+            topic_counts[t] += 1
+    site_data = {
+        "journals": [
+            {"name": j, "slug": slugify(j), "count": st["count"], "utd24": st.get("utd24")}
+            for j, st in journals_stats.items()
+        ],
+        "years": sorted({str(r["year"]) for r in rows if r.get("year")}),
+        "topics": [{"name": t, "count": c} for t, c in topic_counts.most_common(60)],
+        "cited_note": "被引次数来源：OpenAlex，采集快照（2026-12），非实时数据。",
+    }
+    (ROOT / "site-data.json").write_text(
+        json.dumps(site_data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # 5) 论文简表（无关键词时的浏览/筛选路径，前端客户端过滤与排序）
+    index_records = []
+    for r in rows:
+        authors = [a.get("name", "") for a in r.get("authors", []) if a.get("name")]
+        jslug = slugify(r["journal"])
+        year = str(r["year"] or "unknown")
+        dstr = "%04d-%02d-%02d" % (r["year"] or 0, r["month"] or 1, r["day"] or 1)
+        index_records.append({
+            "u": "/papers/%s/%s/%s.html" % (jslug, year, doi_slug(r["doi"])),
+            "t": r["title"],
+            "a": ", ".join(authors[:3]) + (" et al." if len(authors) > 3 else ""),
+            "j": r["journal"],
+            "y": year,
+            "d": dstr,
+            "oa": r.get("oa_status") or "closed",
+            "doi": r["doi"],
+            "c": r.get("cited_by_count"),
+            "top": clean_concepts(r)[:6],
+            "abs": (r.get("abstract") or "")[:400],
+        })
+    (ROOT / "papers-index.json").write_text(
+        json.dumps(index_records, ensure_ascii=False), encoding="utf-8")
     print("索引与搜索首页已生成")
 
 
