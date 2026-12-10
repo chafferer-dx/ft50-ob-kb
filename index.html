@@ -21,19 +21,22 @@ window.addEventListener('DOMContentLoaded', function () {
         showSubResults: true,
         bundlePath: "/ft50-ob-kb/pagefind/",
         processResult: function (result) {
-            // GitHub Pages 子路径修正：绝对 URL 缺 /ft50-ob-kb 前缀时补上
-            var prefix = "/ft50-ob-kb";
-            var fix = function (u) {
-                if (u && u.charAt(0) === "/" && u.indexOf(prefix + "/") !== 0) {
-                    return prefix + u;
+            // GitHub Pages 子路径规范化：消灭所有历史索引/缓存产生的错误链接变体
+            var normalize = function (u) {
+                if (u && typeof u === "string" && u.charAt(0) === "/") {
+                    u = u.replace(/\/ft50-ob-kb\/pagefind\//, "/ft50-ob-kb/");
+                    u = u.replace(/\/ft50-ob-kb\/ft50-ob-kb\//, "/ft50-ob-kb/");
+                    if (u.indexOf("/ft50-ob-kb/") !== 0) {
+                        u = "/ft50-ob-kb" + u;
+                    }
                 }
                 return u;
             };
-            if (result.url) { result.url = fix(result.url); }
-            if (result.raw_url) { result.raw_url = fix(result.raw_url); }
+            if (result.url) { result.url = normalize(result.url); }
+            if (result.raw_url) { result.raw_url = normalize(result.raw_url); }
             if (result.sub_results) {
                 result.sub_results.forEach(function (sr) {
-                    if (sr.url) { sr.url = fix(sr.url); }
+                    if (sr.url) { sr.url = normalize(sr.url); }
                 });
             }
             return result;

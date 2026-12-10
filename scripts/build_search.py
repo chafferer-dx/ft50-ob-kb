@@ -35,14 +35,16 @@ def main():
             shutil.copy2(s, d)
 
     print("镜像站点: %s" % site)
-    r = subprocess.run([str(PF), "--site", str(MIRROR)])
+    # --site 指向站点根（ft50-ob-kb 目录），索引里存 /papers/... 相对路径；
+    # Pagefind 运行时自动按 baseUrl（/ft50-ob-kb/）补前缀，避免双重前缀
+    r = subprocess.run([str(PF), "--site", str(site)])
     if r.returncode != 0:
         sys.exit(r.returncode)
 
     out = ROOT / "pagefind"
     if out.exists():
         shutil.rmtree(out)
-    shutil.copytree(MIRROR / "pagefind", out)
+    shutil.copytree(site / "pagefind", out)
     shutil.rmtree(MIRROR)
     print("索引已重建 → %s" % out)
 
