@@ -1,0 +1,174 @@
+---
+title: "Journal of Applied Psychology · 2022"
+---
+
+# Journal of Applied Psychology · 2022
+
+共 164 篇
+
+- [Acknowledgment of Ad Hoc Reviewers](10.1037-apl0001070.md) — 
+- [Beyond choosing to leave: The interactive effects of on- and off-the-job embeddedness on involuntary turnover.](10.1037-apl0000881.md) — Dominique N. Burrows, Christopher O. L. H. Porter, Brittney Amber
+- [Daily microbreaks in a self-regulatory resources lens: Perceived health climate as a contextual moderator via microbreak autonomy.](10.1037-apl0000891.md) — Sooyeol Kim, Seonghee Cho, YoungAh Park
+- [Do financial incentives help or harm performance in interesting tasks?](10.1037-apl0000851.md) — Ji Hyun Kim, Barry A. Gerhart, Meiyu Fang
+- [Does a healthy lifestyle matter? A daily diary study of unhealthy eating at home and behavioral outcomes at work.](10.1037-apl0000890.md) — Seonghee Cho, Sooyeol Kim
+- [Race and reactions to women’s expressions of anger at work: Examining the effects of the “angry Black woman” stereotype.](10.1037-apl0000884.md) — Daphna Motro, Jonathan B. Evans, Aleksander P. J. Ellis et al.
+- [Reflections on the Journal of Applied Psychology in times of change.](10.1037-apl0001000.md) — Lillian Turner de Tormes Eby
+- [Silence is golden: Extended silence, deliberative mindset, and value creation in negotiation.](10.1037-apl0000877.md) — Jared R. Curhan, Jennifer R. Overbeck, Yeri Cho et al.
+- [Sticking out versus fitting in: A social context perspective of ingratiation and its effect on social exchange quality with supervisors and teammates.](10.1037-apl0000852.md) — Ji Koung Kim, Jeffery A. LePine, Zhen Zhang et al.
+- [Strategically overconfident (to a fault): How self-promotion motivates advisor confidence.](10.1037-apl0000879.md) — Alex Bryant Van Zant
+- [Supplemental Material for Familial Resemblance, Citizenship, and Counterproductive Work Behavior: A Combined Twin, Adoption, Parent–Offspring, and Spouse Approach](10.1037-apl0001005.supp.md) — Elise L. Anderson, Matt McGue, Paul R. Sackett et al.
+- [Supplemental Material for Female CEOs and the Compensation of Other Top Managers](10.1037-apl0000988.supp.md) — Cristian L. Dezső, Yixuan Li, David Gaddis Ross
+- [Supplemental Material for Promotive and Prohibitive Ethical Voice: Coworker Emotions and Support for the Voice](10.1037-apl0001003.supp.md) — Anjier Chen, Linda K. Treviño
+- [Supplemental Material for Social Support at Work Carries Weight: Relations Between Social Support, Employees’ Diurnal Cortisol Patterns, and Body Mass Index](10.1037-apl0000990.supp.md) — Erik Gonzalez-Mulé, Zhenyu Yuan
+- [The role of emotions as mechanisms of mid-test warning messages during personality testing: A field experiment.](10.1037-apl0000885.md) — Hairong Li, Jinyan Fan, Guoxiang Zhao et al.
+- [Uncontrolled control variables: The extent that a researcher’s degrees of freedom with control variables increases various types of statistical errors.](10.1037-apl0000849.md) — Michael C. Sturman, Amelia Sturman, Caleb J Sturman
+- [Being present and thankful: A multi-study investigation of mindfulness, gratitude, and employee helping behavior.](10.1037-apl0000903.md) — Katina B. Sawyer, Christian Noble Thoroughgood, Elizabeth E. Stillwell et al.
+- [Bright sparks and enquiring minds: Differential effects of goal orientation on the creativity trajectory.](10.1037-apl0000888.md) — Ella Miron‐Spektor, Dana R. Vashdi, Hadas Gopher
+- [Experienced incivility in the workplace: A meta-analytical review of its construct validity and nomological network.](10.1037-apl0000870.md) — Jingxian Yao, Sandy Lim, Cathy Yang Guo et al.
+- [Hitting the mark: The influence of emotional culture on resilient performance.](10.1037-apl0000897.md) — Amy B. Adler, Paul D. Bliese, Sigal G. Barsade et al.
+- [Pain or gain? Understanding how trait empathy impacts leader effectiveness following the provision of negative feedback.](10.1037-apl0000882.md) — Lauren Simon, Christopher C. Rosen, Ravi Shanker Gajendran et al.
+- [Resource leverage, resource depletion: A multilevel perspective on multiple team membership.](10.1037-apl0000889.md) — Stefan Berger, Hendrik Johan Van De Brake, Heike Bruch
+- [Stop and go, where is my flow? How and when daily aversive morning commutes are negatively related to employees’ motivational states and behavior at work.](10.1037-apl0000899.md) — Fabiola Heike Gerpott, Wladislaw Rivkin, Dana Unger
+- [The effect of mindfulness and job demands on motivation and performance trajectories across the workweek: An entrainment theory perspective.](10.1037-apl0000887.md) — Scott B. Dust, Haiyang Liu, Siting Wang et al.
+- [With great power comes more job demands: The dynamic effects of experienced power on perceived job demands and their discordant effects on employee outcomes.](10.1037-apl0000905.md) — Trevor A. Foulk, Klodiana Lanaj
+- [Different starting lines, different finish times: The role of social class in the job search process.](10.1037-apl0000915.md) — Philip S. DeOrtentiis, Chad H. Van Iddekinge, Connie R. Wanberg
+- [Enhancing employee creativity: Effects of choice, rewards and personality.](10.1037-apl0000900.md) — Jing Zhou, Greg R. Oldham, Aichia Chuang et al.
+- [First impression effects in organizational psychology.](10.1037-apl0000921.md) — Brian W. Swider, T. Brad Harris, Qing Shan Gong
+- [Fit to be good: Physical fitness is negatively associated with deviance.](10.1037-apl0000916.md) — Kenneth Tai, Yuchuan Liu, Marko Pitesa et al.
+- [How employees react to unsolicited and solicited advice in the workplace: Implications for using advice, learning, and performance.](10.1037-apl0000876.md) — Blaine D. Landis, Colin Muneo Fisher, Jochen I. Menges
+- [Mindfulness attenuates both emotional and behavioral reactions following psychological contract breach: A two-stage moderated mediation model.](10.1037-apl0000878.md) — Samah Shaffakat, Lilian Otaye‐Ebede, Jochen Matthias Reb et al.
+- [Not very competent but connected: Leaders’ use of employee social networks as prisms to make delegation decisions.](10.1037-apl0000902.md) — Vijaya Venkataramani, Kathryn M. Bartol, Xiaoming Zheng et al.
+- [Rookies connected: Interpersonal relationships among newcomers, newcomer adjustment processes, and socialization outcomes.](10.1037-apl0000894.md) — Le Zhou, Jin Park, John D. Kammeyer‐Mueller et al.
+- [Supplemental Material for A Meta-Analysis of Leadership and Workplace Safety: Examining Relative Importance, Contextual Contingencies, and Methodological Moderators](10.1037-apl0000557.supp.md) — Zhanna Lyubykh, Nick Turner, M. Sandy Hershcovis et al.
+- [Supplemental Material for Am I Motivated to Share Knowledge for Better Innovative Performance? An Approach and Avoidance Framework](10.1037-apl0001015.supp.md) — Xiaowan Lin, Lin Lu, Muammer Ozer et al.
+- [Supplemental Material for Disaster or Opportunity? How COVID-19-Associated Changes in Environmental Uncertainty and Job Insecurity Relate to Organizational Identification and Performance](10.1037-apl0001011.supp.md) — Huiwen Lian, Jie (Kassie) Li, Chenduo Du et al.
+- [Supplemental Material for From Inclusive Climate to Organizational Innovation: Examining Internal and External Enablers for Knowledge Management Capacity](10.1037-apl0001014.supp.md) — Yixuan Li, Yiduo Shao, Mo Wang et al.
+- [Supplemental Material for Organizational-Level Perceived Support Enhances Organizational Profitability](10.1037-apl0000567.supp.md) — Kyoung Yong Kim, Robert Eisenberger, Riki Takeuchi et al.
+- [Supplemental Material for Reconciling Female Agentic Advantage and Disadvantage With the CADDIS Measure of Agency](10.1037-apl0000550.supp.md) — Anyi Ma, Ashleigh Shelby Rosette, Christy Zhou Koval
+- [Supplemental Material for The Ethics of Diversity Ideology: Consequences of Leader Diversity Ideology on Ethical Leadership Perception and Organizational Citizenship Behavior](10.1037-apl0001010.supp.md) — Carolyn T. Dang, Sabrina D. Volpone, Elizabeth E. Umphress
+- [The PCMT model of organizational support: An integrative review and reconciliation of the organizational support literature.](10.1037-apl0000922.md) — James Garrett Matusik, D. Lance Ferris, Russell Eric Johnson
+- [Trapped by a first hypothesis: How rudeness leads to anchoring.](10.1037-apl0000914.md) — Binyamin Cooper, Christopher R. Giordano, Amir Erez et al.
+- [Diversity climate, trust, and turnover intentions: A multilevel dynamic system.](10.1037-apl0000923.md) — Anna Katherine Ward, Daniel Judson Beal, Michael James Zyphur et al.
+- [How employees learn to speak up from their leaders: Gender congruity effects in the development of voice self-efficacy.](10.1037-apl0000892.md) — Thomas Taiyi Yan, Subrahmaniam Tangirala, Abhijeet K. Vadera et al.
+- [How employees’ voice helps teams remain resilient in the face of exogenous change.](10.1037-apl0000874.md) — Alex Ning Li, Subrahmaniam Tangirala
+- [Indexing dynamic collective constructs using computer-aided text analysis: Construct validity evidence and illustrations featuring team processes.](10.1037-apl0000856.md) — John E. Mathieu, Mikhail Alexander Wolfson, Semin Park et al.
+- [It’s not only what you do, but why you do it: How managerial motives influence employees’ fairness judgments.](10.1037-apl0000898.md) — Cindy P. Muir, Elad Netanel Sherf, Joseph T. Liu
+- [Supplemental Material for Are Leaders Still Presumed White by Default? Racial Bias in Leader Categorization Revisited](10.1037-apl0001020.supp.md) — Christopher D. Petsko, Ashleigh Shelby Rosette
+- [Supplemental Material for Too Good to Be True? Are Supervisor-Perspective Ratings a Valid Substitute for Actual Supervisor Ratings?](10.1037-apl0001018.supp.md) — Inchul Cho, Christopher M. Berry, Stephanie C. Payne et al.
+- [Variable work schedules, unit-level turnover, and performance before and during the COVID-19 pandemic.](10.1037-apl0001006.md) — Hyesook Chung
+- [Vocational interests and adverse impact: How attraction and selection on vocational interests relate to adverse impact potential.](10.1037-apl0000893.md) — Kisha Shannon Jones, Daniel A. Newman, Rong Su et al.
+- [Work–leisure blending: An integrative conceptual review and framework to guide future research.](10.1037-apl0000924.md) — Troy A. Smith, Marcus M. Butts, Stephen Hyrum Courtright et al.
+- [A meta-analytic investigation of the antecedents, theoretical correlates, and consequences of moral disengagement at work.](10.1037-apl0000912.md) — Babatunde Ogunfowora, Viet Quan Nguyen, Piers Steel et al.
+- [A meta-analytic review of identification at work: Relative contribution of team, organizational, and professional identification.](10.1037-apl0000941.md) — Lindsey Greco, Jeanine Pieternel Porck, Sheryl L. Walter et al.
+- [Conquering unwanted habits at the workplace: Day-level processes and longer term change in habit strength.](10.1037-apl0000930.md) — Sabine Sonnentag, Wilken Wehrt, Benjamin Weyers et al.
+- [Disaster or opportunity? How COVID-19-associated changes in environmental uncertainty and job insecurity relate to organizational identification and performance.](10.1037-apl0001011.md) — Huiwen Lian, Jie Kassie Li, Chenduo Du et al.
+- [Gender, bottom-line mentality, and workplace mistreatment: The roles of gender norm violation and team gender composition.](10.1037-apl0000936.md) — Kenneth Tai, KiYoung Lee, Eugene S. Kim et al.
+- [Organizational political affiliation and job seekers: If I don’t identify with your party, am I still attracted?](10.1037-apl0000932.md) — Philip L. Roth, John D. Arnold, H. Jack Walker et al.
+- [Supplemental Material for A Recipe for Success? Sustaining Creativity Among First-Time Creative Producers](10.1037-apl0001019.supp.md) — Dirk Deichmann, Markus Baer
+- [Supplemental Material for Asians Don’t Ask? Relational Concerns, Negotiation Propensity, and Starting Salaries](10.1037-apl0001017.supp.md) — Jackson G. Lu
+- [Supplemental Material for Progressive or Pressuring? The Signaling Effects of Egg Freezing Coverage and Other Work–Life Policies](10.1037-apl0001023.supp.md) — Elinor Flynn, Lisa M. Leslie
+- [Supplemental Material for Untying the Climate Strength Knot: A Meta-Analytic Examination of Restricted Variance Effects in Climate Strength Relations](10.1037-apl0001022.supp.md) — Kathleen R. Keeler, Balca Alaybek, Jose M. Cortina et al.
+- [The nonlinear relationship between atypical applicant experience and hiring: The red flags perspective.](10.1037-apl0000953.md) — Heidi M. Wechtler, Colin Idzert Sarkies Lee, Mariano L.M. Heyden et al.
+- [The push-and-pull of frenemies: When and why ambivalent relationships lead to helping and harming.](10.1037-apl0000811.md) — Shimul Melwani, Naomi Beth Rothman
+- [Embeddedness and perceived oneness: Examining the effects of job embeddedness and its trajectory on employee proactivity via an identification perspective.](10.1037-apl0000961.md) — Junchao Li, Terence R. Mitchell, Thomas Lee et al.
+- [How and when service beneficiaries’ gratitude enriches employees’ daily lives.](10.1037-apl0000975.md) — Pok Man Tang, Remus Ilieș, Sherry S. Y. Aw et al.
+- [One tie to capture advice and friendship: Leader multiplex centrality effects on team performance change.](10.1037-apl0000979.md) — Ronald Clarke, Andreas W. Richter, Martin J. Kilduff
+- [Protecting their turf: When and why supervisors undermine employee boundary spanning.](10.1037-apl0000960.md) — Julija N. Mell, Eric Quintane, Giles Hirst et al.
+- [Relational aspects of vicarious retribution: Evidence from professional baseball.](10.1037-apl0000963.md) — Xing Zhang, Tat Y. Chan, William P. Bottom
+- [Resilience in organization-related research: An integrative conceptual review across disciplines and levels of analysis.](10.1037-apl0000952.md) — Sebastian Raetze, Stephanie Duchek, M. Travis Maynard et al.
+- [Risqué business? Interpersonal anxiety and humor in the #MeToo era.](10.1037-apl0000937.md) — Jamie L. Peterson Gloor, Cecily D. Cooper, Lynn Bowes‐Sperry et al.
+- [The positive and negative effects of social status on ratings of voice behavior: A test of opposing structural and psychological pathways.](10.1037-apl0000945.md) — Sijun Kim, Elizabeth J. McClean, Sarah Doyle et al.
+- [When discretionary boundary spanning relationships cease becoming discretionary: The impact of closed ties on informal leadership perceptions.](10.1037-apl0000911.md) — Zhiya Guo, Ralph A. Heidl, John R. Hollenbeck et al.
+- [A review and theoretical framework for understanding external team contexts.](10.1037-apl0000987.md) — Robert E. Ployhart, Donald Joseph Schepker, Lynn A. McFarland
+- [Are there cracks in our foundation? An integrative review of diversity issues in job analysis.](10.1037-apl0000989.md) — Nicole Strah, Deborah Elizabeth Rupp
+- [Balancing work and family: A theoretical explanation and longitudinal examination of its relation to spillover and role functioning.](10.1037-apl0001007.md) — Julie Holliday Wayne, Jesse S. Michel, Russell A. Matthews
+- [Dealing with new members: Team members’ reactions to newcomer’s attractiveness and sex.](10.1037-apl0000872.md) — Sung Won Min, Stephen E. Humphrey, Federico Aime et al.
+- [Does educational attainment promote job satisfaction? The bittersweet trade-offs between job resources, demands, and stress.](10.1037-apl0000904.md) — Brittany C. Solomon, Boris Nikolaev, Dean A. Shepherd
+- [Ethical conflict: Conceptualization, measurement, and an examination of consequences.](10.1037-apl0000854.md) — Michael E. Brown, Ryan M. Vogel, Mustafa Akben
+- [Gender-contingent effects of leadership on loneliness.](10.1037-apl0000907.md) — Wei Jee Ong
+- [Is it time to update and expand training motivation theory? A meta-analytic review of training motivation research in the 21st century.](10.1037-apl0000901.md) — Seunghoo Chung, Yuhan Zhan, Raymond A. Noe et al.
+- [Justice change matters: Approach and avoidance mechanisms underlying the regulation of justice over time.](10.1037-apl0000973.md) — Xiaomin Xu, Danyang Du, Russell Eric Johnson et al.
+- [Supplemental Material for Biting the Hand That Feeds: A Status-Based Model of When and Why Receiving Help Motivates Social Undermining](10.1037-apl0000580.supp.md) — Kenneth Tai, Katrina Jia Lin, Catherine K. Lam et al.
+- [Supplemental Material for Goal Progress Velocity as a Determinant of Shortcut Behaviors](10.1037-apl0001037.supp.md) — Vincent Phan, Midori Nishioka, James W. Beck et al.
+- [Supplemental Material for Perceived Misalignment of Professional Prototypes Reduces Subordinates’ Endorsement of Sexist Supervisors](10.1037-apl0001038.supp.md) — Felix Danbold, Corinne Bendersky
+- [Supplemental Material for Status Acuity: The Ability to Accurately Perceive Status Hierarchies Reduces Status Conflict and Benefits Group Performance](10.1037-apl0001024.supp.md) — Siyu Yu, Gavin J. Kilduff, Tessa West
+- [Supplemental Material for The Benefits of Cognitive Style Versatility for Collaborative Work](10.1037-apl0001035.supp.md) — Ishani Aggarwal, Marieke C. Schilpzand, Luis L. Martins et al.
+- [What does it cost you to get there? The effects of emotional journeys on daily outcomes.](10.1037-apl0000908.md) — Emma Laier Frank, Fadel Khalil Matta, Tyler B. Sabey et al.
+- ["Transformed by the family: An episodic, attachment theory perspective on family–work enrichment and transformational leadership." Correction to McClean et al. (2021).](10.1037-apl0001034.md) — 
+- [A comprehensive examination of the cross-validity of pareto-optimal versus fixed-weight selection systems in the biobjective selection context.](10.1037-apl0000927.md) — Wilfried De Corte, Filip Lievens, Paul R. Sackett
+- [A multirater perspective on personality and performance: An empirical examination of the trait–reputation–identity model.](10.1037-apl0000732.md) — Brian S. Connelly, Samuel T. McAbee, In‐Sue Oh et al.
+- [A perfect storm: Customer sexual harassment as a joint function of financial dependence and emotional labor.](10.1037-apl0000895.md) — Timothy Kundro, Vanessa Burke, Alicia A. Grandey et al.
+- [Automated video interview personality assessments: Reliability, validity, and generalizability investigations.](10.1037-apl0000695.md) — Louis Hickman, Nigel Bosch, Vincent Ng et al.
+- [Beyond targets and instigators: Examining workplace incivility in dyads and the moderating role of perceived incivility norms.](10.1037-apl0000910.md) — Shannon G. Taylor, Lauren Rachel Locklear, Donald H. Kluemper et al.
+- [From zero to hero and back to zero: The consequences of status inconsistency between the work roles of multiple jobholders.](10.1037-apl0000935.md) — Hudson Sessions, Jennifer D. Nahrgang, Michael D. Baer et al.
+- [Measurement specificity with modern methods: Using dimensions, facets, and items from personality assessments to predict performance.](10.1037-apl0000618.md) — Andrew B. Speer, Neil Douglas Christiansen, Chet Robie et al.
+- [Multiple jobholding motivations and experiences: A typology and latent profile analysis.](10.1037-apl0000920.md) — Emily D. Campion, Borbala Csillag
+- [Search committee diversity and applicant pool representation of women and underrepresented minorities: A quasi-experimental field study.](10.1037-apl0000725.md) — Maryam Ahmad Kazmi, Christiane Spitzmueller, Jia Yu et al.
+- [Supplemental Material for Feeling Possessive, Performing Well? Effects of Job-Based Psychological Ownership on Territoriality, Information Exchange, and Job Performance](10.1037-apl0001027.supp.md) — Xingwen Chen, Cynthia Lee, Chun Hui et al.
+- [The role of justice perceptions in formal and informal university technology transfer.](10.1037-apl0000944.md) — David A. Waldman, Manuel J. Vaulont, Rachel McCullagh Balven et al.
+- [Too much to know? The cognitive demands of daily knowledge seeking and the buffering role of coworker contact quality.](10.1037-apl0000925.md) — Anne Burmeister, Valeria Alterman, Ulrike Fasbender et al.
+- [An integration-and-learning perspective on gender diversity in self-managing teams: The roles of learning goal orientation and shared leadership.](10.1037-apl0000942.md) — Yixuan Li, Jaclyn Marie Koopmann, Klodiana Lanaj et al.
+- [Cross-lagged effects of voluntary job changes and well-being: A continuous time approach.](10.1037-apl0000940.md) — Meike Sons, Cornelia Niessen
+- [Daily engagement and productivity: The importance of the speed of engagement.](10.1037-apl0000958.md) — Ryan M. Vogel, Jessica Beth Rodell, Anastasiia Agolli
+- [I know how I feel but do I know how you feel? Investigating metaperceptions to advance relationship-based leadership approaches.](10.1037-apl0000750.md) — Zhenyu Yuan, Frederick P. Morgeson, Xiaoyu Wang
+- [Inclined but less skilled? Disentangling extraversion, communication skill, and leadership emergence.](10.1037-apl0000962.md) — Tyree David Mitchell, G. James Lemoine, Diana Lee
+- [Managing my shame: Examining the effects of parental identity threat and emotional stability on work productivity and investment in parenting.](10.1037-apl0000597.md) — Rebecca Lee Greenbaum, Yingli Deng, Marcus M. Butts et al.
+- [Motivated to “roll the dice” on trust: The relationships between employees’ daily motives, risk propensity, and trust.](10.1037-apl0000959.md) — Michael D. Baer, Hudson Sessions, David T. Welsh et al.
+- [Profiles in time: Understanding the nature and outcomes of profiles of temporal focus.](10.1037-apl0000950.md) — Abbie J. Shipp, Allison S. Gabriel, Lisa Schurer Lambert
+- [Supplemental Material for A Matter of When, Not Whether: A Meta-Analysis of Modesty Bias in East Asian Self-Ratings of Job Performance](10.1037-apl0001046.supp.md) — Inchul Cho, Biyun Hu, Christopher M. Berry
+- [Supplemental Material for Back-Translation Practices in Organizational Research: Avoiding Loss in Translation](10.1037-apl0001050.supp.md) — Anthony C. Klotz, Brian W. Swider, Seo Hyun Kwon
+- [Supplemental Material for Feeling Negative or Positive About Fresh Blood? Understanding Veterans’ Affective Reactions Toward Newcomer Entry in Teams From an Affective Events Perspective](10.1037-apl0001044.supp.md) — Yihao Liu, Yifan Song, Hayley Trainer et al.
+- [Supplemental Material for Jolted: How Task-Based Jolts Disrupt Status Conferral by Impacting Higher and Lower Status Individuals’ Generosity](10.1037-apl0001047.supp.md) — Elijah X. M. Wee, Rellie Derfler-Rozin, Jennifer Carson Marr
+- [Supplemental Material for Multiple, Speeded Assessments Under Scrutiny: Underlying Theory, Design Considerations, Reliability, and Validity](10.1037-apl0000603.supp.md) — Christoph N. Herde, Filip Lievens
+- [Supplemental Material for The Impact of Supportive Leadership on Employee Outcomes During Organizational Mergers: An Organizational-Level Field Study](10.1037-apl0001042.supp.md) — Steffen R. Giessner, Jeremy F. Dawson, Kate E. Horton et al.
+- [The role of fairness perceptions in patient and employee health: A multilevel, multisource investigation.](10.1037-apl0000736.md) — Isabel Bilotta, Jeremy Dawson, Eden B. King
+- [When leader self-care begets other care: Leader role self-compassion and helping at work.](10.1037-apl0000957.md) — Klodiana Lanaj, Remy E. Jennings, Susan J. Ashford et al.
+- [You are what you eat: How and when workplace healthy eating cultivates coworker perceptions and behaviors.](10.1037-apl0000579.md) — Trevor Watkins, Amanda S. Patel, Giselle Elaine Antoine
+- [Choosing sides: CEO gender and investor support for activist campaigns.](10.1037-apl0000968.md) — Amanda P. Cowen, Nicole Votolato Montgomery, Christine Shropshire
+- [Counteracting the effects of performance pressure on cheating: A self-affirmation approach.](10.1037-apl0000986.md) — Trevor M. Spoelma
+- [Ethical incidents reported by industrial-organizational psychologists: A ten-year follow-up.](10.1037-apl0000946.md) — Joel M. Lefkowitz, Logan Lee Watts
+- [Evaluating the impact of the live healthy, work healthy program on organizational outcomes: A randomized field experiment.](10.1037-apl0000977.md) — Nicholas J. Haynes, Robert J. Vandenberg, Mark G. Wilson et al.
+- [Is physical activity before the end of the workday a drain or a gain? Daily implications on work focus in regular exercisers.](10.1037-apl0000976.md) — Lieke L. ten Brummelhuis, Charles C. Calderwood, Christopher C. Rosen et al.
+- [Meta-analysis of biodata in employment settings: Providing clarity to criterion and construct-related validity estimates.](10.1037-apl0000964.md) — Andrew B. Speer, Andrew P. Tenbrink, Lauren J. Wegmeyer et al.
+- [Sharing is caring: The role of compassionate love for sharing coworker work–family support at home to promote partners’ creativity at work.](10.1037-apl0000985.md) — Jakob Stollberger, Mireia Las Heras, Yasin Rofcanın
+- [Supplemental Material for Are Gossipers Looked Down Upon? A Norm-Based Perspective on the Relation Between Gossip and Gossiper Status](10.1037-apl0001056.supp.md) — Huiwen Lian, Jie (Kassie) Li, Jingzhou Pan et al.
+- [Supplemental Material for Egalitarian Norm Messaging Increases Human Resources Professionals’ Salary Offers to Women](10.1037-apl0001033.supp.md) — Carolin Schuster, Gregg Sparkman, Gregory M. Walton et al.
+- [Supplemental Material for The Rise of Robots Increases Job Insecurity and Maladaptive Workplace Behaviors: Multimethod Evidence](10.1037-apl0001045.supp.md) — Kai Chi Yam, Pok Man Tang, Joshua Conrad Jackson et al.
+- [The (in)congruence effect of leaders’ narcissism identity and reputation on performance: A socioanalytic multistakeholder perspective.](10.1037-apl0000974.md) — Jeremy B. Bernerth, Min Z. Carter, Michael S. Cole
+- [The consequences of empathic concern for the actors themselves: Understanding empathic concern through conservation of resources and work-home resources perspectives.](10.1037-apl0000984.md) — Szu‐Han Lin, Emily C. Poulton, Min‐Hsuan Tu et al.
+- [The impact of leader dominance on employees’ zero-sum mindset and helping behavior.](10.1037-apl0000980.md) — Hemant Kakkar, Niro Sivanathan
+- [Theory-driven game-based assessment of general cognitive ability: Design theory, measurement, prediction of performance, and test fairness.](10.1037-apl0000954.md) — Richard N. Landers, Michael B. Armstrong, Andrew B. Collmus et al.
+- [Young stars and red giants: The moderating effect of age diversity on the relationship between the proportion of high performers and team performance.](10.1037-apl0000971.md) — Balazs Szatmari
+- [(Mitigating) the self-fulfillment of gender stereotypes in teams: The interplay of competence attributions, behavioral dominance, individual performance, and diversity beliefs.](10.1037-apl0000995.md) — Bertolt Matthias Meyer, Hans van Dijk, Marloes L. Van Engen
+- [A meta-analytic examination of the gender difference in creative performance.](10.1037-apl0000999.md) — Snehal Hora, Katie Badura, G. James Lemoine et al.
+- [Consequences of perceiving organization members as a unified entity: Stronger attraction, but greater blame for member transgressions.](10.1037-apl0000992.md) — Daniel A. Effron, Hemant Kakkar, Daniel M. Cable
+- [Dynamic team composition: A theoretical framework exploring potential and kinetic dynamism in team capabilities.](10.1037-apl0001004.md) — Mikhail Alexander Wolfson, Lauren D’Innocenzo, Suzanne T. Bell
+- [Leadership emergence: An integrative review.](10.1037-apl0000997.md) — Katie Badura, Benjamin Martell Galvin, Min Young Lee
+- [On the assessment of predictive bias in selection systems with multiple predictors.](10.1037-apl0000996.md) — Jeffrey A. Dahlke, Paul R. Sackett
+- [Promotive and prohibitive ethical voice: Coworker emotions and support for the voice.](10.1037-apl0001003.md) — Anjier Chen, Linda Klebe Treviño
+- [Revisiting meta-analytic estimates of validity in personnel selection: Addressing systematic overcorrection for restriction of range.](10.1037-apl0000994.md) — Paul R. Sackett, Charlene Zhang, Christopher M. Berry et al.
+- [Social support at work carries weight: Relations between social support, employees’ diurnal cortisol patterns, and body mass index.](10.1037-apl0000990.md) — Erik N Gonzalez-Mule, Zhenyu Yuan
+- [Supplemental Material for Challenging Racism as a Black Police Officer: An Emergent Theory of Employee Anti-Racism](10.1037-apl0001057.supp.md) — Melanie K. Prengler, Nitya Chawla, Angelica Leigh et al.
+- [Supplemental Material for Crossover Effects of Parent Work-to-Family Experiences on Child Work Centrality: A Moderated Mediation Model](10.1037-apl0001055.supp.md) — Rebekka S. Steiner, Andreas Hirschi, Mo Wang
+- [Supplemental Material for Quantifying the Evidence for the Absence of the Job Demands and Job Control Interaction on Workers’ Well-Being: A Bayesian Meta-Analysis](10.1037-apl0001066.supp.md) — Karoline B. S. Huth, Greg A. Chung-Yan
+- [Supplemental Material for Retaining Retirement-Eligible Older Workers Through Training Participation: The Joint Implications of Individual Growth Need and Organizational Climates](10.1037-apl0001065.supp.md) — Yixuan Li, Konrad Turek, Kène Henkens et al.
+- [Times are changing, bias isn’t: A meta-meta-analysis on publication bias detection practices, prevalence rates, and predictors in industrial/organizational psychology.](10.1037-apl0000991.md) — Magdalena Siegel, Junia Sophia Nur Eder, Jelte M. Wicherts et al.
+- [A meta-analysis of leadership and workplace safety: Examining relative importance, contextual contingencies, and methodological moderators.](10.1037-apl0000557.md) — Zhanna Lyubykh, Nick Turner, M. Sandy Hershcovis et al.
+- [A transactional stress theory of global work demands: A challenge, hindrance, or both?](10.1037-apl0001009.md) — Maria L. Kraimer, Margaret A. Shaffer, Mark C. Bolino et al.
+- [Does psychological detachment benefit job seekers? A two study weekly investigation.](10.1037-apl0000967.md) — Rebecca L. MacGowan, Allison S. Gabriel, Serge P. da Motta Veiga et al.
+- [Familial resemblance, citizenship, and counterproductive work behavior: A combined twin, adoption, parent–offspring, and spouse approach.](10.1037-apl0001005.md) — Elise L. Anderson, Matt K. McGue, Paul R. Sackett et al.
+- [Female CEOs and the compensation of other top managers.](10.1037-apl0000988.md) — Cristian L. Dezső, Yixuan Li, David Gaddis Ross
+- [From inclusive climate to organizational innovation: Examining internal and external enablers for knowledge management capacity.](10.1037-apl0001014.md) — Yixuan Li, Yiduo Shao, Mo Wang et al.
+- [How and when managers reward employees’ voice: The role of proactivity attributions.](10.1037-apl0001008.md) — Hyunsun Park, Subrahmaniam Tangirala, Insiya Hussain et al.
+- [Organizational-level perceived support enhances organizational profitability.](10.1037-apl0000567.md) — Kyoung Yong Kim, Robert Eisenberger, Riki Takeuchi et al.
+- [Reconciling female agentic advantage and disadvantage with the CADDIS measure of agency.](10.1037-apl0000550.md) — Anyi Ma, Ashleigh Shelby Rosette, Christy Zhou Koval
+- [Supplemental Material for A Meta-Analysis on the Crossover of Workplace Traumatic Stress Symptoms Between Partners](10.1037-apl0001069.supp.md) — Yi-Ren Wang, Michael T. Ford, Marcus Credé et al.
+- [Supplemental Material for Collective Turnover Response Over Time to a Unit-Level Shock](10.1037-apl0001052.supp.md) — Jenna R. Pieper, Mark A. Maltarich, Anthony J. Nyberg et al.
+- [Supplemental Material for Motivational Drivers for Serial Position Effects: Evidence From High-Stakes Legal Decisions](10.1037-apl0001064.supp.md) — Ori Plonsky, Daniel L. Chen, Liat Netzer et al.
+- [Supplemental Material for Preventing Success: How a Prevention Focus Causes Leaders to Overrule Good Ideas and Reduce Team Performance Gains](10.1037-apl0000596.supp.md) — Matthew J. Pearsall, Jessica Siegel Christian, Richard V. Burgess et al.
+- [Supplemental Material for The Missing Middle: Asian Employees’ Experience of Workplace Discrimination and Pro-Black Allyship](10.1037-apl0001068.supp.md) — Sora Jun, L. Taylor Phillips, Olivia Anne Foster-Gimbel
+- [Supplemental Material for Turning Words Into Numbers: Assessing Work Attitudes Using Natural Language Processing](10.1037-apl0001061.supp.md) — Andrew B. Speer, James Perrotta, Andrew P. Tenbrink et al.
+- [The Leadership Arena–Reputation–Identity (LARI) model: Distinguishing shared and unique perspectives in multisource leadership ratings.](10.1037-apl0001012.md) — Jasmine Vergauwe, Joeri Hofmans, Bart Wille
+- [The hidden dark side of empowering leadership: The moderating role of hindrance stressors in explaining when empowering employees can promote moral disengagement and unethical pro-organizational behavior.](10.1037-apl0001013.md) — Tobias Dennerlein, Bradley L. Kirkman
+
+[← 返回 Journal of Applied Psychology](..)

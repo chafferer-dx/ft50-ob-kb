@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:40:15+0800",
+  "generated_at": "2026-12-10T11:45:37+0800",
   "from_date": "2021-01-01",
   "journals": [
     {
@@ -21,9 +21,139 @@
         "2025": 57,
         "2026": 89
       }
+    },
+    {
+      "name": "Academy of Management Review",
+      "issn": "0363-7425",
+      "crossref_total": 371,
+      "openalex_total": 383,
+      "merged_kept": 371,
+      "dropped": {},
+      "with_abstract": 246,
+      "oa_count": 117,
+      "by_year": {
+        "2021": 52,
+        "2022": 41,
+        "2023": 45,
+        "2024": 56,
+        "2025": 69,
+        "2026": 108
+      }
+    },
+    {
+      "name": "Administrative Science Quarterly",
+      "issn": "0001-8392",
+      "crossref_total": 326,
+      "openalex_total": 371,
+      "merged_kept": 326,
+      "dropped": {},
+      "with_abstract": 155,
+      "oa_count": 111,
+      "by_year": {
+        "2021": 37,
+        "2022": 58,
+        "2023": 49,
+        "2024": 67,
+        "2025": 60,
+        "2026": 55
+      }
+    },
+    {
+      "name": "Organization Science",
+      "issn": "1047-7039",
+      "crossref_total": 674,
+      "openalex_total": 738,
+      "merged_kept": 674,
+      "dropped": {},
+      "with_abstract": 631,
+      "oa_count": 296,
+      "by_year": {
+        "2021": 75,
+        "2022": 117,
+        "2023": 119,
+        "2024": 110,
+        "2025": 116,
+        "2026": 137
+      }
+    },
+    {
+      "name": "Journal of Applied Psychology",
+      "issn": "0021-9010",
+      "crossref_total": 913,
+      "openalex_total": 1039,
+      "merged_kept": 913,
+      "dropped": {},
+      "with_abstract": 672,
+      "oa_count": 237,
+      "by_year": {
+        "2021": 189,
+        "2022": 164,
+        "2023": 150,
+        "2024": 128,
+        "2025": 105,
+        "2026": 177
+      }
+    },
+    {
+      "name": "Organizational Behavior and Human Decision Processes",
+      "issn": "0749-5978",
+      "crossref_total": 316,
+      "openalex_total": 364,
+      "merged_kept": 316,
+      "dropped": {},
+      "with_abstract": 60,
+      "oa_count": 116,
+      "by_year": {
+        "2021": 95,
+        "2022": 69,
+        "2023": 40,
+        "2024": 40,
+        "2025": 32,
+        "2026": 39,
+        "2027": 1
+      }
+    },
+    {
+      "name": "Journal of Management",
+      "issn": "0149-2063",
+      "crossref_total": 576,
+      "openalex_total": 648,
+      "merged_kept": 576,
+      "dropped": {},
+      "with_abstract": 566,
+      "oa_count": 315,
+      "by_year": {
+        "2021": 83,
+        "2022": 102,
+        "2023": 98,
+        "2024": 108,
+        "2025": 96,
+        "2026": 89
+      }
+    },
+    {
+      "name": "Personnel Psychology",
+      "issn": "0031-5826",
+      "crossref_total": 327,
+      "openalex_total": 366,
+      "merged_kept": 303,
+      "dropped": {
+        "journal-issue": 24,
+        "erratum": 1
+      },
+      "with_abstract": 187,
+      "oa_count": 137,
+      "by_year": {
+        "2021": 55,
+        "2022": 70,
+        "2023": 71,
+        "2024": 30,
+        "2025": 44,
+        "2026": 33
+      }
     }
   ],
-  "total": 431,
-  "with_abstract_total": 412,
-  "oa_total": 158
+  "total": 3910,
+  "with_abstract_total": 2929,
+  "oa_total": 1487
 }

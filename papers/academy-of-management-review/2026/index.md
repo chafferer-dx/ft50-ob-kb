@@ -1,0 +1,118 @@
+---
+title: "Academy of Management Review · 2026"
+---
+
+# Academy of Management Review · 2026
+
+共 108 篇
+
+- [A Promise Not (Yet) Fulfilled: Entrepreneurship, Opportunity Underexploitation, and the Reproduction of Inequality via Consumer Markets](10.5465-amr.2022.0496.md) — Alexander Lewis, Garry D. Bruton, Dean A. Shepherd
+- [Algorithm Envelopment in Platform Markets](10.5465-amr.2023.0156.md) — Liang Chen, Zhou Zhou, Lester T. Chan
+- [Corporate Strategy and the Portfolio-Based View of CSR: Toward a Theory of Optimal CSR Diversification](10.5465-amr.2023.0416.md) — David Joel Skandera, Mark R. DesJardine, Dane Patrick Blevins
+- [Delivering on the Promise of Entrepreneurship by Thinking Beyond Limiting Economics Assumptions: An Extension of Lewis et al.’s “A Promise Not (Yet) Fulfilled”](10.5465-amr.2024.0625.md) — Florence Villesèche, Stratos E. Ramoglou, Laura A. Costanzo
+- [Empirically Based Response Strategies: When and How Empirical Debate Allows Firms to Resist Stakeholders](10.5465-amr.2024.0294.md) — Nicole V. West, David G. Sirmon
+- [Entrepreneurship, Inequality, and Fulfilling the Promise: A Reply to “Delivering on the Promise of Entrepreneurship by Thinking Beyond Limiting Economics Assumptions”](10.5465-amr.2025.0171.md) — Alexander Lewis, Garry D. Bruton, Dean A. Shepherd
+- [Highly Oppositional Occupations and Cognitive Behavioral Script-Based Mechanisms of Work–Home Conflict](10.5465-amr.2022.0524.md) — Solomiya Draga, Katherine Ann DeCelles
+- [Legacies of Shareholder Activism: The Dynamics and Consequences of Emotion in the Boardroom](10.5465-amr.2020.0448.md) — Jeremy John Marcel, Amanda P. Cowen
+- [Moral Character Development: The “Moral Moments” Model](10.5465-amr.2022.0515.md) — Isaac H. Smith, Kristen Bell DeTienne, Marc‐Charles Ingerson et al.
+- [Moral Conviction as a Distinct Pathway in Resistance to Burdensome Role Expectations: An Extension of Yagil’s “I Don’t Want To: The Violation of Burdensome Role Expectations”](10.5465-amr.2025.0586.md) — Yannick Griep, Kevin Saul Cruz
+- [New Submission or Repackaging?: Determining When a Revised Paper Warrants Fresh Review](10.5465-amr.2025.0715.md) — Kris Byron, Melissa S. Cardon
+- [Tackling the Complexity Challenge: When and How to Engage in Configurational and Hybrid Theorizing](10.5465-amr.2024.0187.md) — Joanna Tochman Campbell, Peer C. Fiss
+- [The Art of Blending Stakeholders: “Bootlegger and Baptist” Coalitions in Corporate Constituency-Building](10.5465-amr.2020.0538.md) — Maurice Jerel Murphy, Edward T. Walker, Nan Jia
+- [The Moralization of Intrinsic Motivation: Opportunities and Perils](10.5465-amr.2021.0467.md) — Mijeong Kwon, Laura Sonday
+- [When the Principal Is the Firm’s Problem: Principal Costs and Their Corporate Governance Implications](10.5465-amr.2022.0479.md) — Edward J. Zajac, Maria Goranova
+- [Competitive Externalities in Acquisitions](10.5465-amr.2023.0120.md) — Jaideep Anand, Philipp Meyer‐Doyle, Benjamin W. Blunck
+- [Designing Dual-Purpose Organizations: The Role of Soft Governance](10.5465-amr.2023.0226.md) — Anna Szerb, Ilze Kivleniece, Vikas A. Aggarwal
+- [Fading Memories: The Role of Machine Learning in Organizational Knowledge Depreciation](10.5465-amr.2024.0408.md) — Jin P. Gerlach, Donald A. Lange
+- [The Role of Deliberate Silence in Institutional Change](10.5465-amr.2022.0145.md) — Dennis Clemens Jancsary
+- [Transaction Governance: Firm-Level Influences and the Organizational Identity Paradox](10.5465-amr.2023.0064.md) — Paul Tracey, Jan B. Heide, Simon J. Bell
+- [Acting to Know: Extending Vorholzer and Brattström’s Theory of Moral Ambiguity in Entrepreneurial Action through Externalized Moral Resolution](10.5465-amr.2025.1031.md) — Morgan X. Yang, Kwok Yuen Fan, Kevin J. Zeng
+- [Construct Fallacies and Construct Validation in Theories of Management and Organization](10.5465-amr.2024.0235.md) — Joep Cornelissen, Mirjam Werner, Leander De Schutter et al.
+- [Corrective Governance in the Boardroom: A Negotiated Order Perspective](10.5465-amr.2023.0238.md) — Dana Bement, Ryan Adam Krause, Michael C. Withers et al.
+- [Institutional Resilience for Institutional Diversity: An Extension of Almandoz and Thornton’s “Understanding Institutional Environments: An Institutional Logics Model of Societal Evolution”](10.5465-amr.2025.0956.md) — Felix Carl Schultz, Vladislav Valentinov
+- [Syncing Minds and Machines: Hybrid Cognitive Alignment as an Emergent Coordination Mechanism in Human–AI Collaboration](10.5465-amr.2024.0546.md) — Lu Li, Bei Yan
+- [Understanding Inclusion: The Role of Organization Member Prototypes](10.5465-amr.2023.0010.md) — Felix Danbold, Batia Mishan Wiesenfeld
+- [When Compassion Constricts: Identity Threat and Organizational Responses to Suffering](10.5465-amr.2024.0068.md) — William A. Kahn, Han Liu
+- [2025 Presidential Address: Activism, Impact, and Science: Management Scholarship in a Challenging Era](10.5465-amr.2025.0742.md) — Peter A Bamberger
+- [A Theory of the Start-Up Workforce](10.5465-amr.2023.0174.md) — James Bort
+- [Achieving Holism: Narrating Multiple Identities in the Moment and over Time](10.5465-amr.2023.0215.md) — Sarah Wittman, Blake E. Ashforth, Herminia Ibarra
+- [Awe-Driven Venturing: Identifying and Pursuing Transformational Opportunities](10.5465-amr.2023.0247.md) — Trenton Alma Williams, Dean A. Shepherd
+- [Beyond Backlash: Advancing Dominant-Group Employees’ Learning, Allyship, and Growth through Social Identity Threat](10.5465-amr.2021.0521.md) — Camellia Bryan, Brent John Lyons
+- [Boundary Conditions and the Juxtaposition of Externalities: An Extension to Anand et al.’s “Competitive Externalities in Acquisitions”](10.5465-amr.2026.0341.md) — Hao Ma
+- [Co-Constructive Start-Up Illusions: An Extension of Bort’s “A Theory of the Start-Up Workforce”](10.5465-amr.2025.0144.md) — Robert J. Pidduck
+- [From the Evaluator’s Perspective: A Functional Approach to Social Judgments](10.5465-amr.2020.0405.md) — Alex B. Bitektine, Nicole A. Gillespie, Donald A. Lange
+- [How AI Reshapes Multimodal Theorization: An Extension of Kuric and Höllerer’s “Theorization as a Prerequisite for Diffusion”](10.5465-amr.2026.0095.md) — Shuang Liu
+- [How to R.E.S.P.O.N.D.: A Framework for Thoughtful Revisions and Scholarly Dialogue](10.5465-amr.2026.0147.md) — Kristie Rogers, Christine Shropshire, Mark C. Bolino
+- [It Takes Two to Untangle: Illuminating How and Why Some Workplace Relationships Adapt while Others Deteriorate after a Workplace Microaggression](10.5465-amr.2022.0355.md) — Summer R. Jackson, Basima A. Tewfik
+- [Taming Artificial Intelligence: A Theory of Control-Accountability Alignment among AI Developers and Users](10.5465-amr.2023.0117.md) — Gudela Grote, Sharon Kaye Parker, Kevin Crowston
+- [The Promise and Perils of Co-Construction: A Reply to “Co-Constructive Start-Up Illusions”](10.5465-amr.2025.0698.md) — James Bort
+- [Theorizing Routine Enactment from a Pragmatist Perspective: Agency, Experience, and Situational Novelty](10.5465-amr.2022.0518.md) — Dionysios D. Dionysiou, Haridimos Tsoukas, Kathleen M. Sutcliffe
+- [Coleman’s Boat and Complex Cross-Level Aggregation in Interinstitutional Systems: An Extension of Almandoz and Thornton’s “Understanding Institutional Environments: An Institutional Logics Model of Societal Evolution”](10.5465-amr.2026.0224.md) — Kris Mikel-Hong
+- [Extending the Study of Competitive Externalities in Acquisitions: A Reply to “Boundary Conditions and Juxtaposition of Externalities”](10.5465-amr.2026.0535.md) — Jaideep Anand, Philipp Meyer‐Doyle, Benjamin W. Blunck
+- [Moral Ambiguity and Judgment: A Reply to “Acting to Know”](10.5465-amr.2026.0465.md) — Marina Vorholzer, Anna Brattström
+- [The Origins and Evolution of Red, Blue, and Purple Employee Populations: A Theory of How Organizations Become Ideologically Skewed](10.5465-amr.2025.0229.md) — Yasir Dewan, Abhinav Gupta, Donald C. Hambrick
+- [Opening and Closing the Configurational Theorizing Gateway with Explicit Decision Rules—An Extension of Campbell and Fiss’ “Tackling the Complexity Challenge: When and How to Engage in Configurational and Hybrid Theorizing”](10.5465-amr.2026.0121.md) — Yannick Griep, Kevin Saul Cruz
+- [Triadic Attentional Processing and Buildup of Joint Attentional Engagement in Emergent Strategic Initiatives](10.5465-amr.2024.0120.md) — Olli‐Pekka Kauppila, Eero Vaara
+- [A Stakeholder Governance Framework for Public–Private Partnerships](10.5465-amr.2024.0051.md) — Africa M. Ariño, Pascual Berrone, Joan E. Ricart et al.
+- [A Theory of the Temporal Embeddedness of Firms in Entrepreneurs’ Lives](10.5465-amr.2025.0095.md) — Mateja Andric
+- [Actualizing Desirable Futures Beyond the Individual: A Comment on Coffman et al.’s (2025) “Leaving Necessity Entrepreneurship Behind”](10.5465-amr.2025.0393.md) — Ryan Nolan
+- [Competitive Dynamics Are Alive with the Sound of Music: A Reply to “Time to Face the Music”](10.5465-amr.2025.1029.md) — Eric Y. Lee, John R. Busenbark, Michael C. Withers et al.
+- [Delineation of Reasoning, Intentional Disclosure, and the Potential for Harm: An Extension of Vanneste and Puranam’s “Artificial Intelligence, Trust, and Perceptions of Agency”](10.5465-amr.2024.0193.md) — Jayson Killoran, Andrew Park, Jan Kietzmann
+- [External Enablement Is Non-Deterministic but the Occurrence of Extreme Growth Outliers Is Still Systematic: A Reply to “Outliers by Accident” and “Outliers in Waiting”](10.5465-amr.2025.0497.md) — Frederik von Briel, Per Davidsson, Jan Recker
+- [Feedback as a Mechanism: An Extension of Coffman et al.’s “Leaving Necessity Entrepreneurship Behind”](10.5465-amr.2025.0494.md) — Jun Xia, Yue Wang, Xinyu (Jessie) Yan et al.
+- [Flowing with the Current and Making Waves: A Model of Personal Control and Institutional Migration](10.5465-amr.2022.0246.md) — Matthew Lee, Jennifer Whitson
+- [From Theoretical Glitter to Gold: Using Foreign Theories in Management](10.5465-amr.2026.0729.md) — Dana Minbaeva, Hossam Zeitoun
+- [How Music Theory Can Inform Competitive Dynamics: Anticipatory Awareness and Successful Preemption](10.5465-amr.2022.0263.md) — Eric Y. Lee, John R. Busenbark, Michael C. Withers et al.
+- [Is Time the Great Equalizer? How Interpersonal Time Request Processes Are Shaped by and Reproduce Disparities](10.5465-amr.2023.0242.md) — Borbala Csillag, Elizabeth M. Campbell, Le Zhou
+- [Leaving Necessity Entrepreneurship Behind: How Entrepreneurs Actualize Desirable Futures](10.5465-amr.2023.0163.md) — Chad David Coffman, Griffin W. Cottle, Sanwar Azam Sunny
+- [Necessity Entrepreneurship as a Process: A Response to “Beyond the Individual,” “Feedback as a Mechanism,” and “Toward Communalism”](10.5465-amr.2025.0914.md) — Chad David Coffman, Griffin W. Cottle, Sanwar Azam Sunny
+- [Outliers by Accident: Extending Von Briel et al.’s Theory of External Enablement through Stochastic Processes](10.5465-amr.2025.0277.md) — Jun Xia, Yuehua Xu
+- [Outliers in Waiting: An Extension of Von Briel, Davidsson, and Recker’s “Theory of External Enablement”](10.5465-amr.2025.0232.md) — Daniel S. Andrews
+- [Rethinking Necessity Entrepreneurship Beyond Binaries and Toward Communalism: A Commentary on Coffman et al.’s “Leaving Necessity Entrepreneurship Behind”](10.5465-amr.2025.0446.md) — Katrin Marike Smolka, Sophie Catherine Bacq, Pursey P. M. A. R. Heugens
+- [The Generative AI Dilemma in Knowledge-Intensive Teams](10.5465-amr.2024.0538.md) — Jessica A. Reif, Jonathon N. Cummings
+- [The PSI Model for Predicting Activist Engagements: Toward a Theory of Shareholder Activism](10.5465-amr.2024.0006.md) — Mark R. DesJardine
+- [The Power and Peril of Awe in Leadership: Transforming Follower Identity and Behavior](10.5465-amr.2022.0282.md) — Jack McGuire, Daniel J. McAllister, Jochen I. Menges et al.
+- [Time to Face the Music: A Commentary on Lee, Busenbark, Withers, and Zajac’s “How Music Theory Can Inform Competitive Dynamics”](10.5465-amr.2024.0606.md) — Theodore L. Waldron, Gideon D. Markman, Jeffery S. McMullen et al.
+- [Toward an Architecture of Visioning: Insights From Gaudí’s Sagrada Familia](10.5465-amr.2025.0897.md) — Yih‐teen Lee
+- [Trust and Generative Artificial Intelligence: A Reply to Killoran, Park, and Kietzmann](10.5465-amr.2024.0397.md) — Bart S. Vanneste, Phanish Puranam
+- [Why and How Societal Crises Give Rise to Extreme Growth Outliers: A Theory of External Enablement](10.5465-amr.2023.0072.md) — Frederik von Briel, Per Davidsson, Jan Recker
+- [A Process Model of Managerial Phronesis in the Age of Generative AI](10.5465-amr.2024.0582.md) — Dirk Lindebaum, Natarajan Balasubramanian, Mehreen Ashraf et al.
+- [Beyond Configurational Primacy: A Commentary on Campbell and Fiss’s “Tackling the Complexity Challenge: When and How to Engage in Configurational and Hybrid Theorizing”](10.5465-amr.2026.0371.md) — Marie Madeleine Meurer, Joep Cornelissen, Ferran Torres
+- [Beyond Statically Motivated, Rational, and Atomistic Actors: Extending Tabasi-Nejad and Deutsch’s “Effect of Policy Maker Motives on Their Response to Corporate Political Activity”](10.5465-amr.2026.0077.md) — Jeffrey A. Chandler, Aaron Hill
+- [Close Friends, Closer Comparisons: Regulating Envy in Multiplex Relationships](10.5465-amr.2024.0114.md) — Amnah Ameen, Alexandra Rheinhardt Beer, Jo K. Oh
+- [Organizational Repression of Stakeholder Collective Action](10.5465-amr.2024.0426.md) — Natalie Holzaepfel, Olga Voronina Hawn, Timothy Werner
+- [Search Heuristics Under Multiple Objectives: The Case of Corporate Social Responsibility](10.5465-amr.2024.0178.md) — Daniel Albert, Felipe A. Csaszar
+- [The Axiology of AI Agents: How Human-AI Interaction Transforms Values from Espoused to Enacted](10.5465-amr.2024.0494.md) — Vern Glaser, Jennifer Sloan, Rodrigo Valadão et al.
+- [Out with the Old, in with the New? A Response to “How AI Reshapes Multimodal Theorization”](10.5465-amr.2026.0703.md) — Ines Kuric, Markus A. Höllerer
+- [Understanding Institutional Environments: A Reply to Two Dialogues from Schultz & Valentinov and Mikel-Hong](10.5465-amr.2026.0759.md) — Patricia Thornton, Juan Almandoz
+- [Vibe Managers, Gurus, and Rockstars: Decoding the Strategic Use of Unconventional Job Titles in Organizations](10.5465-amr.2024.0311.md) — Elizabeth H. Eley
+- [A Reply to “Adversity Reveals Character: A Virtue Ethics-Based Contingency Theory Extension of Yan et al.’s ‘How Underdogs Succeed and Fail’”](10.5465-amr.2026.0385.md) — Liuxin Yan, Daniel J. McAllister, Grace Jia Hui Lim et al.
+- [Adversity Reveals Character: A Virtue Ethics-Based Contingency Theory Extension of Yan et al.’s “How Underdogs Succeed and Fail”](10.5465-amr.2025.0762.md) — Xiaojie Wu, Qingfeng Tian, Xinbo Sun et al.
+- [Affect-Infused Reflective Process in Responding to Burdensome Role Expectations: An Affect-Cognition Theory Extension of Yagil’s “I Don’t Want To”](10.5465-amr.2025.0873.md) — Chang Su, Xiaoran Hu
+- [Asymmetric Jeopardy through Dissonant Ties: An Extension of Brands and Kilduff’s “Multiplex Jeopardy”](10.5465-amr.2025.0499.md) — Stefano Tasselli, Julia Brennecke
+- [Attribution Error in Mutual Learning: Noise versus Systematic Bias—A Reply to “Copying the Wrong Winner? When Noisy Attribution Reverses Mutual Learning Prescriptions”](10.5465-amr.2026.0577.md) — Jerker C. Denrell, Michael Christensen, Thorbjørn Knudsen et al.
+- [Breaking the Silence: Developing an Organizational Mental Health Capability](10.5465-amr.2023.0182.md) — Abbie Griffith Oliver, Jeffrey B. Lovelace
+- [Copying the Wrong Winner? When Noisy Attribution Reverses Mutual Learning Prescriptions in Denrell, Christensen, Knudsen, and Liu’s “The Impact of Learning Mode and Speed on Mutual Learning”](10.5465-amr.2025.0682.md) — Piotr Tomasz Makowski, Nicolai J. Foss
+- [Defending the Hoax: A Commentary on Willmott’s “Management Theory: Jungle, Myth, or Hoax?”](10.5465-amr.2025.0753.md) — Stefan Schwarzkopf
+- [Event System Theory: A Decade of Progress and a Future of Potential](10.5465-amr.2026.1065.md) — Frederick P. Morgeson, Terence R. Mitchell, Dong Liu
+- [Facing Strong Currents…But with an Even Stronger Crew](10.5465-amr.2026.1082.md) — Kris Byron
+- [From Hoax to Kayfabe: Reframing Willmott’s Metaphor for Management Theory](10.5465-amr.2025.0758.md) — Aditya Simha
+- [From an Uncoordinated Cacophony to a Coordinated Harmony: An Integrative Theory of Collective Voice](10.5465-amr.2021.0081.md) — Nathan A. Black, Daniel W. Newton, Jennifer D. Nahrgang
+- [How Underdogs Succeed and Fail: An Integrated Model of the Workplace Underdog’s Trajectories](10.5465-amr.2023.0317.md) — Liuxin Yan, Daniel J. McAllister, Grace Jia Hui Lim et al.
+- [In Defense of Objectivity: Beyond False Binaries and Manufactured Divides](10.5465-amr.2025.0871.md) — Stratos E. Ramoglou, Robin Holt
+- [Interpreting the Chorus: A Reply to “Leaders on the Other Side of Voice: Extending Black et al.’s Integrative Theory of Collective Voice”](10.5465-amr.2026.0481.md) — Nathan A. Black, Daniel W. Newton, Jennifer D. Nahrgang
+- [Issues of Deception and Complicity: Replies to the Commentaries on “Management Theory: Jungle, Myth, or Hoax?”](10.5465-amr.2026.0298.md) — Hugh Christopher Willmott
+- [Leaders on the Other Side of Voice: Extending Black et al.’s Integrative Theory of Collective Voice](10.5465-amr.2025.0769.md) — Xiaoran Hu, Chang Su
+- [Management Theory: Jungle, Myth, or Hoax?](10.5465-amr.2023.0098.md) — Hugh Christopher Willmott
+- [Multiplex Jeopardy: Dissonant Ties Promote Gender Bias in Workplace Social Networks](10.5465-amr.2022.0134.md) — Raina A. Brands, Martin J. Kilduff
+- [Reimagining Management Theory as Theater Rather than Hoax: A Commentary on Willmott’s “Management Theory: Jungle, Myth, or Hoax?”](10.5465-amr.2025.0637.md) — Yannick Griep
+- [Taking a Note from Music: Conceptual Sampling and the Creative Logic of Theory Development](10.5465-amr.2026.0377.md) — Quinetta M. Roberson, Phillip Steven Thompson
+- [The Impact of Learning Mode and Speed on Mutual Learning](10.5465-amr.2023.0173.md) — Jerker C. Denrell, Michael Christensen, Thorbjørn Knudsen et al.
+- [The Value of Resource Redeployability in the Face of Committed Rivals](10.5465-amr.2023.0311.md) — Phebo Derk Wibbens, Teresa Antonia Dickler, Timothy Brian Folta
+- [The Writer’s Room: An Extension to Willmott’s “Management Theory: Jungle, Myth, or Hoax?”](10.5465-amr.2025.0886.md) — Carlos Carrasco-Farré, Ferran Torres
+- [Toward a (More) Comprehensive CPA Framework: A Reply to “Beyond Statically Motivated, Rational, and Atomistic Actors”](10.5465-amr.2026.1002.md) — Pouyan Tabasi-Nejad, Yuval Deutsch
+- [“MOB” Mentality? On the Formation and Consequences of Moralized Opinion-Based Intergroup Conflict in Organizations](10.5465-amr.2022.0212.md) — Michael G. Pratt, Luke N. Hedden, Hamza Khan
+- [Organizational Goal Hierarchies in the Age of Artificial Intelligence: A Dynamic Behavioral Perspective](10.5465-amr.2024.0336.md) — David Diwei Lv, SAKU Mantere
+- [Championing the Best New Ideas in Management](10.5465-amr.2026.1420.md) — Jill Perry-Smith, Aseem Kaul
+
+[← 返回 Academy of Management Review](..)

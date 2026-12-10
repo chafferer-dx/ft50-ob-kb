@@ -1,0 +1,85 @@
+---
+title: "Organization Science · 2021"
+---
+
+# Organization Science · 2021
+
+共 75 篇
+
+- [Between Home and Work: Commuting as an Opportunity for Role Transitions](10.1287-orsc.2020.1370.md) — Jon Jachimowicz, Julia Lee, Bradley R. Staats et al.
+- [Editorial Board](10.1287-orsc.2021.eb.v32n1.md) — 
+- [Evaluating Board Candidates: A Threat-Contingency Model of Shareholder Dissent Against Female Director Candidates](10.1287-orsc.2020.1386.md) — Arjun Mitra, Corinne A. Post, Steve Sauerwald
+- [Extemporaneous Coordination in Specialist Teams: The Familiarity Complementarity](10.1287-orsc.2020.1376.md) — Kenny Hwee Seong Ching, Enrico Forti, Evan Rawley
+- [Learning from Technologically Successful Peers: The Convergence of Asian Laggards to the Technology Frontier](10.1287-orsc.2020.1375.md) — Yuzhe Miao, Robert M. Salomon, Jaeyong Song
+- [Make Way for the Algorithms: Symbolic Actions and Change in a Regime of Knowing](10.1287-orsc.2020.1377.md) — Stella Pachidi, Hans Berends, Samer A Faraj et al.
+- [Making Space for Emotions: Empathy, Contagion, and Legitimacy’s Double-Edged Sword](10.1287-orsc.2020.1387.md) — Andreea Daniela Gorbatai, Cyrus Dioun, Kisha Lashley
+- [Moving Violations: Pairing an Illegitimate Learning Hierarchy with Trainee Status Mobility for Acquiring New Skills When Traditional Expertise Erodes](10.1287-orsc.2020.1374.md) — Katherine C. Kellogg, Jenna E. Myers, Lindsay Gainer et al.
+- [The New Food Truck in Town: Geographic Communities and Authenticity-Based Entrepreneurship](10.1287-orsc.2020.1369.md) — Todd Schifeling, Daphne Ann Demetry
+- [Theorizing Actor Interactions Shaping Innovation in Digital Infrastructures: The Case of Residential Internet Development in Belarus](10.1287-orsc.2020.1389.md) — Aljona Zorina, William H. Dutton
+- [Webs of Influence: Secondary Stakeholder Actions and Cross-National Corporate Social Performance](10.1287-orsc.2020.1380.md) — Kate Odziemkowska, Witold J. Henisz
+- [Why Do High-Status People Have Larger Social Networks? Belief in Status-Quality Coupling as a Driver of Network-Broadening Behavior and Social Network Size](10.1287-orsc.2020.1381.md) — Jiyin Cao, Edward B. Smith
+- [Blockchain Governance—A New Way of Organizing Collaborations?](10.1287-orsc.2020.1379.md) — Fabrice Lumineau, Wenqian Wang, Oliver S. Schilke
+- [Editorial Board](10.1287-orsc.2021.eb.v32n2.md) — 
+- [Evaluating Ambiguous Offerings](10.1287-orsc.2020.1402.md) — Romain Boulongne, Rodolphe Durand
+- [Firm-Specific Worker Incentives, Employee Retention, and Wage–Tenure Slopes](10.1287-orsc.2020.1393.md) — David Kryscynski
+- [How Vertical Integration Affects Firm Innovation: Quasi-Experimental Evidence](10.1287-orsc.2020.1396.md) — Yuchen Zhang, Tony W. Tong
+- [Institutional Change and Early-Stage Start-Up Selection: Evidence from Applicants to Venture Accelerators](10.1287-orsc.2020.1390.md) — Valentina Assenova
+- [Marching to Different Drum Beats: A Temporal Perspective on Coordinating Occupational Work](10.1287-orsc.2020.1394.md) — Eivor Oborn, Michael Ian Barrett
+- [Market Competition and the Effectiveness of Performance Pay](10.1287-orsc.2020.1392.md) — Pooyan Khashabi, Matthias Heinz, Nick Zubanov et al.
+- [Network-Biased Technical Change: How Modern Digital Collaboration Tools Overcome Some Biases but Exacerbate Others](10.1287-orsc.2020.1368.md) — Lynn Wu, Gerald C. Kane
+- [Not Just Small Potatoes: Cultural Entrepreneurship in the Moralizing of Markets](10.1287-orsc.2020.1395.md) — Leanne Mara Hedberg, Michael D. Lounsbury
+- [Staying Alive: Toward a Diverging Consensus Model of Overcoming a Bias Against Novelty in Groups](10.1287-orsc.2020.1384.md) — Sarah Harvey, Jennifer Mueller
+- [The Effects of Contract Detail and Prior Ties on Contract Change: A Learning Perspective](10.1287-orsc.2020.1399.md) — Zhe Xing, Kyle J. Mayer, Xuanli Xie et al.
+- [Virtual Special Issue: The Organizational Economics of Organizational Capability Development](10.1287-orsc.2021.1439.md) — Nicholas Argyres
+- [Work-Family Programs and Nonwork Networks: Within-Group Inequality, Network Activation, and Labor Market Attachment](10.1287-orsc.2020.1391.md) — Aruna Ranganathan, David S. Pedulla
+- [(How) Will I Socialize You? The Impact of Supervisor Initial Evaluations and Subsequent Support on the Socialization of Temporary Newcomers](10.1287-orsc.2021.1468.md) — Lucas Dufour, Pablo Ignacio Escribano, Massimo Maoret
+- [A Multilevel Contingency Model of Employee Ownership and Firm Productivity: The Moderating Roles of Industry Growth and Instability](10.1287-orsc.2020.1404.md) — Kyoung Yong Kim, Pankaj C. Patel
+- [Algorithm Supported Induction for Building Theory: How Can We Use Prediction Models to Theorize?](10.1287-orsc.2020.1382.md) — Yash Raj Shrestha, Vivianna Fang He, Phanish Puranam et al.
+- [Being Counted and Remaining Accountable: Maintenance of Quarterly Earnings Guidance by U.S. Public Companies](10.1287-orsc.2020.1401.md) — Sun Hyun Park, Kelly Patterson
+- [Bounding and Binding: Trajectories of Community-Organization Emergence Following a Major Disruption](10.1287-orsc.2020.1409.md) — Trenton Alma Williams, Dean A. Shepherd
+- [Bridging Temporal Divides: Temporal Brokerage in Global Teams and Its Impact on Individual Performance](10.1287-orsc.2020.1406.md) — Julija N. Mell, Sujin Jang, Sen Chai
+- [Capturing Value in Platform Business Models That Rely on User-Generated Content](10.1287-orsc.2020.1408.md) — Hemang Subramanian, Sabyasachi Mitra, Sam Ransbotham
+- [Categorical Competition in the Wake of Crisis: Banks vs. Credit Unions](10.1287-orsc.2020.1403.md) — Aaron Chatterji, Jiao Luo, Robert Seamans
+- [Contracting Beyond the Market](10.1287-orsc.2020.1388.md) — Kate Odziemkowska, Sinziana Dorobantu
+- [Do Startup Employees Earn More in the Long Run?](10.1287-orsc.2020.1371.md) — Olav Sorenson, Michael S. Dahl, Rodrigo Canales et al.
+- [Editorial Board](10.1287-orsc.2021.eb.v32n3.md) — 
+- [Good Deeds Done in Silence: Stakeholder Management and Quiet Giving by Chinese Firms](10.1287-orsc.2020.1385.md) — Heli C. Wang, Ming Jia, Zhe Zhang
+- [How Local Industry R&D Shapes Academic Research: Evidence from the Agricultural Biotechnology Revolution](10.1287-orsc.2020.1407.md) — Eunhee Sohn
+- [Ideology in Vicarious Learning–Related Communication](10.1287-orsc.2020.1378.md) — Juha‐Antti Lamberg, Jukka S. Luoma
+- [The Plural of Goal: Learning in a World of Ambiguity](10.1287-orsc.2020.1383.md) — Daniel A. Levinthal, Claus Rerup
+- [Who Contributes Knowledge? Core-Periphery Tension in Online Innovation Communities](10.1287-orsc.2020.1364.md) — Hani Safadi, Steven L. Johnson, Samer A Faraj
+- [Why Do Banks Favor Employee-Friendly Firms? A Stakeholder-Screening Perspective](10.1287-orsc.2020.1400.md) — Cuili Qian, Donal Crilly, Ke Wang et al.
+- [Bad Company: Shifts in Social Activists’ Tactics and Resources After Industry Crises](10.1287-orsc.2020.1410.md) — Mary‐Hunter McDonnell, Kate Odziemkowska, Elizabeth Pontikes
+- [Corporate Investment Relationships and the Search for Innovations: An Examination of Startups’ Search Shift Toward Incumbents](10.1287-orsc.2020.1421.md) — Francisco Polidoro, Wei Yang
+- [Economies of Scope and Optimal Due Diligence in Corporate Acquisitions](10.1287-orsc.2020.1417.md) — Jeffrey J. Reuer, Arkadiy V. Sakhartov
+- [Editorial Board](10.1287-orsc.2021.eb.v32n4.md) — 
+- [Failing to Learn from Failure: How Optimism Impedes Entrepreneurial Innovation](10.1287-orsc.2020.1359.md) — Mario Daniele Amore, Orsola Garofalo, Victor Martin‐Sanchez
+- [From Help to Harm: Increases in Status, Perceived Under-Reciprocation, and the Consequences for Access to Strategic Help and Social Undermining Among Female, Racial Minority, and White Male Top Managers](10.1287-orsc.2020.1422.md) — Gareth D. Keeves, James D. Westphal
+- [Lowering the Bar? External Conditions, Opportunity Costs, and High-Tech Start-Up Outcomes](10.1287-orsc.2020.1411.md) — Annamaria Conti, Maria P. Roche
+- [Relational Embeddedness, Breadth of Added Value Opportunities, and Business Growth](10.1287-orsc.2020.1415.md) — John Mawdsley, Deepak Somaya
+- [The Sequence Effect in Panel Decisions: Evidence from the Evaluation of Research and Development Projects](10.1287-orsc.2020.1413.md) — Paola Criscuolo, Linus Dahlander, Thorsten Grohsjean et al.
+- [We’re Not Like Those Crazy Hippies: The Dynamics of Jurisdictional Drift in Externally Mandated Occupational Groups](10.1287-orsc.2020.1423.md) — Grace L. Augustine
+- [When Reinforcing Processes Generate an Outcome-Quality Dip](10.1287-orsc.2020.1414.md) — Jerker C. Denrell, Chengwei Liu
+- [Attentional Engagement as Practice: A Study of the Attentional Infrastructure of Healthcare Chief Executive Officers](10.1287-orsc.2020.1427.md) — Davide Nicolini, Maja Korica
+- [Cooperative Criticism: When Criticism Enhances Creativity in Brainstorming and Negotiation](10.1287-orsc.2020.1420.md) — Jared R. Curhan, Tatiana Labuzova, Aditi Mehta
+- [Editorial Board](10.1287-orsc.2021.eb.v32n5.md) — 
+- [Emergent Strategy from Spontaneous Anger: Crowd Dynamics in the First 48 Hours of the Ferguson Shooting](10.1287-orsc.2020.1426.md) — Ravi S. Kudesia
+- [How Managers Maintain Control Through Collaborative Repair: Evidence from Platform-Mediated “Gigs”](10.1287-orsc.2021.1428.md) — Hatim A. Rahman, Melissa Valentine
+- [Materiality as a Basis for Valuation Entrepreneurship: Re-modeling Impressionism](10.1287-orsc.2020.1419.md) — Stoyan Vassilev Sgourev
+- [Seeing What Others Miss: A Competition Network Lens on Product Innovation](10.1287-orsc.2021.1430.md) — Sruthi Monica Thatchenkery, Riitta Katila
+- [Social Network Positions, Peer Effects, and Evaluation Updating: An Experimental Test in the Entrepreneurial Context](10.1287-orsc.2020.1416.md) — Jason Greenberg
+- [Socio-Technical Affordances for Large-Scale Collaborations: Introduction to a Virtual Special Issue](10.1287-orsc.2021.1457.md) — Arvind Malhotra, Ann Majchrzak, Kalle Lyytinen
+- [Tie Decay and Dissolution: Contentious Prescribing Practices in the Prescription Drug Epidemic](10.1287-orsc.2020.1412.md) — Victoria Zhang, Marissa D. King
+- [Why Are Firms with Lower Performance More Volatile and Unpredictable? A Vulnerability Explanation of the Bowman Paradox](10.1287-orsc.2021.1429.md) — Manuel Becerra, Garen Markarian
+- [Why Do Firms Fail to Engage Diversity? A Behavioral Strategy Perspective](10.1287-orsc.2020.1425.md) — Chengwei Liu
+- [Adaptation or Persistence? Emergence and Revision of Organization Designs in New Ventures](10.1287-orsc.2021.1431.md) — Oliver T. Alexy, Katharina Anna Poetz, Phanish Puranam et al.
+- [Alliance Governance Mechanisms in the Face of Disruption](10.1287-orsc.2021.1437.md) — Arne Keller, Fabrice Lumineau, Thomas Mellewigt et al.
+- [Anchored Differentiation: The Role of Temporal Distance in the Comparison and Evaluation of New Product Designs](10.1287-orsc.2021.1454.md) — Tian Heong Chan, Yonghoon G. Lee, HeeJung Jung
+- [Editorial Board](10.1287-orsc.2021.eb.v32n6.md) — 
+- [How Do Institutional Carriers Alleviate Normative and Cognitive Barriers to Regulatory Change?](10.1287-orsc.2021.1434.md) — Daniel Erian Armanios, Charles Eric Eesley
+- [Social Responsibility Beyond the Corporate: Executive Mental Accounting Across Sectoral and Issue Domains](10.1287-orsc.2021.1438.md) — Razvan Lungeanu, Klaus Weber
+- [The Politics of Learning from Rare Events](10.1287-orsc.2020.1424.md) — Claus Rerup, Mark Zbaracki
+- [Watchers, Watched, and Watching in the Digital Age: Reconceptualization of Information Technology Monitoring as Complex Action Nets](10.1287-orsc.2021.1435.md) — Aljona Zorina, France Bélanger, Nanda Kumar et al.
+- [Women in the Inner Circle: Gender and Director Networks After the Fracturing of the Corporate Elite](10.1287-orsc.2021.1433.md) — Richard A. Benton
+
+[← 返回 Organization Science](..)

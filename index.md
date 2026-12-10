@@ -30,7 +30,14 @@ window.addEventListener('DOMContentLoaded', function () {
 | 期刊 | 论文数 | 有摘要 | OA |
 |---|---|---|---|
 | [Academy of Management Journal](papers/academy-of-management-journal/) | 431 | 412 | 158 |
-| **合计** | **431** | **412** | **158** |
+| [Academy of Management Review](papers/academy-of-management-review/) | 371 | 246 | 117 |
+| [Administrative Science Quarterly](papers/administrative-science-quarterly/) | 326 | 155 | 111 |
+| [Organization Science](papers/organization-science/) | 674 | 631 | 296 |
+| [Journal of Applied Psychology](papers/journal-of-applied-psychology/) | 913 | 672 | 237 |
+| [Organizational Behavior and Human Decision Processes](papers/organizational-behavior-and-human-decision-processes/) | 316 | 60 | 116 |
+| [Journal of Management](papers/journal-of-management/) | 576 | 566 | 315 |
+| [Personnel Psychology](papers/personnel-psychology/) | 303 | 187 | 137 |
+| **合计** | **3910** | **2929** | **1487** |
 
 ## 使用说明
 

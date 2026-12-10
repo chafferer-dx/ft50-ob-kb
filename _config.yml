@@ -1,4 +1,5 @@
 title: FT50 · OB 文献知识库
+baseurl: /ft50-ob-kb
 markdown: GFM
 exclude:
   - scripts

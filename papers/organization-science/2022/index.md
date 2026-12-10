@@ -1,0 +1,127 @@
+---
+title: "Organization Science · 2022"
+---
+
+# Organization Science · 2022
+
+共 117 篇
+
+- [Algorithm-Augmented Work and Domain Experience: The Countervailing Forces of Ability and Aversion](10.1287-orsc.2021.1554.md) — Ryan T. Allen, Prithwiraj Choudhury
+- [Alternative Futures for the Digital Transformation: A Macro-Level Schumpeterian Perspective](10.1287-orsc.2021.1558.md) — Zlatko Bodrožić, Paul S. Adler
+- [Architectural Search and Innovation](10.1287-orsc.2021.1432.md) — Daniel Albert, Nicolaj Siggelkow
+- [Congruence Between Leadership Gender and Organizational Claims Affects the Gender Composition of the Applicant Pool: Field Experimental Evidence](10.1287-orsc.2021.1442.md) — Mabel Abraham, Vanessa Burbano
+- [Crowd-Based Accountability: Examining How Social Media Commentary Reconfigures Organizational Accountability](10.1287-orsc.2021.1546.md) — Arvind Karunakaran, Wanda J. Orlikowski, Susan Scott
+- [Do Managers’ Affiliation Ties Have a Negative Relationship with Subordinates’ Interfirm Mobility? Evidence from Large U.S. Law Firms](10.1287-orsc.2021.1447.md) — Seth Carnahan, MaryJane Rabier, Jose N. Uribe
+- [Editorial Board](10.1287-orsc.2022.eb.v33n1.md) — 
+- [Expanding the Locus of Resistance: Understanding the Co-constitution of Control and Resistance in the Gig Economy](10.1287-orsc.2021.1557.md) — Lindsey D. Cameron, Hatim A. Rahman
+- [Formal Hierarchy As a Source of Upward Status Disagreement? A Theoretical Perspective](10.1287-orsc.2021.1523.md) — Andy J. Yap, Nikhil Madan, Phanish Puranam
+- [From Lock-In to Transformation: A Path-Centric Theory of Emerging Technology and Organizing](10.1287-orsc.2021.1543.md) — Brian T. Pentland, Youngjin Yoo, Jan Recker et al.
+- [How Business Models Evolve in Weak Institutional Environments: The Case of Jumia, the Amazon.Com of Africa](10.1287-orsc.2021.1444.md) — Augustine Awuah Peprah, Claudio Giachetti, Marcus Møller Larsen et al.
+- [How Inductive and Deductive Generalization Shape the Guilt-by-Association Phenomenon Among Firms: Theory and Evidence](10.1287-orsc.2021.1440.md) — Ivana Naumovska, Edward J. Zajac
+- [How Property Rights Matter to Firm Resource Investment: Evidence from China’s Property Law Enactment](10.1287-orsc.2020.1418.md) — Wenlong He, Tony W. Tong, Mingtao Xu
+- [In the Land of the Blind, the One-Eyed Man Is King: Knowledge Brokerage in the Age of Learning Algorithms](10.1287-orsc.2021.1544.md) — Lauren Waardenburg, Marleen Huysman, Anastasia Sergeeva
+- [Managing Boundaries in Multiteam Structures: From Parochialism to Integrated Pluralism](10.1287-orsc.2021.1436.md) — Thomas Arend De Vries, Gerben S. van der Vegt, J. Stuart Bunderson et al.
+- [No-Fly Zone in the Loan Office: How Chief Executive Officers’ Risky Hobbies Affect Credit Stakeholders’ Evaluation of Firms](10.1287-orsc.2021.1443.md) — Bo Ouyang, Yi Tang, Chong Wang et al.
+- [Open Source Collaboration in Digital Entrepreneurship](10.1287-orsc.2021.1538.md) — Yu-Kai Lin, Likoebe M. Maruping
+- [Organizations Decentered: Data Objects, Technology and Knowledge](10.1287-orsc.2021.1552.md) — Cristina Alaimo, Jannis Kallinikos
+- [Relational Work and the Knowledge Transfer Process: Rituals in Rural Ghana](10.1287-orsc.2021.1441.md) — Mira Slavova, Anca M. Metiu
+- [Responsibility and Organization Science: Integrating Micro and Macro Perspectives](10.1287-orsc.2021.1518.md) — Ruth V. Aguilera, David A. Waldman, Donald S. Siegel
+- [To Engage or Not to Engage with AI for Critical Judgments: How Professionals Deal with Opacity When Using AI for Medical Diagnosis](10.1287-orsc.2021.1549.md) — Sarah Lebovitz, Hila Lifshitz‐Assaf, Natalia Levina
+- [Transferring Knowledge by Transferring Individuals: Innovative Technology Use and Organizational Performance in Multiunit Firms](10.1287-orsc.2021.1446.md) — Christian M. Stadler, Constance E. Helfat, Gianmario Verona
+- [Waging War from Remote Cubicles: How Workers Cope with Technologies That Disrupt the Meaning and Morality of Their Work](10.1287-orsc.2021.1555.md) — Madeleine Stefanie Rauch, Shahzad Shaz Ansari
+- [We Are All Theorists of Technology Now: A Relational Perspective on Emerging Technology and Organizing](10.1287-orsc.2021.1562.md) — Diane E. Bailey, Samer A Faraj, Pamela J. Hinds et al.
+- [“Making Out” While Driving: Relational and Efficiency Games in the Gig Economy](10.1287-orsc.2021.1547.md) — Lindsey D. Cameron
+- [A Founding Penalty: Evidence from an Audit Study on Gender, Entrepreneurship, and Future Employment](10.1287-orsc.2021.1456.md) — Aleksandra Joanna Kacperczyk, Peter Younkin
+- [Attention to Exploration: The Effect of Academic Entrepreneurship on the Production of Scientific Knowledge](10.1287-orsc.2021.1455.md) — Riccardo Fini, Markus Perkmann, Jan-Michael Roß
+- [CEO Power and Nonconforming Reference Group Selection](10.1287-orsc.2020.1397.md) — Pino G. Audia, Horacio Enrique Rousseau, Sébastien Brion
+- [Category Evolution Under Conditions of Stigma: The Segregation of Abortion Provision into Specialist Clinics in the United States](10.1287-orsc.2021.1450.md) — Grace L. Augustine, Alessandro Piazza
+- [Certification Relics: Entrepreneurship Amidst Discontinued Certifications](10.1287-orsc.2021.1458.md) — Robert Neal Eberhart, Daniel Erian Armanios
+- [Client-Related Factors and Collaboration Between Human Assets](10.1287-orsc.2021.1459.md) — John Mawdsley, Philipp Meyer‐Doyle, Olivier Chatain
+- [Cooperation Beyond the Network](10.1287-orsc.2021.1460.md) — Ronald S. Burt, Sonja Opper, Håkan J. Holm
+- [Division of Labor Through Self-Selection](10.1287-orsc.2021.1449.md) — Marlo Raveendran, Phanish Puranam, Massimo Warglien
+- [Editorial Board](10.1287-orsc.2022.eb.v33n2.md) — 
+- [Inappropriateness Penalty, Desirability Premium: What Do More Certifications Actually Signal?](10.1287-orsc.2021.1463.md) — Lauren Lanahan, Daniel Erian Armanios, Amol M. Joshi
+- [Living It Up at the Hotel California: Employee Mobility Barriers and Collaborativeness in Firms’ Innovation](10.1287-orsc.2021.1461.md) — Eunkwang Seo, Deepak Somaya
+- [Local Adaptation Without Work Intensification: Experimentalist Governance of Digital Technology for Mutually Beneficial Role Reconfiguration in Organizations](10.1287-orsc.2021.1445.md) — Katherine C. Kellogg
+- [Misaligned Meaning: Couples’ Work-Orientation Incongruence and Their Work Outcomes](10.1287-orsc.2021.1453.md) — Winnie Yun Jiang, Amy Wrzesniewski
+- [No Free Lunch After All: Corporate Political Connections and Firms’ Location Choices](10.1287-orsc.2021.1451.md) — Nan Jia, Bo Zhao, Wei Zheng et al.
+- [The Creative and Cross-Functional Benefits of Wearing Hearts on Sleeves: Authentic Affect Climate, Information Elaboration, and Team Creativity](10.1287-orsc.2021.1448.md) — Michael R. Parke, Myeong‐Gu Seo, Xiaoran Hu et al.
+- [Uncovering the Mitigating Psychological Response to Monitoring Technologies: Police Body Cameras Not Only Constrain but Also Depolarize](10.1287-orsc.2021.1452.md) — Shefali V. Patil, Ethan Scott Bernstein
+- [Using Stretch Goals for Idea Generation Among Employees: One Size Does Not Fit All!](10.1287-orsc.2021.1462.md) — Saeedeh Ahmadi, Justin J.P. Jansen, J. P. Eggers
+- [Activist Protest Spillovers into the Regulatory Domain: Theory and Evidence from the U.S. Nuclear Power Generation Industry](10.1287-orsc.2021.1473.md) — Adam R. Fremeth, Guy L. F. Holburn, Alessandro Piazza
+- [Bottleneck Resources, Market Relatedness, and the Dynamics of Organizational Growth](10.1287-orsc.2021.1479.md) — Sungyong Chang, J. P. Eggers, Dongil Daniel Keum
+- [Breaking the Cycle of Overwork and Recuperation: Altering Somatic Engagement Across Boundaries](10.1287-orsc.2021.1466.md) — Stephanie J. Creary, Karen Locke
+- [Editorial Board](10.1287-orsc.2022.eb.v33n3.md) — 
+- [How Catastrophic Innovation Failure Affects Organizational and Industry Legitimacy: The 2014 Virgin Galactic Test Flight Crash](10.1287-orsc.2021.1467.md) — Sen Chai, Anil Rajnikant Doshi, Luciana Paola Silvestri
+- [Ideal or Idiosyncratic? How Women Manage Work-Family Role Conflict with Focal and Peripheral Role Senders](10.1287-orsc.2021.1472.md) — Bobbi Thomason
+- [In Cloud We Trust? Co-opting Occupational Gatekeepers to Produce Normalized Trust in Platform-Mediated Interorganizational Relationships](10.1287-orsc.2021.1469.md) — Arvind Karunakaran
+- [Is Political Skill Always Beneficial? Why and When Politically Skilled Employees Become Targets of Coworker Social Undermining](10.1287-orsc.2021.1476.md) — Shuhua Sun
+- [Pre-Entry Experience, Postentry Adaptations, and Internationalization in the African Mobile Telecommunications Industry](10.1287-orsc.2021.1470.md) — Mohammad Jahanbakht, Romel Mostafa, Francisco M. Veloso
+- [Resource Redeployment and Divestiture as Strategic Alternatives](10.1287-orsc.2021.1474.md) — Emilie R. Feldman, Arkadiy V. Sakhartov
+- [Sustaining Effectiveness in Global Teams: The Coevolution of Knowledge Management Activities and Technology Affordances](10.1287-orsc.2021.1478.md) — Cristina B. Gibson, Patrick Damien Dunlop, Ann Majchrzak et al.
+- [The Aggregation–Learning Trade-off](10.1287-orsc.2021.1477.md) — Henning Piezunka, Vikas A. Aggarwal, Hart E. Posen
+- [The Mechanisms and Components of Knowledge Transfer: The Virtual Special Issue on Knowledge Transfer Within Organizations](10.1287-orsc.2022.1590.md) — Linda Argote, Jerry Guo, Sae‐Seul Park et al.
+- [The Paradox of Awards: How Status Ripples Affect Who Benefits from CEO Awards](10.1287-orsc.2021.1475.md) — Michael C. Jensen, Torsten Twardawski, Nadja Younes
+- [Under Attack! CEO Implicit Motives and Firm Competitive Responses Following Short Seller Activism](10.1287-orsc.2021.1464.md) — Wei Shi, Mark R. DesJardine
+- [We Cannot Direct the Wind, but We Can Adjust the Sails: Prosocial Ventures’ Responses to Potential Resource Threats](10.1287-orsc.2021.1465.md) — Alexandra Mittermaier, Dean A. Shepherd, Holger Patzelt
+- [When Do Firms Trade Patents?](10.1287-orsc.2021.1471.md) — Jung H. Kwon, Haemin Dennis Park, Shu Deng
+- [Beyond Spatial Proximity: The Impact of Enhanced Spatial Connectedness from New Bridges on Entrepreneurship](10.1287-orsc.2021.1504.md) — Sunasir Dutta, Daniel Erian Armanios, Jaison D. Desai
+- [Editorial Board](10.1287-orsc.2022.eb.v33n4.md) — 
+- [Entrepreneurship Through a Unified Sociological Neoinstitutional Lens](10.1287-orsc.2022.1586.md) — Wesley Sine, Arkangel Miguel Cordero, Ryan Scott Coles
+- [Generalized Trust, External Sourcing, and Firm Performance in Economic Downturns](10.1287-orsc.2021.1500.md) — Bart S. Vanneste, Ranjay Gulati
+- [Global Leaders for Global Teams: Leaders with Multicultural Experiences Communicate and Lead More Effectively, Especially in Multinational Teams](10.1287-orsc.2021.1480.md) — Jackson G. Lu, Roderick Ingmar Swaab, Adam D. Galinsky
+- [Immigrant Entrepreneurship: The Effect of Early Career Immigration Constraints on New Venture Formation](10.1287-orsc.2021.1485.md) — Rajshree Agarwal, Martin Ganco, Joseph Raffiee
+- [Institutional Disruptions and the Philanthropy of Multinational Firms](10.1287-orsc.2021.1491.md) — Luis Ballesteros, Catherine Magelssen
+- [Learning to Manage Breadth: Experience as Repetition and Adaptation](10.1287-orsc.2021.1482.md) — Nilanjana Dutt, Megan Lynn Lawrence
+- [Mind the Gaps: How Organization Design Shapes the Sourcing of Inventions](10.1287-orsc.2021.1483.md) — John C. Eklund, Rahul Kapoor
+- [Mitigating Gig and Remote Worker Misconduct: Evidence from a Real Effort Experiment](10.1287-orsc.2021.1488.md) — Vanessa Burbano, Bennett Stulting Chiles
+- [Organizing Form, Experimentation, and Performance: Innovation in the Nascent Civilian Drone Industry](10.1287-orsc.2021.1505.md) — Robert P. Bremner, Kathleen M. Eisenhardt
+- [Simulating the Cause: How Grassroots Organizations Advance Their Credibility Through the Dramaturgical Curation of Events](10.1287-orsc.2021.1489.md) — Theodore Andrew Khoury, Yuliya Shymko, Jacob A. L. Vermeire
+- [Taking Your Team Behind the Curtain: The Effects of Leader Feedback-Sharing and Feedback-Seeking on Team Psychological Safety](10.1287-orsc.2021.1498.md) — Constantinos V. Coutifaris, Adam M. Grant
+- [The Dynamism of Daily Justice: A Person-Environment Fit Perspective on the Situated Value of Justice](10.1287-orsc.2021.1496.md) — Anna Connors Lennard, Fadel Khalil Matta, Szu‐Han Lin et al.
+- [The Effect of Role-Based Product Representations on Individual and Team Coordination Practices: A Field Study of a Globally Distributed New Product Development Team](10.1287-orsc.2021.1487.md) — Elisa Mattarelli, Fabiola Bertolotti, Andrea Prencipe et al.
+- [The Primordial Soup: Exploring the Emotional Microfoundations of Cluster Genesis](10.1287-orsc.2021.1484.md) — Paolo Aversa, Santi Furnari, Mark Jenkins
+- [The Theory and Measurement of Expertise-Based Problem Solving in Organizational Teams: Revisiting Demonstrability](10.1287-orsc.2021.1481.md) — Bryan L. Bonner, Daniel Barry Shannahan, Kristin Bain et al.
+- [Where Do Born Globals Come from? A Neoconfigurational Institutional Theory](10.1287-orsc.2021.1497.md) — Stav Fainshmidt, Adam Smith, Ruth V. Aguilera
+- [“Feeling in Control”: Optimal Busyness and the Temporality of Organizational Controls](10.1287-orsc.2021.1486.md) — Ioana Lupu, Joonas Rokka
+- [A Relational Theory of Reputational Stability and Change](10.1287-orsc.2021.1494.md) — Anastasiya A. Zavyalova, Jonathan Nicholas Bundy, Stephen E. Humphrey
+- [Co-Opting Regulation: Professional Control Through Discretionary Mobilization of Legal Prescriptions and Expert Knowledge](10.1287-orsc.2021.1525.md) — Joëlle Evans, Susan S. Silbey
+- [Demystifying Organization Science](10.1287-orsc.2022.1636.md) — Gautam Ahuja
+- [Detrimental Collaborations in Creative Work: Evidence from Economics](10.1287-orsc.2021.1501.md) — Keyvan Vakili, Florenta Teodoridis, Michael Alexandre Bikard
+- [Editorial Board](10.1287-orsc.2022.eb.v33n5.md) — 
+- [Employee Non-compete Agreements, Gender, and Entrepreneurship](10.1287-orsc.2021.1506.md) — Matt Marx
+- [Going Along to Get Ahead: The Asymmetric Effects of Sexist Joviality on Status Conferral](10.1287-orsc.2021.1510.md) — Natalya M. Alonso, Olivia Amanda O’Neill
+- [Helpful Behavior and the Durability of Collaborative Ties](10.1287-orsc.2021.1511.md) — Sampsa Samila, Alexander Oettl, Sharique Hasan
+- [I Left Venus and Came Back to Mars: Temporal Focus Congruence in Dyadic Relationships Following Maternity Leave](10.1287-orsc.2021.1508.md) — Yseult Miriam Freeney, Lisa van der Werff, David G. Collings
+- [In the Midst of Hiring: Pathways of Anticipated and Accidental Job Evolution During Hiring](10.1287-orsc.2021.1516.md) — Lisa Ellen Cohen, Sara Mahabadi
+- [Learning by Connecting: How Rule Networks Evolve Through Discovery of Relevance](10.1287-orsc.2021.1524.md) — Martín Schulz, Kejia Zhu
+- [Managing the Transition to a Dual Business Model: Tradeoff, Paradox, and Routinized Practices](10.1287-orsc.2021.1519.md) — Ivanka Visnjic, Marin Jovanovic, Sebastian Raisch
+- [My Manager Moved! Manager Mobility and Subordinates’ Career Outcomes](10.1287-orsc.2021.1509.md) — Minseo Baek, Matthew James Bidwell, JR Keller
+- [Political Dynamics in Knowledge Work: Using Visual Artifacts to Deal with Pragmatic Boundaries](10.1287-orsc.2021.1512.md) — Alice Comi, Eero Vaara
+- [Problemistic Search of the Embedded Firm: The Joint Effects of Performance Feedback and Network Positions on Venture Capital Firms’ Risk Taking](10.1287-orsc.2021.1513.md) — Songcui Hu, Qian Cecilia Gu, Jun Xia
+- [Responding to Complementary-Asset Discontinuities: A Multilevel Adaptation Framework of Resources, Demand, and Ecosystems](10.1287-orsc.2021.1522.md) — Alessio Cozzolino, Gianmario Verona
+- [Seeking Purity, Avoiding Pollution: Strategies for Moral Career Building](10.1287-orsc.2021.1514.md) — Erin Marie Reid, Lakshmi Ramarajan
+- [Shared Fate and Entrepreneurial Collective Action in the U.S. Wood Pellet Market](10.1287-orsc.2021.1532.md) — Shon R. Hiatt, Sangchan Park
+- [Take Your Time? How Activity Timing Affects Organizational Learning and Performance Outcomes](10.1287-orsc.2021.1490.md) — Vinit M. Desai, Peter Micah Madsen
+- [A Tale of Two Hierarchies: Interactive Effects of Power Differentiation and Status Differentiation on Team Performance](10.1287-orsc.2021.1540.md) — Nicholas A. Hays, Huisi Jessica Li, Xue Yang et al.
+- [Abstract Versus Concrete: How Managers’ Construal Influences Organizational Control Systems and Problem Solving](10.1287-orsc.2021.1529.md) — Bi-Juan Zhong, Mona Verma Makhija, Shad S. Morris
+- [Building Status in an Online Community](10.1287-orsc.2021.1559.md) — Inna N. Smirnova, Markus G. Reitzig, Olav Sorenson
+- [Chain Affiliation and Human Resource Investments: Evidence from the Restaurant Industry](10.1287-orsc.2021.1539.md) — Tashlin Lakhani, Can Ouyang
+- [Editorial Board](10.1287-orsc.2022.eb.v33n6.md) — 
+- [Feeling Positive, Negative, or Both? Examining the Self-Regulatory Benefits of Emotional Ambivalence](10.1287-orsc.2021.1553.md) — Allison S. Gabriel, Marcus M. Butts, Nitya Chawla et al.
+- [Gender, Race, and Network Advantage in Organizations](10.1287-orsc.2021.1534.md) — Emilio J. Castilla
+- [Going Alone or Together? A Configurational Analysis of Solo Founding vs. Cofounding](10.1287-orsc.2021.1548.md) — Travis Howell, Christopher B. Bingham, Bradley E. Hendricks
+- [Green to Gone? Regional Institutional Logics and Firm Survival in Moral Markets](10.1287-orsc.2021.1533.md) — Siddharth Vedula, Jeffrey G. York, Michael Conger et al.
+- [He’s Overqualified, She’s Highly Committed: Qualification Signals and Gendered Assumptions About Job Candidate Commitment](10.1287-orsc.2021.1550.md) — Elizabeth Lauren Campbell, Oliver Hahl
+- [Hierarchical Inconsistency: A Monitoring Mechanism to Reduce Securities Fraud in Emerging Markets](10.1287-orsc.2021.1541.md) — Yidi Guo, Xiaowei Rose Luo, Danyang Li
+- [In Search of Inspiration: External Mobility and the Emergence of Technology Intrapreneurs](10.1287-orsc.2021.1530.md) — Weiyi Ng, Eliot L. Sherman
+- [Inside the Velvet Glove: Sustaining Private Regulatory Institutions Through Hollowing and Fortifying](10.1287-orsc.2021.1537.md) — Sean Buchanan, Michael L. Barnett
+- [Institutional Investor Activism and Employee Safety: The Role of Activist and Board Political Ideology](10.1287-orsc.2021.1542.md) — Wei Shi, Chongwu Xia, Philipp Meyer‐Doyle
+- [Microlevel Analysis of Institutional Intermediation in a Rudimentary Market-Based Economy: Entrepreneurship in Kathmandu’s Indrachok Market](10.1287-orsc.2021.1531.md) — Will Mitchell, Zhiyan Wu, Garry D. Bruton et al.
+- [Socially Irresponsible Employment in Emerging-Market Manufacturers](10.1287-orsc.2021.1526.md) — Greg Distelhorst, Anita M. McGahan
+- [The Contractual Governance of Transactions Within Firms](10.1287-orsc.2021.1536.md) — Catherine Magelssen, Beverly Rich, Kyle J. Mayer
+- [The Differential Impact of Intrafirm Collaboration and Technological Network Centrality on Employees’ Likelihood of Leaving the Firm](10.1287-orsc.2021.1535.md) — Daniel Tzabbar, Bruno Cirillo, Stefano Breschi
+- [The Fickle Crowd: Reinforcement and Contradiction of Quality Evaluations in Cultural Markets](10.1287-orsc.2021.1556.md) — Minjae Kim, Daniel DellaPosta
+- [Victorious and Hierarchical: Past Performance as a Determinant of Team Hierarchical Differentiation](10.1287-orsc.2021.1528.md) — Christopher To, Thomas Taiyi Yan, Elad Netanel Sherf
+
+[← 返回 Organization Science](..)

@@ -1,0 +1,99 @@
+---
+title: "Journal of Management · 2026"
+---
+
+# Journal of Management · 2026
+
+共 89 篇
+
+- [Custodians at the Crossroads: Managing Change at Institutionally Significant Places](10.1177-01492063251390855.md) — Helen Haugh, Timur Alexandrov, Thomas J. Roulet
+- [Family Political Embeddedness: A Double-Edged Sword For Entrepreneurial Entry in China](10.1177-01492063251405752.md) — Francesco Chirico, Wei Wang, Stephen X. Zhang
+- [Physical Disability in the Workplace: A Comprehensive Review and Unifying Framework](10.1177-01492063251406535.md) — Wyatt Lee, Ashley Yerves Roccapriore, Franz T. Lohrke et al.
+- [Social Media and Organizations: An Integrative Review and Future Research Directions](10.1177-01492063251411873.md) — Niken Putri, Michael Andreas Etter, Rhonda Kay Reger et al.
+- [Structural Choices at Alliance Formation: Accounting for Partner Asymmetry in Industry Distance](10.1177-01492063251410193.md) — Sergio Grove, Brian Curtis Fox, Rebecca Ranucci et al.
+- [A CEO-Driven Process Model of Firm Responsiveness to Secondary Stakeholder Demands: The Roles of CEO Values and Passion](10.1177-01492063261416425.md) — François Neville, G. Alessandra Rizzi, Jeffrey B. Lovelace
+- [Detachment and Attachment: A Dual-Pathway Model of Leader Succession Rituals](10.1177-01492063261419057.md) — Helen H. Zhao, Mo Wang, Yue Yuan et al.
+- [How Gender Diversity and Equality in R&D Departments Jointly Affect Firm-Level Innovation Through Innovation Capabilities](10.1177-01492063251407611.md) — Boris Lokshin, Christophe Boone, Corinne A. Post
+- [Organizations as Stages: A Dramaturgical Theory of the Societal Integration of Stigmatized Groups](10.1177-01492063261421506.md) — Jan Stephen Lodge, Wesley S. Helms, Thomas J. Roulet et al.
+- [Pulling the Trigger Hurts: How Family CEOs Use Sensemaking to Overcome Hesitancy to Dismiss Managers](10.1177-01492063261420822.md) — Nadine H. Kammerlander, Matthias Waldkirch, Reimar Belschner
+- [Qualitative Research on Incumbents’ Responses to Discontinuous Technologies: Distilling an Integrative Framework of Context](10.1177-01492063251404470.md) — Juan Carlos Rivera-Prieto, Friederike Hawighorst, Andreas König et al.
+- [When Overconfident CEOs Deliver Higher Returns: Evidence From Acquisition Waves](10.1177-01492063251397362.md) — Jun Xu, Jerayr M. Haleblian, Guoli Chen et al.
+- [“I Hold On”: How Country Music Songwriters Cope With the Precarity of Craft Work](10.1177-01492063251398783.md) — Katrin Marike Smolka, Pursey P. M. A. R. Heugens
+- [A Review of Systems Perspectives in Sustainability: How Systems Properties Convey Systems-Wide Dynamics](10.1177-01492063261417581.md) — Domenico Dentoni, Marija Roglić, Amanda Nicole Williams et al.
+- [Applicant Reactions to Criminal History Hiring: Stereotype Processes, Diversity Rationale, and Individual Difference](10.1177-01492063261429947.md) — Francisco Javier Moreno, Michael Addison Johnson, Terrance L. Boyd
+- [Controlling the Control Condition: A Critical Methodological Review of Control Conditions in Experimental Management Research](10.1177-01492063261424849.md) — Johannes Stark, Christian Tröster, Niels Van Quaquebeke
+- [From Judgment to Action: Toward a Behavioral Perspective on Legitimacy](10.1177-01492063261416429.md) — Moritz Gruban, Matthieu Légeret, Patrick Haack
+- [Leadership Behaviors: A Synthesis of Schools of Thought](10.1177-01492063261415816.md) — Thomas Fischer, George C. Banks, Leah Bourque
+- [Success and Failure in Blockchain-Based Interorganizational Ecosystems: A Governance Perspective](10.1177-01492063261420752.md) — Marvin Hanisch, Pim Roozen, Vasileios Theodosiadis
+- [Venture Exits: A Review and Future Research Agenda](10.1177-01492063261421962.md) — Petrit Ademi, Joseph J. Cabral, Suho Han et al.
+- [A Sensemaking Model of Investor Reactions to CEO Achievement Expression](10.1177-01492063261436831.md) — Andrew Li, Shih‐Chi Chiu, Dejun Tony Kong et al.
+- [Flattening the Baby Bump: An Interdisciplinary Review of Gendered Return-to-Work Decisions After Childbirth](10.1177-01492063261429932.md) — Anna Katharina Bader, Juliet Kele, Jana Oehmichen
+- [Generative AI Models as Wicked Resources: A Dynamic Perspective on Resource Governance](10.1177-01492063261434193.md) — Alptegin Albayraktaroğlu, Aybike Mergen, Çağla Güven
+- [How Boards Use Competitor CEO Awards to Interpret Firm Performance in CEO Dismissal Decisions](10.1177-01492063261436351.md) — Jingyu Li, Steven Boivie, Yi Yang
+- [Identifying and Using Nonlinear and Interactive Control Variables](10.1177-01492063261431571.md) — Andreas Salmen, Diemo Urbig, Herman Aguinis
+- [Is My Boss Gaslighting Me? Uncovering the Nomological Network of Gaslighting In Leader-Employee Relationships](10.1177-01492063261426014.md) — Babatunde Ogunfowora, Joshua Steven Bourdage
+- [Measuring Stakeholder Theory Mindsets: Development and Validation of a Measurement Scale](10.1177-01492063261438089.md) — Jacob Hörisch, Laura Ackermann, Stefan Schaltegger et al.
+- [Seeking, Shaping, Becoming: A Scoping Review of the Organizational Futures Literature](10.1177-01492063261429051.md) — Sanjay Jain, Habib A. Islam, Matthew R. Farrell et al.
+- [Social Support and Employee Mental Health: A Meta-Synthesis and Theoretical Framework](10.1177-01492063261433560.md) — Nathan A. Black, Ekonkar Kaur, Misha Mariam et al.
+- [Think Before You Speak: Sensemaking and Sensegiving in New CEOs’ Strategic Communications with the Capital Market](10.1177-01492063261433557.md) — Michelle Lang, Jan Christoph Hennig, Joseph S. Harrison et al.
+- [Where Do Transitioning Executives Go? Exploring Demand-Side and Supply-Side Drivers of Destination Rivalry](10.1177-01492063261428060.md) — Joseph S. Harrison, Ryan Adam Krause, René M. Bakker et al.
+- [A Fish Rots from the Head Down: How Founders Lead Startup Fraud](10.1177-01492063261444594.md) — Janine Crivelli, Manuel Heß, Dean A. Shepherd et al.
+- [A Watched Blossom Seldom Blooms: Board Interlocks and Digital Business Model Innovation](10.1177-01492063261446895.md) — Fangyi Liu, Jingtao Yi, Liang Chen
+- [Conflict-Situated Cooperation: How Israeli and Palestinian IT Professionals Give Meaning to Cooperating Under Ethnonational Conflict](10.1177-01492063261443476.md) — Pieter de Wit, Christopher M. J. Wickert, Ali Aslan Gümüşay
+- [How Racioethnic Equity Contributes To Organizational Functioning](10.1177-01492063261446904.md) — Larissa R. Garcia, Kristi B. Hatter, Derek R. Avery et al.
+- [Long-Term Organizational Growth Following Disasters: The Role of Collective Empathy](10.1177-01492063261436832.md) — Lucrezia Nava, Kenichi Matsuno, Daniel Beunza
+- [Practically Relevant: Reevaluating the “Relevance Problem” Through a Review of Practical Turnover Recommendations](10.1177-01492063261436833.md) — Carl P. Maertz, Paula Ann Kincaid, Julie Irene Hancock et al.
+- [The Swaying Power of Business: Inconsistent Social Actions and Mitigating Mechanisms in Corporate Foundations](10.1177-01492063261442445.md) — Ruiqian Xu, Eric Yanfei Zhao, Dongning Yang
+- [There’s More Than Meets the Eye: Assessing the Impact of Immigrants on Firm Environmental Performance](10.1177-01492063261442451.md) — Narae Lee, Heli C. Wang
+- [Bridging the Gap: An Integrative Review of Research on Veterans’ Transition to the Civilian Workforce](10.1177-01492063261456641.md) — John P. Jasionowicz, María del Carmen Triana, Timothy J. Vogus et al.
+- [Crises Unbound: Institutions, Occupational Groups, and the Construction of Omnicrises](10.1177-01492063261448817.md) — Gerardo Patriotta, Maxim Voronov
+- [Leveraging the Reputation of Being Socially Responsible: Evidence from Firms’ Online Job Postings](10.1177-01492063261448457.md) — Qiang Li, Bingyi Qin, Wenfeng Wang et al.
+- [Rewriting the Imprint: How #MeToo Led CEOs From Male-Dominant Cultures to Increase Gender Equality](10.1177-01492063261449761.md) — Michael Juergen Mueller, Taco H. Reus
+- [Robustness Analysis in Quantitative Management Research: A Review and Recommendations](10.1177-01492063261440210.md) — Shuai Yuan, Deanne N. Den Hartog, Y Liu et al.
+- [Shift Happens During Change: Appraisal Shifts and Employee Proactive Support for Organizational Change](10.1177-01492063261449752.md) — Rouven Kanitz, Leander De Schutter, Julia Backmann et al.
+- [Shining a Light on Dark Money in Corporate Politics: Unveiling CEO Ideology’s Influence on Corporate Political Transparency](10.1177-01492063261442455.md) — Mirzokhidjon Abdurakhmonov, Amy Ingram, Jason W. Ridge
+- [To Compete From Within: The Competitive Dynamics of Resource Bundling](10.1177-01492063261448465.md) — Reha Karadag, Danny Miller, Ming-Jer Chen
+- [“All Hands on Deck” or “Hands off the Tiller”? Linking Understaffing and Organizational Citizenship Behaviors](10.1177-01492063261453875.md) — Winny Shen, Shani Pindek, Jiawei Zheng et al.
+- [A Certainty Perspective on Ethical Leadership: Meta-Analytic and Field Studies of Counteracting Mechanisms and a Boundary Condition for Employee Creativity](10.1177-01492063261452157.md) — M Zhang, Chu‐Ding Ling, Jinlong Zhu et al.
+- [A Multidimensional Model of Entrepreneurial Career Success: A Literature Review and Research Agenda](10.1177-01492063261464515.md) — Maria S. Tamontseva, Scott E. Seibert, Jos Akkermans et al.
+- [Bodily Data Control, Human Agency Threats, and Job Insecurity](10.1177-01492063261457329.md) — Jayson Killoran, Andrew Park, Jasmin Manseau et al.
+- [Digital Institutions and Occupational Fraud](10.1177-01492063261461518.md) — Tingting Rachel Chung, Pratyush Nidhi Sharma, Chih‐Chen Lee et al.
+- [Entrepreneurial Subjective Ambivalence and Venture Idea Revision](10.1177-01492063261461512.md) — Andreea Noemi Kiss, Naomi Beth Rothman, Willy Das et al.
+- [Make the Alliance Personal: A Dependence Framework of Managerial Personal Tie Activation in Alliance Management](10.1177-01492063261463168.md) — Han Jiang, Xuan Sun, Yi Peng
+- [Making Words Count: Computational Linguistics in Management Research](10.1177-01492063261465289.md) — Joseph Simpson, Richard A. Hunt, David Matthew Townsend et al.
+- [Movements and Main Street: The Interplay Between Social Movement Framing and Small Businesses’ Responses](10.1177-01492063261461210.md) — Ace  M. Beorchia, Timothy G. Pollock, David Gras
+- [Newcomers Flying Solo: Why, How, and for Whom Perceived Experience Creates Adjustment Challenges](10.1177-01492063261456644.md) — Alex L. Rubenstein, Feiyue Chen, John D. Kammeyer‐Mueller et al.
+- [The Anatomy of Earnings Conference Calls: An Integrative Framework for Management Research](10.1177-01492063261464503.md) — Matthew Paul Mount, Gökhan Ertug, Wei Shi et al.
+- [The Impact of Strategic Leaders’ International Experience on Organizations: An Integrative Review and Multilevel Framework](10.1177-01492063261465642.md) — Fei Qin, Klaus E. Meyer, Sabina Nielsen
+- [Women’s Entrepreneurship in Multi-Level Contexts: A Review and Research Agenda](10.1177-01492063261459096.md) — Yinan Wang, Liyan Wang
+- [Bittersweet Symphony: A Music Theory Approach to Stakeholder Dissonance and Value Creation](10.1177-01492063261469450.md) — Skyler Dana Clark-Hamel, Lena Bischoff, Zhongyuan Sun
+- [Countering Organizational Rigidity Through Operational Resource Bundling: Integrating Resource Orchestration and Dynamic Capabilities](10.1177-01492063261471061.md) — Catherine Grace Collins, Cristina B. Gibson, Martijn van der Kamp
+- [How Followers Respond to Leader Differentiation: The Importance of Considering All Leader Differentiation Properties](10.1177-01492063261467674.md) — Yuchuan Liu, Gary J. Greguras
+- [O*NET Plus: A Review and Organizing Framework Extending O*NET’s Content Model in Management Research](10.1177-01492063261449793.md) — Gavin Joseph Williamson, Emily D. Campion, Janelle Bremer
+- [Survival Is Triumph Enough: Rhythmic Resilience Amid Chronic Adversity and Acute Shocks](10.1177-01492063261468322.md) — Ramzi Fathallah, Trenton Alma Williams, Jay Joseph
+- [Understanding the Individual-Level Consequences of Strikes: A Systematic Review and Future Research Directions](10.1177-01492063261466952.md) — Denise Vesper, Cornelius J. König
+- [Beyond Good and Bad: Understanding the Contradictory Effects of Positive Leadership Behavior and Negative Leadership Behavior](10.1177-01492063261481739.md) — Haoying Xu, Xing Wang, Daan van Knippenberg
+- [Passing on Talent: A Generativity Perspective on the Effects of Perceived Overqualification Among Older Employees](10.1177-01492063261480030.md) — Jia Yu, Deshani Buddhika Ganegoda, Chao Ma
+- [The Networks of Others: A Model of Secondhand Brokerage and its Effects on Employee Innovation](10.1177-01492063261480612.md) — Rohit Subhash Piplani, Travis J. Grosser
+- [To Settle or Not to Settle: Defending Firm Reputation in Litigation Response](10.1177-01492063261487124.md) — Fei Li, He Gao, Qi Zhu et al.
+- [A Moral Foundations Perspective on CEO Political Ideology](10.1177-01492063261489261.md) — Moritz Appels, Marc Kowalzick, Michael Woywode
+- [Competitive Dormancy in Interfirm Rivalry: Consequences for Rival Actions](10.1177-01492063261492636.md) — Tianxu Chen, Jianhong Chen, Lingling Pan et al.
+- [Transaction Hazards Through Ideological Filters: How CEO Political Ideology Influences Vertical Integration Decisions](10.1177-01492063261487117.md) — Holly Loncarich, Mirzokhidjon Abdurakhmonov, Madison Lee Schnacker
+- [Winning at Defense by Playing Offense: Discrediting by Target Firms in Activist Hedge Fund Campaigns](10.1177-01492063261479303.md) — Matthias F. Brauer, Marc J. Mertens, Louis Vandepoele
+- [“The Minimum Wage Is the Maximum Wage”: How Goal Replacement Perpetuates Means–Ends Decoupling](10.1177-01492063261487366.md) — Satwant Dahiya, Christian Busse
+- [Breaking Gender Norms: A Dynamic Perspective on Entering Gender-Atypical Occupations](10.1177-01492063261506258.md) — Sophie Johanna Moser, Florian Kunze
+- [Cognitive Ambidexterity: Balancing Algorithmic Efficiency and Contextual Judgement in AI-Enabled Decision Systems](10.1177-01492063261501111.md) — Tahir Abbas Syed
+- [Examining Negative Asymmetry in Employee Social Networks: A Meta-Analysis](10.1177-01492063261495910.md) — Kameron M. Carter, Hamed Ghahremani, Eean R. Crawford et al.
+- [It’s a System: Shareholder Activism, Corporate Harm, and the Role of Regulators, NGOs, and Media](10.1177-01492063261481752.md) — Mark R. DesJardine, Jinyuan Song, Yifan Wei
+- [Multimarket Contact and Long-Term Oriented Language in Competition](10.1177-01492063261494471.md) — He Gao, Tieying Yu, Hyun‐Soo Woo et al.
+- [Stakeholder Governance](10.1177-01492063261492634.md) — Romain Boulongne, Ryan Federo, Ruth V. Aguilera et al.
+- [Why Time Management Leads to Well-Being (and Performance)](10.1177-01492063261499657.md) — Brad Aeon
+- [Driving Violence or Building Peace: A Dynamic Role Framework of Business in Conflict Settings](10.1177-01492063261503495.md) — Maria Teresa Uribe-Jaramillo, Jay Joseph, François Maon et al.
+- [Explaining the Impact of Pay Transparency on Negative Peer-Directed Behavior: The Role of Social Mindfulness](10.1177-01492063261508015.md) — Ilanit SimanTov-Nachlieli, Peter Bamberger
+- [From Harm to Harmony? Epistemic Dominance and the Uneven Landscape of Moral Repair](10.1177-01492063261503491.md) — Wim Van Lent, Jordi Vives-Gabriel, Imran Chowdhury et al.
+- [Organizational-Level Occupational Health Interventions: A Systematic Review Using the Content-Context-Process-Outcome Framework](10.1177-01492063261505776.md) — Lixin Jiang, Xiaohong (Violet) Xu, Michael Ford et al.
+- [The Ambiguity of Meaningful Work: Exploring Multiple Self–Other Dynamics in a Non-Western Context](10.1177-01492063261507999.md) — Mai Chi Vu, Ziyun Fan
+- [The Double Bind of Empowering Leadership: When Prosocially Motivated Leaders Worry About Their Reputation](10.1177-01492063261508011.md) — Martin Buss, Eric Kearney
+- [When Public Identity Expression Prompts Premature Identity Completion: Self-Reflective Job Titles, Race, and Leadership Emergence](10.1177-01492063261501921.md) — Tyree D. Mitchell, Bryan P. Acton, Patrick Coyle et al.
+
+[← 返回 Journal of Management](..)
