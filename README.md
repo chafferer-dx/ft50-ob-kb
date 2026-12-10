@@ -45,20 +45,34 @@ scripts/                        采集与生成脚本
 # 1. 采集元数据（增量：已有数据按 DOI 合并更新）
 python scripts/collect_metadata.py --all
 
-# 2. 生成知识库 markdown
-python scripts/build_kb.py
+# 2. 补摘要 + 抓 OA 全文（可选但推荐）
+python scripts/enrich_abstracts.py --all --recent
+python scripts/fetch_fulltext.py --all
 
-# 3. 提交推送 → GitHub Actions 自动构建 Pages + Pagefind 索引
+# 3. 生成知识库 markdown + 静态 HTML + 搜索索引
+python scripts/build_kb.py
+python scripts/build_site.py
+python scripts/_install_pagefind.py   # 首次运行
+.tools/pagefind.exe --site .          # 生成 pagefind/ 索引
+
+# 4. 提交推送 → GitHub 经典 Pages 直出（无需构建）
 git add -A && git commit -m "update kb" && git push
 ```
 
-搜索入口即仓库的 GitHub Pages 首页。订阅论文全文：点论文页的 DOI 链接，
-在校园网（或学校 VPN）内打开即可在线阅读/下载。
+> 也可以直接 `python scripts/update.py` 完成 1–3 的采集与建库步骤，再手动跑
+> pagefind 与 git push。
+
+搜索入口即仓库的 GitHub Pages 首页（[chafferer-dx.github.io/ft50-ob-kb](https://chafferer-dx.github.io/ft50-ob-kb/)）。
+订阅论文全文：点论文页的 DOI 链接，在校园网（或学校 VPN）内打开即可在线阅读/下载。
+
+> 附：`.github/workflows/deploy-pages.yml` 为可选的 GitHub Actions 自动部署方案
+> （每月自动拉新 + Jekyll + Pagefind），启用前需先 `gh auth refresh -h github.com -s workflow` 补
+> workflow 权限，并删除根目录的 `.nojekyll`、把 Pages 构建方式改为 Actions。
 
 ## 增量更新
 
-- 手动：`python scripts/collect_metadata.py --all --from-date <上次更新日期>` 后重新 build、push。
-- 自动：可在 GitHub Actions 加定时任务，或在本机用 DSH 定时任务每月触发一次。
+- 手动：`python scripts/update.py` + 本地 pagefind + push（见上）。
+- 自动（可选）：启用 GitHub Actions 工作流后每月 1 日自动拉新并部署（见上附注）。
 
 ## 数据来源与许可
 

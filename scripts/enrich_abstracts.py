@@ -48,11 +48,18 @@ def main():
     parser = argparse.ArgumentParser(description="摘要补全（Semantic Scholar）")
     parser.add_argument("--limit", type=int, help="最多处理 N 篇")
     parser.add_argument("--all", action="store_true")
+    parser.add_argument("--recent", action="store_true",
+                        help="仅处理近一年论文（增量更新用）")
     args = parser.parse_args()
+
+    import datetime
+    recent_year = datetime.date.today().year - 1
 
     rows = [json.loads(l) for l in PAPERS_PATH.read_text(encoding="utf-8").splitlines() if l.strip()]
     missing = [r for r in rows if not r.get("abstract")]
-    print("缺摘要论文: %d / %d" % (len(missing), len(rows)))
+    if args.recent:
+        missing = [r for r in missing if (r.get("year") or 0) >= recent_year]
+    print("缺摘要论文: %d / %d（recent=%s）" % (len(missing), len(rows), args.recent))
 
     got_abstract = got_tldr = not_found = 0
     n = 0

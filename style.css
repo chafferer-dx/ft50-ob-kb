@@ -1,0 +1,21 @@
+body {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 20px 60px;
+    font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+    line-height: 1.7;
+    color: #1f2328;
+}
+.crumbs { font-size: 13px; color: #57606a; margin-bottom: 8px; }
+.crumbs a { color: #0969da; text-decoration: none; }
+h1 { font-size: 26px; border-bottom: 1px solid #d8dee4; padding-bottom: 8px; }
+h2 { font-size: 20px; margin-top: 28px; }
+a { color: #0969da; }
+table { border-collapse: collapse; margin: 12px 0; width: 100%; }
+th, td { border: 1px solid #d0d7de; padding: 6px 10px; text-align: left; font-size: 14px; }
+th { background: #f6f8fa; }
+blockquote { border-left: 4px solid #d0d7de; margin: 12px 0; padding: 4px 14px; color: #57606a; background: #f6f8fa; }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+code { background: #eff1f3; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+.pagefind-ui__search-input { width: 100%; }

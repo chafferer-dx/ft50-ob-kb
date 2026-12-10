@@ -3,6 +3,7 @@ _site/
 .jekyll-cache/
 .pagefind/
 .deps/
+.tools/
 fulltext/.tmp/
 .tmp-pip/
 acl-out/

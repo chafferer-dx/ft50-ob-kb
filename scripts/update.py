@@ -27,6 +27,7 @@ if __name__ == "__main__":
     except Exception:
         pass
     run("collect_metadata.py", "--all")
+    run("enrich_abstracts.py", "--all", "--recent")
     run("fetch_fulltext.py", "--all")
     run("build_kb.py")
     print("\n更新完成。提交并推送以部署：git add -A && git commit -m update && git push")
