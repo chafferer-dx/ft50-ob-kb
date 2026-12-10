@@ -1,0 +1,41 @@
+---
+title: FT50 · OB 文献知识库
+---
+
+<link href="{{ '/pagefind/pagefind-ui.css' | relative_url }}" rel="stylesheet">
+<script src="{{ '/pagefind/pagefind-ui.js' | relative_url }}"></script>
+
+# FT50 · OB 文献知识库
+
+收录 FT50 期刊中 OB/OBHR 方向的 8 本核心期刊（2021 年至今）：
+Academy of Management Journal、Academy of Management Review、Administrative Science Quarterly、
+Organization Science、Journal of Applied Psychology、Organizational Behavior and Human Decision
+Processes、Journal of Management、Personnel Psychology。
+
+元数据与摘要全收录；OA 论文附全文提取文本；订阅论文通过 DOI 链接在校内图书馆阅读。
+
+<div id="search"></div>
+<script>
+window.addEventListener('DOMContentLoaded', function () {
+    new PagefindUI({
+        element: "#search",
+        showSubResults: true,
+        baseUrl: "{{ '/pagefind/' | relative_url }}"
+    });
+});
+</script>
+
+## 期刊一览
+
+| 期刊 | 论文数 | 有摘要 | OA |
+|---|---|---|---|
+| [Academy of Management Journal](papers/academy-of-management-journal/) | 431 | 412 | 158 |
+| **合计** | **431** | **412** | **158** |
+
+## 使用说明
+
+- **关键词搜索**：上方搜索框，覆盖标题、摘要、主题标签、作者、关键词（OA 论文另含全文）。
+- **分类浏览**：[按期刊浏览](papers/)，再按年份、论文逐层进入。
+- **全文获取**：OA 论文直接打开全文链接；订阅论文点击 DOI，在中大图书馆（校内 IP/VPN）内在线阅读或下载。
+
+*数据来源：Crossref + OpenAlex。更新方式：运行 `scripts/collect_metadata.py --all` 与 `scripts/build_kb.py`。*

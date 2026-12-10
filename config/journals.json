@@ -1,0 +1,17 @@
+{
+  "from_date": "2021-01-01",
+  "contact_email": "researcher@example.com",
+  "_comment_email": "请把 contact_email 换成你的真实邮箱，Crossref/OpenAlex 的 polite pool 会给予更宽松的限流",
+  "journals": [
+    {"name": "Academy of Management Journal", "issn": "0001-4273", "include": true},
+    {"name": "Academy of Management Review", "issn": "0363-7425", "include": true},
+    {"name": "Administrative Science Quarterly", "issn": "0001-8392", "include": true},
+    {"name": "Organization Science", "issn": "1047-7039", "include": true},
+    {"name": "Journal of Applied Psychology", "issn": "0021-9010", "include": true},
+    {"name": "Organizational Behavior and Human Decision Processes", "issn": "0749-5978", "include": true},
+    {"name": "Journal of Management", "issn": "0149-2063", "include": true},
+    {"name": "Personnel Psychology", "issn": "0031-5826", "include": true},
+    {"name": "Organization Studies", "issn": "0170-8406", "include": false},
+    {"name": "Journal of Management Studies", "issn": "0022-2380", "include": false}
+  ]
+}

@@ -1,0 +1,87 @@
+---
+title: "Academy of Management Journal · 2022"
+---
+
+# Academy of Management Journal · 2022
+
+共 77 篇
+
+- [Addressing Performance Tensions in Multiteam Systems: Balancing Informal Mechanisms of Coordination within and between Teams](10.5465-amj.2019.1043.md) — Jonathan C. Ziegert, Andrew Pierce Knight, Christian J. Resick et al.
+- [Applying Coleman’s Boat in Management Research: Opportunities and Challenges in Bridging Macro and Micro Theory](10.5465-amj.2022.4001.md) — Amanda P. Cowen, Floor A. Rink, Ilya R. P. Cuypers et al.
+- [Glue or Gasoline? The Role of Interorganizational Linkages in the Occurrence and Spillover of Competitive Wars](10.5465-amj.2019.0525.md) — Tieying Yu, Wei Guo, Javier Gimeno et al.
+- [Here Comes the Sun: The Impact of Incidental Contextual Factors on Entrepreneurial Resource Acquisition](10.5465-amj.2019.0128.md) — Gary Dushnitsky, Sayan Sarkar
+- [How Global Leaders Gain Power through Downward Deference and Reduction of Social Distance](10.5465-amj.2019.0531.md) — Tsedal B. Neeley, B. Sebastian Reiche
+- [Joining Forces: How Can Founding Members’ Prior Experience Variety and Shared Experience Increase Startup Survival?](10.5465-amj.2018.1386.md) — Florence E M Honore
+- [Longing for the Road Not Taken: The Affective and Behavioral Consequences of Forgone Identity Dwelling](10.5465-amj.2019.0746.md) — Rachel Burgess, Jason A. Colquitt, Erin Cooke Long
+- [OMG! My Boss Just Friended Me: How Evaluations of Colleagues’ Disclosure, Gender, and Rank Shape Personal/Professional Boundary Blurring Online](10.5465-amj.2018.0755.md) — Nancy P. Rothbard, Lakshmi Ramarajan, Ariane Ollier‐Malaterre et al.
+- [Regulating Top Managers’ Emotions during Strategy Making: Nokia’s Socially Distributed Approach Enabling Radical Change from Mobile Phones to Networks in 2007–2013](10.5465-amj.2019.0865.md) — Timo Olavi Vuori, Quy Nguyen Huy
+- [The Distinct Effects of Wealth- and CSR-Oriented Shareholder Unrest on CEO Career Outcomes: A New Lens on Settling Up and Executive Job Demands](10.5465-amj.2019.1346.md) — Michelle K. Lee, Abhinav Gupta, Donald C. Hambrick
+- [There Is a Time to Be Creative: The Alignment between Chronotype and Time of Day](10.5465-amj.2019.0020.md) — Jana Kühnel, Ronald Bledow, Markus Kiefer
+- [What Changes after Women Enter Top Management Teams? A Gender-Based Model of Strategic Renewal](10.5465-amj.2018.1039.md) — Corinne A. Post, Boris Lokshin, Christophe Boone
+- [“I Go Here…But I Don’t Necessarily Belong”: The Process of Transgressor Reintegration in Organizations](10.5465-amj.2019.0251.md) — Erin Frey
+- [Big Fish versus Big Pond? Entrepreneurs, Established Firms, and Antecedents of Tie Formation](10.5465-amj.2018.1197.md) — Riitta Katila, Henning Piezunka, Philipp Reineke et al.
+- [From the Editors—Insights on How We Try to Show Empathy, Respect, and Inclusion in AMJ](10.5465-amj.2022.4002.md) — Elizabeth Eve Umphress, Floor A. Rink, Cindy P. Muir et al.
+- [How Other- and Self-Compassion Reduce Burnout through Resource Replenishment](10.5465-amj.2019.0493.md) — Kira Schabram, Yu Tse Heng
+- [Identity–Society (Mis)Alignment and the Instrumentalization of Firm Creation: Creative Destruction and Creative Reconstruction](10.5465-amj.2019.0754.md) — Shirah Eden Foy, Marc B. Gruber
+- [No Change Is an Island: How Interferences between Change Initiatives Evoke Inconsistencies That Undermine Implementation](10.5465-amj.2019.0413.md) — Rouven Kanitz, Quy Nguyen Huy, Julia Backmann et al.
+- [Pumping the Brakes: Examining the Impact of CEO Political Ideology Divergence on Firm Responses](10.5465-amj.2019.1131.md) — Matthew Semadeni, M. K. Chin, Ryan Adam Krause
+- [Strategic Nepotism in Family Director Appointments: Evidence from Family Business Groups in South Korea](10.5465-amj.2018.1418.md) — Seung‐Hwan Jeong, Heechun Kim, Hicheon Kim
+- [The Fragility of Experts: A Moderated-Mediation Model of Expertise, Expert Identity Threat, and Overprecision](10.5465-amj.2019.0899.md) — Sanghoon Kang, Jerry W. Kim
+- [The Past Is Prologue? Venture-Capital Syndicates’ Collaborative Experience and Start-Up Exits](10.5465-amj.2019.1312.md) — Dan Jun Wang, Emily Cox Pahnke, Rory Morgan McDonald
+- [Too Much on the Plate? How Executive Job Demands Harm Firm Innovation and Reduce Share of Exploratory Innovations](10.5465-amj.2019.0334.md) — David H. Zhu, Liangding Jia, Fei Li
+- [Top Management Team Experiential Variety, Competitive Repertoires, and Firm Performance: Examining the Law of Requisite Variety in the 3D Printing Industry (1986–2017)](10.5465-amj.2019.0734.md) — Brian Curtis Fox, Zeki Şimşek, Ciarán Heavey
+- [Which Ideas for Change Are Endorsed? How Agentic and Communal Voice Affects Endorsement Differently for Men and for Women](10.5465-amj.2019.0492.md) — Elizabeth J. McClean, Sijun Kim, Tomás R. Martinez
+- [“I” Am Affirmed, but Are “We”? Social Identity Processes Influencing Refugees’ Work Initiative and Community Embeddedness](10.5465-amj.2020.0033.md) — John M. Schaubroeck, Özgür Demirtaş, Ann C. Peng et al.
+- [From Sheltered to Included: The Emancipation of Disabled Workers from Benevolent Marginalization](10.5465-amj.2020.1689.md) — Patricia Helena Hein, Shahzad Shaz Ansari
+- [From the Editors—Joining Societal Conversations on Management and Organizations](10.5465-amj.2022.4003.md) — László Tihanyi, Jennifer A. Howard-Grenville, Katherine Ann DeCelles
+- [Investing In Communities: Forging New Ground in Corporate Community Codevelopment through Relational and Psychological Pathways](10.5465-amj.2020.1664.md) — Cristina B. Gibson
+- [Living Up to the Hype: How New Ventures Manage the Resource and Liability of Future-Oriented Visions within the Nascent Market of Impact Investing](10.5465-amj.2020.1583.md) — Danielle M. Logue, Matthew G. Grimes
+- [Prosocial Occupations, Work Autonomy, and the Origins of the Social Class Pay Gap](10.5465-amj.2020.1564.md) — Ray Tsai Fang, András Tilcsik
+- [Remaking Capitalism: The Strength of Weak Legislation in Mobilizing B Corporation Certification](10.5465-amj.2020.1688.md) — David S. Lucas, Matthew G. Grimes, Joel Gehman
+- [The Impostor Phenomenon Revisited: Examining the Relationship between Workplace Impostor Thoughts and Interpersonal Effectiveness at Work](10.5465-amj.2020.1627.md) — Basima A. Tewfik
+- [The Policy–People Gap: Decision-Makers Choose Policies That Favor Different Applicants than They Select When Making Individual Decisions](10.5465-amj.2020.1740.md) — David Mauricio Munguia Gomez, Emma Edelman Levine
+- [To Catch a Predator: The Lived Experience of Extreme Practices](10.5465-amj.2020.1492.md) — Mark de Rond, Jaco Lok, Adrian Marrison
+- [Upward Mobility, the Cleft Habitus, and Speaking Up: How Class Transitions Relate to Individual and Organizational Antecedents of Voice](10.5465-amj.2020.1550.md) — Sean Martín, Spencer Huber Harrison
+- [When Conscientious Employees Meet Intelligent Machines: An Integrative Approach Inspired by Complementarity Theory and Role Theory](10.5465-amj.2020.1516.md) — Pok Man Tang, Joel Koopman, Shawn T. McClean et al.
+- [“Am I Next?” The Spillover Effects of Mega-Threats on Avoidant Behaviors at Work](10.5465-amj.2020.1657.md) — Angelica Leigh, Shimul Melwani
+- [“Invisible” Discrimination: Divergent Outcomes for the Nonprototypicality of Black Women](10.5465-amj.2020.1623.md) — Rebecca Ponce de Leon, Ashleigh Shelby Rosette
+- [Forming Entrepreneurial Teams: Mixing Business and Friendship to Create Transactive Memory Systems for Enhanced Success](10.5465-amj.2020.0393.md) — Moran Lazar, Ella Miron‐Spektor, Gilad Chen et al.
+- [How Do Investors Evaluate Past Entrepreneurial Failure? Unpacking Failure Due to Lack of Skill versus Bad Luck](10.5465-amj.2018.0579.md) — Diego Zunino, Gary Dushnitsky, Mirjam van Praag
+- [How Work Orientation Impacts Objective Career Outcomes via Managerial (Mis)perceptions](10.5465-amj.2020.0841.md) — Yuna Cho, Winnie Yun Jiang
+- [Network Stability: The Role of Geography and Brokerage Structure Inequity](10.5465-amj.2020.0903.md) — Pankaj Kumar, Akbar Zaheer
+- [Paradox Peers: A Relational Approach to Navigating a Business–Society Paradox](10.5465-amj.2019.0616.md) — Vontrese Deeds Pamphile
+- [Ritual Work and the Formation of a Shared Sense of Meaningfulness](10.5465-amj.2018.0854.md) — Douglas A. Lepisto
+- [Stranger Leaders: A Theory of Marginal Leaders’ Conception of Learning in Organizations](10.5465-amj.2019.0162.md) — Gianpiero Petriglieri, Annie Peshkam
+- [The Analogical Construction of Stigma as a Moral Dualism: The Case of the Fossil Fuel Divestment Movement](10.5465-amj.2018.0615.md) — George Ferns, Aliette Lambert, Maik Günther
+- [The Push and Pull of Attaining CEO Celebrity: A Media Routines Perspective](10.5465-amj.2020.0435.md) — Jeffrey B. Lovelace, Jonathan Nicholas Bundy, Timothy G. Pollock et al.
+- [The Use of Strategic Noise in Reactive Impression Management: How Do Market Reactions Matter?](10.5465-amj.2018.1054.md) — Jing Jin, Haiyang Li, Robert E. Hoskisson
+- [Who Will Stay When Crisis Strikes? Venture Capitalist Threat-Defiant Learning Response to Ventures in Crisis](10.5465-amj.2019.1402.md) — Miranda J. Welbourne Eleazar, Haemin Dennis Park
+- [“Who Are You Going to Call?” Network Activation in Creative Idea Generation and Elaboration](10.5465-amj.2019.0333.md) — Pier Vittorio Mannucci, Jill E. Perry-Smith
+- [A Trojan Horse Inside the Gates? Knowledge Spillovers During Patent Litigation](10.5465-amj.2018.1181.md) — Kiran S. Awate, Mona Verma Makhija
+- [Enabling Rapid Financial Response to Disasters: Knotting and Reknotting Multiple Paradoxes in Interorganizational Systems](10.5465-amj.2019.0745.md) — Paula A. Jarzabkowski, Rebecca Bednarek, Konstantinos Chalkias et al.
+- [From the Editors—That’s Important, Interesting, and Generative: Winners of the AMJ 2021 Best Paper Award and 2022 Research Impact Award](10.5465-amj.2022.4005.md) — Jennifer A. Howard-Grenville, Gurneeta Vasudeva, Daphne W. Yiu
+- [Going Viral or Growing Like an Oak Tree? Towards Sustainable Local Development Through Entrepreneurship](10.5465-amj.2018.0041.md) — Suntae Kim, AJ Kim
+- [How Leaders with Divergent Visions Generate Novel Strategy: Navigating the Paradox of Preservation and Modernization in Swiss Watchmaking](10.5465-amj.2018.0764.md) — Ryan L. Raffaelli, Rich DeJordy, Rory Morgan McDonald
+- [Intersectionality in Intractable Dirty Work: How Mumbai Ragpickers Make Meaning of Their Work and Lives](10.5465-amj.2019.0125.md) — Dean A. Shepherd, Sally Maitlis, Vinit Parida et al.
+- [Overcoming Conflict Between Symmetric Occupations: How “Creatives” and “Suits” Use Gender Ordering in Advertising](10.5465-amj.2020.0806.md) — Sharon Koppman, Beth A. Bechky, Andrew C. Cohen
+- [Paradoxical Leadership and Innovation in Work Teams: The Multilevel Mediating Role of Ambidexterity and Leader Vision as a Boundary Condition](10.5465-amj.2017.1265.md) — Melody Jun Zhang, Yan Zhang, Kenneth S. Law
+- [Ruminating on What You Think of Me: A Grounded Model of Construed Image Work](10.5465-amj.2020.0963.md) — Trenton Alma Williams, Chad Murphy
+- [Surging Underdogs and Slumping Favorites: How Recent Streaks and Future Expectations Drive Competitive Transgressions](10.5465-amj.2019.1008.md) — Sarah Doyle, Nathan C. Pettit, Sijun Kim et al.
+- [The Highs and Lows of Hierarchy in Multiteam Systems](10.5465-amj.2020.0369.md) — James Garrett Matusik, Rebecca L. Mitchell, Nicholas A. Hays et al.
+- [When Do Outside CEOs Underperform? From a CEO-Centric to a Stakeholder-Centric Perspective of Post-Succession Performance](10.5465-amj.2018.1087.md) — Thomas J. Keil, Dovev Lavie, Stevo Pavićević
+- [When and Why Bias Suppression Is Difficult to Sustain: The Asymmetric Effect of Intermittent Accountability](10.5465-amj.2020.0441.md) — Brittany C. Solomon, Matthew E. K. Hall, Cindy P. Muir
+- [Advancing Reform: Embedded Activism to Develop Climate Solutions](10.5465-amj.2019.0769.md) — Todd Schifeling, Sara B. Soderstrom
+- [Bridge Supervision: Correlates of a Boss on the Far Side of a Structural Hole](10.5465-amj.2021.0676.md) — Ronald S. Burt, Song Wang
+- [Creating and Sustaining Stakeholder Emotional Resonance with Organizational Identity in Social Mission-Driven Organizations](10.5465-amj.2018.1143.md) — Saouré Kouamé, Taïeb Hafsi, David Oliver et al.
+- [Different Roots, Different Fruits: Gender-Based Differences in Cultural Narratives about Perceived Discrimination Produce Divergent Psychological Consequences](10.5465-amj.2020.0339.md) — Leigh Plunkett Tost, Ashley Elizabeth Hardin, Jacob W. Roberson et al.
+- [Fast or Slow: How Temporal Work Design Shapes Experienced Passage of Time and Job Performance](10.5465-amj.2019.1110.md) — Helen Hailin Zhao, Hong Deng, Rocky Peng Chen et al.
+- [From the Editors—Publishing Relevant and Trustworthy Empirical Research in AMJ: The 22nd Editorial Term during the COVID-19 Pandemic](10.5465-amj.2022.4006.md) — László Tihanyi
+- [It’s Not Always Sunny in Relationally Rich Jobs: The Influence of Negative Beneficiary Contact](10.5465-amj.2019.1288.md) — Jordan D. Nielsen, Amy E. Colbert
+- [Leader Perfectionism—Friend or Foe of Employee Creativity? Locus of Control as a Key Contingency](10.5465-amj.2019.0165.md) — Linna Xu, Zhi Liu, Ming Ji et al.
+- [Meaning, Mission, and Measurement: How Organizational Performance Measurement Shapes Perceptions of Work as Worthy](10.5465-amj.2019.0916.md) — Haley Allison Beer, Pietro G. Micheli, Marya Hill-Popper Besharov
+- [The Downside of CFO Function-Based Language Incongruity](10.5465-amj.2019.0943.md) — Cyril Taewoong Um, Shiau-Ling Guo, Fabrice Lumineau et al.
+- [The Grand Tour: The Role of Catalyzing Places for Industry Emergence](10.5465-amj.2019.1303.md) — Paolo Aversa, Emanuele Bianchi, Loris Gaio et al.
+- [The Social Aftershocks of Voice: An Investigation of Employees’ Affective and Interpersonal Reactions after Speaking Up](10.5465-amj.2019.1187.md) — David T. Welsh, Ryan Outlaw, Daniel W. Newton et al.
+- [When Helping Hurts Helpers: Anticipatory versus Reactive Helping, Helper’s Relative Status, and Recipient Self-Threat](10.5465-amj.2019.0049.md) — Dana Harari, Michael R. Parke, Jennifer Carson Marr
+
+[← 返回 Academy of Management Journal](..)

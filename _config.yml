@@ -1,0 +1,9 @@
+title: FT50 · OB 文献知识库
+markdown: GFM
+exclude:
+  - scripts
+  - config
+  - .github
+  - .gitignore
+  - README.md
+  - .jekyll-cache

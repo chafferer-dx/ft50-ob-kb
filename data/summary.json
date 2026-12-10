@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-10T11:40:15+0800",
+  "from_date": "2021-01-01",
+  "journals": [
+    {
+      "name": "Academy of Management Journal",
+      "issn": "0001-4273",
+      "crossref_total": 430,
+      "openalex_total": 439,
+      "merged_kept": 431,
+      "dropped": {
+        "conference-abstract": 1
+      },
+      "with_abstract": 412,
+      "oa_count": 158,
+      "by_year": {
+        "2021": 75,
+        "2022": 77,
+        "2023": 73,
+        "2024": 60,
+        "2025": 57,
+        "2026": 89
+      }
+    }
+  ],
+  "total": 431,
+  "with_abstract_total": 412,
+  "oa_total": 158
+}

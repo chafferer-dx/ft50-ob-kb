@@ -1,0 +1,85 @@
+---
+title: "Academy of Management Journal · 2021"
+---
+
+# Academy of Management Journal · 2021
+
+共 75 篇
+
+- [Distinguishing Voice and Silence at Work: Unique Relationships with Perceived Impact, Psychological Safety, and Burnout](10.5465-amj.2018.1428.md) — Elad Netanel Sherf, Michael R. Parke, Sofya Isaakyan
+- [Do the Hustle! Empowerment from Side-Hustles and Its Effects on Full-Time Work Performance](10.5465-amj.2018.0164.md) — Hudson Sessions, Jennifer D. Nahrgang, Manuel J. Vaulont et al.
+- [Gaining Legitimacy by Being Different: Optimal Distinctiveness in Crowdfunding Platforms](10.5465-amj.2018.0620.md) — Karl Taeuscher, Ricarda B. Bouncken, Robin N. Pesch
+- [How Temporal Focus Shapes the Influence of Executive Compensation on Risk Taking](10.5465-amj.2018.1470.md) — Mark R. DesJardine, Wei Shi
+- [Maintaining Strategic Ambiguity for Protection: Struggles over Opacity, Equivocality, and Absurdity around the Sicilian Mafia](10.5465-amj.2017.1086.md) — Giulia Cappellaro, Amelia Compagni, Eero Vaara
+- [Resource Dependence, Uncertainty, and the Allocation of Corporate Political Activity across Multiple Jurisdictions](10.5465-amj.2017.1258.md) — Trey Sutton, Richard A. Devine, Bruce T. Lamont et al.
+- [The Two Towers (or Somewhere in Between): The Behavioral Consequences of Positional Inconsistency across Status Hierarchies](10.5465-amj.2018.1091.md) — Jung‐Hoon Han, Timothy G. Pollock
+- [Too Unsafe to Monitor? How Board–CEO Cognitive Conflict and Chair Leadership Shape Outside Director Monitoring](10.5465-amj.2017.1256.md) — Dennis B. Veltrop, Pieter‐Jan Bezemer, Gavin John Nicholson et al.
+- [Turned Down and Taking Off? Rejection and Turnover in Internal Talent Markets](10.5465-amj.2018.1015.md) — Kathryn Dlugos, JR Keller
+- [Undertrusted, Overtrusted, or Just Right? The Fairness of (In)Congruence between Trust Wanted and Trust Received](10.5465-amj.2018.0334.md) — Michael D. Baer, Emma Laier Frank, Fadel Khalil Matta et al.
+- [Unpacking Firm External Dependence: How Government Contract Dependence Affects Firm Investments and Market Performance](10.5465-amj.2018.0067.md) — Mirzokhidjon Abdurakhmonov, Jason W. Ridge, Aaron Hill
+- [When Does Pay for Performance Motivate Employee Helping Behavior? The Contextual Influence of Performance Subjectivity](10.5465-amj.2018.1408.md) — Wei He, Shao‐Long Li, Jie Feng et al.
+- [Antecedents and Consequences of Employee and Asset Restructuring](10.5465-amj.2018.1013.md) — Wayne F. Cascio, Arjun Chatrath, Rohan Christie‐David
+- [Best Not to Know: Pay Secrecy, Employee Voluntary Turnover, and the Conditioning Effect of Distributive Justice](10.5465-amj.2019.0231.md) — Valeria Alterman, Peter A Bamberger, Mo Wang et al.
+- [Deploying Human Capital Resources: Accentuating Effects of Situational Alignment and Social Capital Resources](10.5465-amj.2019.0500.md) — Mikhail Alexander Wolfson, John E. Mathieu
+- [How Technological Overlap between Spinouts and Parent Firms Affects Corporate Venture Capital Investments in Spinouts: The Role of Competitive Tension](10.5465-amj.2018.0223.md) — Joonhyung Bae, Joon Mahn Lee
+- [How Voice Emerges and Develops in Newly Formed Supervisor–Employee Dyads](10.5465-amj.2018.0961.md) — Alex Ning Li, Subrahmaniam Tangirala
+- [Leading by Doing: Does Leading by Example Impact Productivity and Service Quality?](10.5465-amj.2018.0706.md) — Liat Eldor
+- [Lenient Reactions to Misconduct: Examining the Self-Conscious Process of Being Lenient to Others at Work](10.5465-amj.2018.0123.md) — Kate P. Zipay, Marie S. Mitchell, Michael D. Baer et al.
+- [Marriage of Unequals? Investment Quality Heterogeneity, Market Heat, and the Formation of Status-Asymmetric Ties in the Venture Capital Industry](10.5465-amj.2018.0969.md) — Pavel Ivanov Zhelyazkov, Adam Tatarynowicz
+- [Microfoundations of Framing: The Interactional Production of Collective Action Frames in the Occupy Movement](10.5465-amj.2018.1063.md) — Juliane Reinecke, Shahzad Shaz Ansari
+- [Salient Expectations? Incongruence across Capability and Integrity Signals and Investor Reactions to Organizational Misconduct](10.5465-amj.2018.0698.md) — Srikanth Paruchuri, Jung‐Hoon Han, Puneet Prakash
+- [Strength and Weakness in Numbers? Unpacking the Role of Prevalence in the Diffusion of Reverse Mergers](10.5465-amj.2018.0716.md) — Ivana Naumovska, Edward J. Zajac, Peggy M. Lee
+- [Workplace Interpersonal Capitalization: Employee Reactions to Coworker Positive Event Disclosures](10.5465-amj.2018.1339.md) — Trevor Watkins
+- [Employer–Employee Matching and Complementary Assets: The Role of Cross-Organization Collaborations](10.5465-amj.2019.0207.md) — Benjamin A. Campbell, Francesco Di Lorenzo, Valentina Tartari
+- [Institutional Intermediaries and Firm Choices in Response to Regulations](10.5465-amj.2016.0918.md) — Ning Liu
+- [Minimal and Adaptive Coordination: How Hackathons’ Projects Accelerate Innovation without Killing it](10.5465-amj.2017.0712.md) — Hila Lifshitz‐Assaf, Sarah Lebovitz, Lior Zalmanson
+- [Performance Benefits of Reciprocal Vicarious Learning in Teams](10.5465-amj.2018.0875.md) — Christopher G. Myers
+- [Political Dynamics in Organizational Identity Breach and Reconstruction: Findings from the Crisis in UNICEF Germany](10.5465-amj.2018.0821.md) — Claus D. Jacobs, Karin Kreutzer, Eero Vaara
+- [Publishing Original Research in AMJ: Advice to Prospective Authors](10.5465-amj.2021.4003.md) — László Tihanyi, Katherine Ann DeCelles
+- [Sizing Up Entrepreneurial Potential: Gender Differences in Communication and Investor Perceptions of Long-Term Growth and Scalability](10.5465-amj.2018.1417.md) — Laura Huang, Priyanka D. Joshi, Cheryl Jan Wakslak et al.
+- [Social Network and Temporal Myopia](10.5465-amj.2019.1026.md) — Sonja Opper, Ronald S. Burt
+- [The Use of Agency Workers Hurts Business Performance: An Integrated Indirect Model](10.5465-amj.2019.0392.md) — Liat Eldor, Peter H. Cappelli
+- [Understanding When and Why Cover-Ups Are Punished Less Severely](10.5465-amj.2018.1396.md) — Timothy Kundro, Samir Nurmohamed
+- [When Putting Work Off Pays Off: The Curvilinear Relationship between Procrastination and Creativity](10.5465-amj.2018.1471.md) — Jihae Shin, Adam M. Grant
+- [Who Will Board a Sinking Ship? a Firm–Director Interdependence Perspective of Mutual Selection between Declining Firms and Director Candidates](10.5465-amj.2018.0452.md) — Han Jiang, Jun Xia, Cynthia E. Devers et al.
+- [Why Activist Hedge Funds Target Socially Responsible Firms: The Reaction Costs of Signaling Corporate Social Responsibility](10.5465-amj.2019.0238.md) — Mark R. DesJardine, Emilio Marti, Rodolphe Durand
+- [Amplifying Voice in Organizations](10.5465-amj.2018.0621.md) — Kristin Bain, Tamar Admati Kreps, Nathan L. Meikle et al.
+- [Constraints and Opportunities of Stigma: Entrepreneurial Emancipation in the Sex Industry](10.5465-amj.2018.1166.md) — Trish Ruebottom, Madeline Toubiana
+- [Covering in Cover Letters: Gender and Self-Presentation in Job Applications](10.5465-amj.2018.1280.md) — Joyce C. He, Sonia K. Kang
+- [From the Editors—Improving the Transparency of Empirical Research Published in AMJ](10.5465-amj.2021.4004.md) — Katherine Ann DeCelles, Jennifer A. Howard-Grenville, László Tihanyi
+- [Getting the Picture Too Late: Handoffs and the Effectiveness of Idea Implementation in Creative Work](10.5465-amj.2019.1330.md) — Justin M. Berg, Alisa Yu
+- [Networks, Creativity, and Time: Staying Creative through Brokerage and Network Rejuvenation](10.5465-amj.2019.1209.md) — Giuseppe Soda, Pier Vittorio Mannucci, Ronald S. Burt
+- [Seeing the Glass as Half Full or Half Empty: The Role of Affect-Induced Optimistic and Pessimistic States on Justice Perceptions and Outcomes](10.5465-amj.2018.1282.md) — Edwyna Theresa Hill, Fadel Khalil Matta, Marie S. Mitchell
+- [Stakeholder Orientation and Divestiture Activity](10.5465-amj.2019.0627.md) — Emanuele Luca Maria Bettinazzi, Emilie R. Feldman
+- [Swift Sense of Community: Resourcing Artifacts for Rapid Community Emergence in a Temporary Organization](10.5465-amj.2019.0410.md) — Reut Livne‐Tarandach, Hooria Jazaieri
+- [The Double-Edged Sword of Leadership Task Transitions in Emergency Response Multiteam Systems](10.5465-amj.2019.0707.md) — Margaret M. Luciano, Virgil W. Fenters, Semin Park et al.
+- [The Hidden Cost of Prayer: Religiosity and the Gender Wage Gap](10.5465-amj.2019.1254.md) — Traci Sitzmann, Elizabeth M. Campbell
+- [Unpacking Political Ideology: CEO Social and Economic Ideologies, Strategic Decision-Making Processes, and Corporate Entrepreneurship](10.5465-amj.2019.1228.md) — M. K. Chin, Stephen X. Zhang, Asghar Afshar Jahanshahi et al.
+- [Balancing the Yin and Yang: TMT Gender Diversity, Psychological Safety, and Firm Ambidextrous Strategic Orientation in Chinese High-Tech SMEs](10.5465-amj.2019.0378.md) — Shi Tang, Sucheta Nadkarni, Liqun Wei et al.
+- [Clustering and Connectedness: How Inventor Network Configurations within Incumbent Firms Influence Their Assimilation and Absorption of New Venture Technologies](10.5465-amj.2018.0225.md) — Ji Youn Kim, H. Kevin Steensma, Ralph A. Heidl
+- [Customer Concentration, Executive Attention, and Firm Search Behavior](10.5465-amj.2017.0468.md) — Weiguo Zhong, Zhiming Ma, Tony W. Tong et al.
+- [From the Editors—Achieving Fit and Avoiding Misfit in Qualitative Research](10.5465-amj.2021.4005.md) — Jennifer A. Howard-Grenville, Andrew J. Nelson, Heather Ciara Vough et al.
+- [High Risk, Low Return (and Vice Versa): The Effect of Product Innovation on Firm Performance in a Transition Economy](10.5465-amj.2017.1311.md) — Xu Li, Freek Vermeulen
+- [Institutional Translation Gone Wrong: The Case of Villages for Africa in Rural Tanzania](10.5465-amj.2017.1089.md) — Laura Claus, Royston Greenwood, J. S. Mgoo
+- [Navigating Space for Personal Agency: Auxiliary Routines as Adaptations in Toxic Organizations](10.5465-amj.2019.0880.md) — William A. Kahn, Elizabeth D. Rouse
+- [Office Chitchat as a Social Ritual: The Uplifting Yet Distracting Effects of Daily Small Talk at Work](10.5465-amj.2018.1474.md) — Jessica Rae Methot, Emily Rosado-Solomon, Patrick E. Downes et al.
+- [The Dynamics of Framing: Image, Emotion, and the European Migration Crisis](10.5465-amj.2017.0510.md) — Janina Klein, John Amis
+- [The Effects of Racial Diversity Congruence between Upper Management and Lower Management on Firm Productivity](10.5465-amj.2019.0468.md) — Orlando C. Richard, María del Carmen Triana, Mingxiang Li
+- [Too Many Peas in a Pod? How Overlaps in Directors’ Local and Global Status Characteristics Influence Board Turnover in Newly Public Firms](10.5465-amj.2017.1144.md) — Abhijith G. Acharya, Timothy G. Pollock
+- [Who Should Become a Business School Associate Dean? Individual Performance and Taking on Firm-Specific Roles](10.5465-amj.2019.0555.md) — Jeffrey H. Dyer, David Kryscynski, Christopher Law et al.
+- [Zoning Out or Breaking Through? Linking Daydreaming to Creativity in the Workplace](10.5465-amj.2017.1283.md) — Markus Baer, Erik Dane, Héctor P. Madrid
+- [Distinct but Not Apart? Stigma Reduction and Cross-Industry Evaluative Spillovers: The Case of Medical Marijuana Legalization](10.5465-amj.2018.1460.md) — Ana M. Aranda, Raffaele Conti, Filippo Carlo Wezel
+- [From Grace to Violence: Stigmatizing the Medical Profession in China](10.5465-amj.2018.0715.md) — Milo Shaoqing Wang, Mia Raynard, Royston Greenwood
+- [From the Editors—Publishing Impactful Research in AMJ: Winners of the 2020 and 2021 Impact Awards](10.5465-amj.2021.4006.md) — Elizabeth Eve Umphress, Lindred L. Greer, Cindy P. Muir et al.
+- [Guilt and Corporate Philanthropy: The Case of the Privatization in China](10.5465-amj.2018.0586.md) — Junkang Ji, Zhi Huang, Qi Li
+- [In With the Old? Examining When Boomerang Employees Outperform New Hires](10.5465-amj.2019.1340.md) — JR Keller, Rebecca Rheinhardt Kehoe, Matthew James Bidwell et al.
+- [Increasing Dispositional Legitimacy: Progressive Legitimation Dynamics in a Trajectory of Settlements](10.5465-amj.2017.0330.md) — Sofiane Baba, Innan Sasaki, Eero Vaara
+- [Keep Your Eye on the Ball or on the Field? Exploring the Performance Implications of Executive Strategic Attention](10.5465-amj.2019.0156.md) — John C. Eklund, Michael J. Mannor
+- [Seeing Oneself as a Valued Contributor: Social Worth Affirmation Improves Team Information Sharing](10.5465-amj.2018.0790.md) — Julia Lee, Francesca Gino, Daniel M. Cable et al.
+- [Struggling to Meet the Bar: Occupational Progress Failure and Informal Leadership Behavior](10.5465-amj.2018.0956.md) — John M. Schaubroeck, Ann C. Peng, Sean T. Hannah et al.
+- [The Catch-22 of Countering a Moral Occupational Stigma in Employee-Customer Interactions](10.5465-amj.2018.1487.md) — Sven Mikolon, Sascha H. Alavi, Anika Reynders
+- [The Impact of Executive Verbal Communication on the Convergence of Investors’ Opinions](10.5465-amj.2019.0711.md) — Wei Guo, Metin Sengul, Tieying Yu
+- [The Impact of Leader Eye Gaze on Disparity in Member Influence: Implications for Process and Performance in Diverse Groups](10.5465-amj.2017.1507.md) — So-Hyeon Shim, Robert W. Livingston, Katherine Williams Phillips et al.
+- [When Victims Help Their Abusive Supervisors: The Role of LMX, Self-Blame, and Guilt](10.5465-amj.2019.0559.md) — Christian Tröster, Niels Van Quaquebeke
+
+[← 返回 Academy of Management Journal](..)
