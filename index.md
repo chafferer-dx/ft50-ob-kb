@@ -20,7 +20,25 @@ window.addEventListener('DOMContentLoaded', function () {
     new PagefindUI({
         element: "#search",
         showSubResults: true,
-        bundlePath: "{{ '/pagefind/' | relative_url }}"
+        bundlePath: "{{ '/pagefind/' | relative_url }}",
+        processResult: function (result) {
+            // GitHub Pages 子路径修正：绝对 URL 缺 /ft50-ob-kb 前缀时补上
+            var prefix = "/ft50-ob-kb";
+            var fix = function (u) {
+                if (u && u.charAt(0) === "/" && u.indexOf(prefix + "/") !== 0) {
+                    return prefix + u;
+                }
+                return u;
+            };
+            if (result.url) { result.url = fix(result.url); }
+            if (result.raw_url) { result.raw_url = fix(result.raw_url); }
+            if (result.sub_results) {
+                result.sub_results.forEach(function (sr) {
+                    if (sr.url) { sr.url = fix(sr.url); }
+                });
+            }
+            return result;
+        }
     });
 });
 </script>
