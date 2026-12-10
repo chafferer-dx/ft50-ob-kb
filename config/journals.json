@@ -1,6 +1,6 @@
 {
   "from_date": "2021-01-01",
-  "contact_email": "researcher@example.com",
+  "contact_email": "chafferer_1211@qq.com",
   "_comment_email": "请把 contact_email 换成你的真实邮箱，Crossref/OpenAlex 的 polite pool 会给予更宽松的限流",
   "journals": [
     {"name": "Academy of Management Journal", "issn": "0001-4273", "include": true},
