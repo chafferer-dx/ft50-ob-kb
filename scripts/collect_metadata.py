@@ -30,9 +30,12 @@ SUMMARY_PATH = DATA_DIR / "summary.json"
 INCLUDE_TYPES_CR = {"journal-article"}
 INCLUDE_TYPES_OA = {"article", "review"}
 
-# OpenAlex 概念标签噪音过滤（物理/医学等歧义概念，如 "Work (physics)"）
+# OpenAlex 概念标签噪音过滤（物理/医学等歧义概念，如 "Work (physics)"；带括号的消歧标签）
 CONCEPT_NOISE = re.compile(
-    r"work\s*\(|physics|thermodynamics|medicine|surgery|patholog|radiology|nursing", re.I
+    r"work\s*\(|physics|thermodynamics|medicine|surgery|patholog|radiology|nursing"
+    r"|psycinfo|public relations"
+    r"|[\(\[]",
+    re.I,
 )
 
 

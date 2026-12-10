@@ -61,127 +61,79 @@
   "topics": [
     {
       "name": "Social psychology",
-      "count": 1359
-    },
-    {
-      "name": "Public relations",
-      "count": 534
+      "count": 1422
     },
     {
       "name": "Knowledge management",
-      "count": 379
-    },
-    {
-      "name": "PsycINFO",
-      "count": 316
-    },
-    {
-      "name": "Perspective (graphical)",
-      "count": 257
-    },
-    {
-      "name": "Context (archaeology)",
-      "count": 230
+      "count": 429
     },
     {
       "name": "Marketing",
-      "count": 218
-    },
-    {
-      "name": "Management",
-      "count": 214
+      "count": 258
     },
     {
       "name": "Industrial organization",
-      "count": 204
+      "count": 228
+    },
+    {
+      "name": "Management",
+      "count": 216
     },
     {
       "name": "Organizational behavior",
-      "count": 194
+      "count": 208
     },
     {
       "name": "Perception",
-      "count": 194
+      "count": 203
     },
     {
       "name": "Applied psychology",
-      "count": 174
-    },
-    {
-      "name": "Process (computing)",
-      "count": 148
-    },
-    {
-      "name": "Value (mathematics)",
-      "count": 146
-    },
-    {
-      "name": "Entrepreneurship",
-      "count": 143
+      "count": 200
     },
     {
       "name": "Epistemology",
-      "count": 136
+      "count": 151
+    },
+    {
+      "name": "Entrepreneurship",
+      "count": 149
     },
     {
       "name": "Cognitive psychology",
-      "count": 121
-    },
-    {
-      "name": "Diversity (politics)",
-      "count": 117
-    },
-    {
-      "name": "Affect (linguistics)",
-      "count": 115
-    },
-    {
-      "name": "Identity (music)",
-      "count": 115
+      "count": 142
     },
     {
       "name": "Interpersonal communication",
-      "count": 107
-    },
-    {
-      "name": "Field (mathematics)",
-      "count": 106
+      "count": 109
     },
     {
       "name": "Politics",
-      "count": 104
-    },
-    {
-      "name": "Resource (disambiguation)",
-      "count": 99
-    },
-    {
-      "name": "Task (project management)",
-      "count": 99
-    },
-    {
-      "name": "Corporate governance",
-      "count": 99
+      "count": 106
     },
     {
       "name": "Process management",
-      "count": 98
+      "count": 106
     },
     {
-      "name": "Set (abstract data type)",
-      "count": 95
+      "name": "Corporate governance",
+      "count": 105
     },
     {
       "name": "Cognition",
-      "count": 94
+      "count": 100
     },
     {
       "name": "Creativity",
-      "count": 90
+      "count": 93
     },
     {
-      "name": "Construct (python library)",
+      "name": "Job performance",
       "count": 82
+    },
+    {
+      "name": "Management science",
+      "count": 81
     },
     {
       "name": "Library science",
@@ -192,68 +144,44 @@
       "count": 75
     },
     {
-      "name": "Management science",
-      "count": 73
-    },
-    {
-      "name": "Test (biology)",
-      "count": 73
-    },
-    {
-      "name": "Job performance",
-      "count": 72
-    },
-    {
-      "name": "Quality (philosophy)",
-      "count": 68
-    },
-    {
       "name": "Empirical research",
-      "count": 65
-    },
-    {
-      "name": "Scholarship",
-      "count": 64
+      "count": 74
     },
     {
       "name": "Accounting",
-      "count": 63
+      "count": 68
+    },
+    {
+      "name": "Scholarship",
+      "count": 66
     },
     {
       "name": "Stakeholder",
       "count": 63
     },
     {
-      "name": "Sample (material)",
-      "count": 61
-    },
-    {
-      "name": "Control (management)",
-      "count": 61
-    },
-    {
       "name": "Incentive",
-      "count": 60
+      "count": 61
     },
     {
-      "name": "Agency (philosophy)",
-      "count": 58
+      "name": "Job satisfaction",
+      "count": 61
     },
     {
       "name": "Extant taxon",
-      "count": 58
-    },
-    {
-      "name": "Leverage (statistics)",
-      "count": 57
-    },
-    {
-      "name": "Feeling",
-      "count": 56
+      "count": 60
     },
     {
       "name": "Human resource management",
-      "count": 54
+      "count": 58
+    },
+    {
+      "name": "Feeling",
+      "count": 57
+    },
+    {
+      "name": "Positive economics",
+      "count": 56
     },
     {
       "name": "Prosocial behavior",
@@ -261,43 +189,115 @@
     },
     {
       "name": "Corporate social responsibility",
-      "count": 50
+      "count": 52
+    },
+    {
+      "name": "Labour economics",
+      "count": 51
     },
     {
       "name": "Negotiation",
+      "count": 51
+    },
+    {
+      "name": "Microeconomics",
       "count": 50
+    },
+    {
+      "name": "Engineering ethics",
+      "count": 50
+    },
+    {
+      "name": "Meta-analysis",
+      "count": 50
+    },
+    {
+      "name": "Legitimacy",
+      "count": 49
+    },
+    {
+      "name": "Demographic economics",
+      "count": 49
+    },
+    {
+      "name": "Attribution",
+      "count": 49
     },
     {
       "name": "Ideology",
       "count": 49
     },
     {
-      "name": "Selection (genetic algorithm)",
+      "name": "Economic geography",
+      "count": 49
+    },
+    {
+      "name": "Personality",
+      "count": 49
+    },
+    {
+      "name": "Human capital",
       "count": 48
     },
     {
-      "name": "Legitimacy",
-      "count": 47
+      "name": "Artificial intelligence",
+      "count": 48
     },
     {
-      "name": "Product (mathematics)",
-      "count": 47
-    },
-    {
-      "name": "Attribution",
-      "count": 47
-    },
-    {
-      "name": "Economic geography",
-      "count": 47
-    },
-    {
-      "name": "Job satisfaction",
-      "count": 47
-    },
-    {
-      "name": "Competition (biology)",
+      "name": "Shareholder",
       "count": 46
+    },
+    {
+      "name": "Social identity theory",
+      "count": 45
+    },
+    {
+      "name": "Conceptualization",
+      "count": 44
+    },
+    {
+      "name": "Supervisor",
+      "count": 43
+    },
+    {
+      "name": "Team composition",
+      "count": 43
+    },
+    {
+      "name": "Workforce",
+      "count": 42
+    },
+    {
+      "name": "Narrative",
+      "count": 42
+    },
+    {
+      "name": "Developmental psychology",
+      "count": 42
+    },
+    {
+      "name": "Turnover",
+      "count": 41
+    },
+    {
+      "name": "Mediation",
+      "count": 41
+    },
+    {
+      "name": "Phenomenon",
+      "count": 41
+    },
+    {
+      "name": "Data science",
+      "count": 41
+    },
+    {
+      "name": "Interpersonal relationship",
+      "count": 40
+    },
+    {
+      "name": "Organizational learning",
+      "count": 40
     }
   ],
   "cited_note": "被引次数来源：OpenAlex，采集快照（2026-12），非实时数据。"

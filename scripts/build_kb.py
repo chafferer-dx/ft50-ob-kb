@@ -25,9 +25,12 @@ SUMMARY_PATH = DATA_DIR / "summary.json"
 FULLTEXT_MANIFEST = DATA_DIR / "fulltext_manifest.json"
 PAPERS_DIR = ROOT / "papers"
 
-# OpenAlex 概念标签噪音过滤（物理/医学等歧义概念，如 "Work (physics)"）
+# OpenAlex 概念标签噪音过滤（物理/医学等歧义概念；带括号的 wikidata 消歧标签如 Value (mathematics)）
 CONCEPT_NOISE = re.compile(
-    r"work\s*\(|physics|thermodynamics|medicine|surgery|patholog|radiology|nursing", re.I
+    r"work\s*\(|physics|thermodynamics|medicine|surgery|patholog|radiology|nursing"
+    r"|psycinfo|public relations"
+    r"|[\(\[]",
+    re.I,
 )
 
 
