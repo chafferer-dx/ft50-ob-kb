@@ -4,6 +4,8 @@ _site/
 .pagefind/
 .deps/
 .tools/
+models/
+vendor/
 fulltext/.tmp/
 .tmp-pip/
 acl-out/

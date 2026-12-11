@@ -223,11 +223,6 @@ title: FT50 · OB 文献知识库
 元数据与摘要全收录；OA 论文附全文提取文本；订阅论文通过 DOI 链接在校内图书馆阅读。
 
 <div id="search-app">
-<div class="mode-bar" id="pf-mode">
-<button type="button" class="mode-btn active" data-mode="kw">关键词搜索</button>
-<button type="button" class="mode-btn" data-mode="sem">语义搜索</button>
-<button type="button" class="mode-btn" data-mode="mix">混合搜索</button>
-</div>
 <div class="search-bar">
 <input id="pf-query" type="search" placeholder="输入关键词，回车搜索（如 employee voice）" autocomplete="off">
 <button id="pf-go" type="button">搜索</button>
@@ -280,8 +275,6 @@ title: FT50 · OB 文献知识库
 ## 使用说明
 
 - **关键词搜索**：覆盖标题、摘要、主题标签、作者、关键词（OA 论文另含全文），支持组合筛选与排序。
-- **语义搜索**：用自然语言描述研究问题（如「生成式AI如何影响员工创造力？」），按语义相似度找论文；首次使用需在浏览器加载约 23MB 的小模型（之后有缓存）。相似度分数为语义相关性，**不代表论文质量**。
-- **混合搜索**：关键词匹配与语义匹配结果合并排序（标注双命中）。
 - **高级筛选**：期刊、年份区间、开放获取状态、研究主题可组合筛选；作者/关键词作为附加检索词。
 - **排序**：相关性 / 发表时间 / 被引次数（被引数为 OpenAlex 采集快照，非实时数据）。
 - **研究主题地图**：[查看主题聚类、趋势与关联](topics.html)。
